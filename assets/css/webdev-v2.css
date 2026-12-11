@@ -136,14 +136,14 @@ section.wd2-hero {
 .wd2-hero__actions {
     display: flex;
     flex-wrap: wrap;
-    align-items: flex-start;
+    align-items: center;
     gap: 14px;
     margin-bottom: 36px;
 }
 
 .wd2-btn {
     display: inline-flex;
-    align-items: flex-start;
+    align-items: center;
     gap: 10px;
     padding: 13px 30px;
     border-radius: 50px;
