@@ -700,7 +700,7 @@ section.wd2-hero {
 /* Eyebrow label — matches hero eyebrow style exactly */
 .wd2-eyebrow {
     display: inline-flex;
-    align-items: flex-start;
+    align-items: center;
     gap: 10px;
     padding: 7px 18px;
     border-radius: 100px;
