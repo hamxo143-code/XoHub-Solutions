@@ -15890,21 +15890,45 @@ START: Our Web Development Process JavaScript
         const detailCards = document.querySelectorAll('.stage-detail-card');
 
         detailTriggers.forEach((trigger) => {
+            const content = trigger.nextElementSibling;
+
+            // Ensure closed state on init
+            if (content) {
+                content.style.maxHeight = '0';
+                content.style.overflow = 'hidden';
+                content.style.padding = '0 18px';
+                content.style.transition = 'max-height 0.4s ease, padding 0.4s ease';
+            }
+
             trigger.addEventListener('click', function() {
                 const isExpanded = this.getAttribute('aria-expanded') === 'true';
-                const parentCard = this.closest('.stage-detail-card');
 
-                // Close all other items (single-open accordion behavior)
+                // Close all other items
                 detailTriggers.forEach((otherTrigger) => {
-                    if (otherTrigger !== trigger) {
+                    if (otherTrigger !== this) {
                         otherTrigger.setAttribute('aria-expanded', 'false');
+                        const otherContent = otherTrigger.nextElementSibling;
+                        if (otherContent) {
+                            otherContent.style.maxHeight = '0';
+                            otherContent.style.padding = '0 18px';
+                        }
                     }
                 });
 
                 // Toggle current item
-                this.setAttribute('aria-expanded', !isExpanded);
-
-                console.log(`ðŸŽ¯ Stage detail ${isExpanded ? 'collapsed' : 'expanded'}`);
+                if (isExpanded) {
+                    this.setAttribute('aria-expanded', 'false');
+                    if (content) {
+                        content.style.maxHeight = '0';
+                        content.style.padding = '0 18px';
+                    }
+                } else {
+                    this.setAttribute('aria-expanded', 'true');
+                    if (content) {
+                        content.style.maxHeight = content.scrollHeight + 'px';
+                        content.style.padding = '0 18px 18px';
+                    }
+                }
             });
 
             // Keyboard support
