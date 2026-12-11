@@ -33516,65 +33516,63 @@ START: Web Development Hero Banner Responsive
 /* Tablet */
 @media (max-width: 992px) {
     #webdev-hero {
-        padding: 30px 0 50px;
+        padding: 100px 0 60px;
         min-height: auto;
     }
 
     .webdev-hero__inner {
         grid-template-columns: 1fr;
-        gap: 40px;
+        gap: 50px;
     }
 
     .webdev-hero__title {
-        font-size: 2.4rem;
+        font-size: 2.5rem;
+        line-height: 1.2;
     }
 
     .webdev-hero__subtitle {
         max-width: 100%;
+        font-size: 1.05rem;
     }
 
-    .webdev-hero__highlights {
-        grid-template-columns: repeat(3, 1fr);
-        gap: 8px 10px;
-    }
-
-    .highlight-card {
-        padding: 8px 12px;
-    }
-    .highlight-card__label {
-        font-size: 0.7rem;
+    .webdev-hero__trust {
+        gap: 6px 12px;
     }
 
     .webdev-hero__visual {
-        min-height: 400px;
+        min-height: 420px;
         order: -1;
     }
 
     .hero-visual {
-        height: 400px;
-        max-width: 100%;
+        height: 420px;
+        max-width: 480px;
     }
 
     .visual-card--browser {
-        width: 200px;
-        left: 8%;
+        width: 240px;
+        left: 50%;
+        transform: translateX(-50%);
+        top: 8%;
     }
 
     .visual-card--code {
-        width: 120px;
-        left: 4%;
-        bottom: 22%;
+        width: 145px;
+        left: 6%;
+        bottom: 10%;
     }
 
     .visual-card--mobile {
-        width: 70px;
+        width: 80px;
         right: 6%;
+        bottom: 10%;
     }
 
     .code-icon {
-        font-size: 0.7rem;
+        font-size: 0.75rem;
     }
-    .code-icon--1 { font-size: 1.1rem; }
+    .code-icon--1 { font-size: 1.2rem; }
+    .code-icon--2 { font-size: 0.95rem; }
 
     .webdev-hero__orb--1,
     .webdev-hero__orb--2 {
@@ -33595,15 +33593,17 @@ START: Web Development Hero Banner Responsive
 /* Mobile Landscape */
 @media (max-width: 576px) {
     #webdev-hero {
-        padding: 20px 0 40px;
+        padding: 80px 0 50px;
     }
 
     .webdev-hero__title {
-        font-size: 1.8rem;
+        font-size: 1.9rem;
+        line-height: 1.25;
     }
 
     .webdev-hero__subtitle {
-        font-size: 0.9rem;
+        font-size: 0.95rem;
+        line-height: 1.65;
     }
 
     .webdev-hero__actions {
@@ -33615,8 +33615,8 @@ START: Web Development Hero Banner Responsive
     .btn-webdev-portfolio {
         width: 100%;
         justify-content: center;
-        padding: 10px 24px;
-        font-size: 0.82rem;
+        padding: 12px 24px;
+        font-size: 0.9rem;
     }
 
     .webdev-hero__trust {
@@ -33624,90 +33624,90 @@ START: Web Development Hero Banner Responsive
     }
 
     .webdev-hero__trust .trust-badge {
-        font-size: 0.65rem;
-        padding: 3px 10px 3px 8px;
+        font-size: 0.7rem;
+        padding: 4px 12px;
     }
     .webdev-hero__trust .trust-badge i {
-        font-size: 0.7rem;
+        font-size: 0.75rem;
     }
 
     .webdev-hero__highlights {
-        grid-template-columns: 1fr 1fr;
-        gap: 6px 8px;
-    }
-
-    .highlight-card {
-        padding: 6px 10px;
-    }
-    .highlight-card__icon {
-        font-size: 0.9rem;
-    }
-    .highlight-card__label {
-        font-size: 0.65rem;
+        display: none;
     }
 
     .webdev-hero__visual {
-        min-height: 320px;
+        min-height: 340px;
     }
 
     .hero-visual {
-        height: 320px;
+        height: 340px;
+        max-width: 400px;
     }
 
     .visual-card--browser {
-        width: 150px;
-        left: 5%;
+        width: 190px;
+        left: 50%;
+        transform: translateX(-50%);
         top: 8%;
     }
 
     .browser-body {
-        padding: 6px 8px 8px;
+        padding: 8px 10px;
     }
     .browser-chart {
-        height: 32px;
+        height: 36px;
         gap: 3px;
     }
     .browser-stats {
-        font-size: 0.45rem;
+        font-size: 0.5rem;
     }
     .browser-url {
-        font-size: 0.45rem;
-        padding: 0 6px;
+        font-size: 0.5rem;
+        padding: 1px 6px;
     }
 
     .visual-card--code {
-        width: 100px;
-        left: 3%;
-        bottom: 25%;
-        padding: 8px 10px;
+        width: 120px;
+        left: 4%;
+        bottom: 12%;
+        padding: 10px 12px;
     }
     .code-block .code-line {
-        font-size: 0.45rem;
+        font-size: 0.5rem;
     }
 
     .visual-card--mobile {
-        width: 56px;
+        width: 65px;
         right: 4%;
-        bottom: 20%;
-        border-radius: 10px;
-        padding: 4px 4px 6px;
+        bottom: 12%;
+        border-radius: 12px;
+        padding: 5px 5px 8px;
     }
     .mobile-notch {
-        width: 16px;
+        width: 18px;
         height: 3px;
         margin-bottom: 4px;
     }
     .mobile-app-icon {
-        font-size: 0.45rem;
+        font-size: 0.5rem;
         border-radius: 4px;
     }
 
     .code-icon {
-        font-size: 0.6rem;
+        font-size: 0.65rem;
     }
-    .code-icon--1 { font-size: 0.9rem; }
-    .code-icon--2 { font-size: 0.7rem; }
-    .code-icon--3 { font-size: 0.6rem; }
+    .code-icon--1 { 
+        font-size: 1rem;
+        right: 8%;
+    }
+    .code-icon--2 { 
+        font-size: 0.8rem;
+        left: 3%;
+    }
+    .code-icon--3 { 
+        font-size: 0.65rem;
+        right: 3%;
+    }
 
     .orb {
         display: none;
@@ -33724,75 +33724,66 @@ START: Web Development Hero Banner Responsive
 /* Very small phones */
 @media (max-width: 375px) {
     .webdev-hero__title {
-        font-size: 1.5rem;
+        font-size: 1.65rem;
     }
 
     .webdev-hero__subtitle {
-        font-size: 0.8rem;
+        font-size: 0.9rem;
     }
 
     .webdev-hero__highlights {
-        grid-template-columns: 1fr 1fr;
-        gap: 4px 6px;
-    }
-
-    .highlight-card {
-        padding: 4px 8px;
-    }
-    .highlight-card__icon {
-        font-size: 0.8rem;
-    }
-    .highlight-card__label {
-        font-size: 0.6rem;
+        display: none;
     }
 
     .webdev-hero__trust .trust-badge {
-        font-size: 0.58rem;
-        padding: 2px 8px 2px 6px;
+        font-size: 0.65rem;
+        padding: 3px 10px;
     }
     .webdev-hero__trust .trust-badge i {
-        font-size: 0.6rem;
+        font-size: 0.7rem;
     }
 
     .webdev-hero__visual {
-        min-height: 260px;
+        min-height: 280px;
     }
 
     .hero-visual {
-        height: 260px;
+        height: 280px;
+        max-width: 340px;
     }
 
     .visual-card--browser {
-        width: 120px;
-        left: 4%;
-        top: 10%;
+        width: 160px;
+        left: 50%;
+        transform: translateX(-50%);
+        top: 8%;
     }
     .browser-chart {
-        height: 24px;
+        height: 28px;
         gap: 2px;
     }
     .browser-stats {
-        font-size: 0.4rem;
-        flex-direction: column;
-        gap: 1px;
+        font-size: 0.45rem;
     }
     .browser-url {
-        font-size: 0.4rem;
+        font-size: 0.45rem;
     }
 
     .visual-card--code {
-        width: 80px;
-        left: 2%;
-        bottom: 30%;
-        padding: 6px 8px;
+        width: 95px;
+        left: 4%;
+        bottom: 12%;
+        padding: 8px 10px;
     }
     .code-block .code-line {
-        font-size: 0.4rem;
+        font-size: 0.48rem;
     }
 
     .visual-card--mobile {
-        width: 44px;
-        right: 3%;
+        width: 52px;
+        right: 4%;
+        bottom: 12%;
+    }
         bottom: 18%;
     }
     .mobile-app-icon {

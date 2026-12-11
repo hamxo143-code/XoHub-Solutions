@@ -15887,11 +15887,32 @@ START: Our Web Development Process JavaScript
     const initWebDevProcess = () => {
         // ----- Stage Detail Accordion -----
         const detailTriggers = document.querySelectorAll('.stage-detail-card__trigger');
+        const detailCards = document.querySelectorAll('.stage-detail-card');
 
         detailTriggers.forEach((trigger) => {
             trigger.addEventListener('click', function() {
                 const isExpanded = this.getAttribute('aria-expanded') === 'true';
+                const parentCard = this.closest('.stage-detail-card');
+
+                // Close all other items (single-open accordion behavior)
+                detailTriggers.forEach((otherTrigger) => {
+                    if (otherTrigger !== trigger) {
+                        otherTrigger.setAttribute('aria-expanded', 'false');
+                    }
+                });
+
+                // Toggle current item
                 this.setAttribute('aria-expanded', !isExpanded);
+
+                console.log(`🎯 Stage detail ${isExpanded ? 'collapsed' : 'expanded'}`);
+            });
+
+            // Keyboard support
+            trigger.addEventListener('keydown', function(e) {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    this.click();
+                }
             });
         });
 
@@ -17200,12 +17221,36 @@ START: Web Development FAQ & Final CTA JavaScript
     // ============================================================
     const initWebDevFaqFinal = () => {
         // ----- FAQ Accordion -----
-        const faqTriggers = document.querySelectorAll('.faq-item__trigger');
+        const faqTriggers = document.querySelectorAll('.webdev-faq-final__faq .faq-item__trigger');
 
         faqTriggers.forEach((trigger) => {
             trigger.addEventListener('click', function() {
                 const isExpanded = this.getAttribute('aria-expanded') === 'true';
+
+                // Close all other items (single-open accordion behavior)
+                faqTriggers.forEach((otherTrigger) => {
+                    if (otherTrigger !== trigger) {
+                        otherTrigger.setAttribute('aria-expanded', 'false');
+                    }
+                });
+
+                // Toggle current item
                 this.setAttribute('aria-expanded', !isExpanded);
+
+                console.log(`❓ FAQ ${isExpanded ? 'collapsed' : 'expanded'}`);
+            });
+
+            // Keyboard support
+            trigger.addEventListener('keydown', function(e) {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    this.click();
+                } else if (e.key === 'Escape') {
+                    if (this.getAttribute('aria-expanded') === 'true') {
+                        this.setAttribute('aria-expanded', 'false');
+                        this.focus();
+                    }
+                }
             });
         });
 
