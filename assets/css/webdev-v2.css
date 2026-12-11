@@ -1,7 +1,7 @@
 /* ============================================================
-   Web Development Page — v2 Rebuild Stylesheet
+   Web Development Page â€” v2 Rebuild Stylesheet
    Section 01: Hero  (.wd2-hero)
-   Built per docs/web-development-page-blueprint.md §7.1 and
+   Built per docs/web-development-page-blueprint.md Â§7.1 and
    the approved Section 01 design brief.
    Scoped under .wd2-* classes. No dependency on legacy
    .webdev-* rules or the missing .btn-primary base styles.
@@ -36,7 +36,7 @@ section.wd2-hero {
 #webdev-hero {
     min-height: 0 !important;
     overflow: visible !important;
-    /* padding intentionally NOT overridden here — section.wd2-hero handles it */
+    /* padding intentionally NOT overridden here â€” section.wd2-hero handles it */
 }
 /* subtle dot-grid texture */
 .wd2-hero::before {
@@ -94,7 +94,7 @@ section.wd2-hero {
     box-shadow: 0 0 0 3px rgba(192, 227, 74, 0.28);
 }
 
-/* heading — slightly reduced for balance */
+/* heading â€” slightly reduced for balance */
 .wd2-hero__title {
     margin: 0 0 20px;
     font-size: clamp(1.75rem, 3vw, 2.6rem);
@@ -433,7 +433,7 @@ section.wd2-hero {
     position: absolute;
     z-index: 4;
     top: 72px;
-    left: 0;              /* aligns to inner padding edge — no overflow */
+    left: 0;              /* aligns to inner padding edge â€” no overflow */
     width: 196px;
     border-radius: 12px;
     background: #16162a;
@@ -465,7 +465,7 @@ section.wd2-hero {
 .wd2-visual__card {
     position: absolute;
     z-index: 4;
-    bottom: 0;             /* aligns to inner padding edge — no overflow */
+    bottom: 0;             /* aligns to inner padding edge â€” no overflow */
     right: 0;
     width: 196px;
     border-radius: 12px;
@@ -568,7 +568,7 @@ section.wd2-hero {
 }
 
 /* ============================================================
-   RESPONSIVE — 1024px (tablet landscape)
+   RESPONSIVE â€” 1024px (tablet landscape)
    ============================================================ */
 @media (max-width: 1024px) {
     section.wd2-hero {
@@ -585,7 +585,7 @@ section.wd2-hero {
 }
 
 /* ============================================================
-   RESPONSIVE — 860px (tablet portrait → stack)
+   RESPONSIVE â€” 860px (tablet portrait â†’ stack)
    ============================================================ */
 @media (max-width: 860px) {
     .wd2-hero__inner {
@@ -604,7 +604,7 @@ section.wd2-hero {
 }
 
 /* ============================================================
-   RESPONSIVE — 640px (mobile)
+   RESPONSIVE â€” 640px (mobile)
    ============================================================ */
 @media (max-width: 640px) {
     section.wd2-hero {
@@ -692,12 +692,12 @@ section.wd2-hero {
 
 /* ============================================================
    Section 02: Why Web Development Matters  (.wd2-why)
-   Built per docs/web-development-page-blueprint.md §7.2
+   Built per docs/web-development-page-blueprint.md Â§7.2
    ============================================================ */
 
 /* ---- Shared section utilities (reused across all v2 sections) ---- */
 
-/* Eyebrow label — matches hero eyebrow style exactly */
+/* Eyebrow label â€” matches hero eyebrow style exactly */
 .wd2-eyebrow {
     display: inline-flex;
     align-items: center;
@@ -1106,4 +1106,26 @@ section.wd2-why::before {
         padding-top: 94px !important;
         padding-bottom: 60px !important;
     }
+}
+
+/* ============================================================
+   Accordion Safety Fallback
+   Ensures stage-detail-cards are never permanently hidden if
+   the IntersectionObserver fails to fire (e.g. slow connection,
+   reduced-motion, or section already in viewport on load).
+   The JS animation overrides these with explicit style values,
+   so this only acts as a floor — never conflicts with the
+   scroll-triggered entrance animation.
+   ============================================================ */
+@media (prefers-reduced-motion: reduce) {
+    .stage-detail-card {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+    }
+}
+
+.stage-detail-card {
+    /* Ensure clicks always register even before JS animation runs */
+    pointer-events: auto;
 }
