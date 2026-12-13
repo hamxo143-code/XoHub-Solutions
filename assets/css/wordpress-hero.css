@@ -1195,7 +1195,6 @@ section.wp2-process {
     right: -18px;              /* bridge the 18px desktop grid gap */
 }
 /* trim the connector at the row edges so it ends at the outer markers */
-.wp2-process__timeline .wp2-step:first-child::before { left: 50%; }
 .wp2-process__timeline .wp2-step:last-child::before  { right: 50%; }
 
 /* numbered marker */
