@@ -1314,6 +1314,29 @@ section.wp2-process {
    them in a 2-col auto-flow, putting the h3 title into the 40px
    marker column and squashing every word onto its own line.
    ============================================================ */
+/* ============================================================
+   VERTICAL TIMELINE â€” single-column layout for all screens
+   below 1024px (tablet portrait, mobile).
+   
+   Geometry for each step card:
+   - Card padding: 18px all sides
+   - Marker column: 44px wide; marker circle: 40px wide, 40px tall
+   - Marker horizontal center: 18px + 22px = 40px from card left
+   - Marker vertical center:   18px + 20px = 38px from card top
+   
+   Connector line (::before):
+   - left:  39px  (40px center - 1px half-line)
+   - top:   38px  (starts at marker center, same on every card)
+   - bottom: -14px  (bridges the 14px gap to the next card)
+   
+   First card:  no change needed â€” top:38px already correct
+   Last card:   bottom: auto; height: 56px  (ends at marker center)
+   
+   The icon (span.wp2-step__icon) is hidden on all vertical
+   breakpoints to keep the layout to 3 rows: title + desc only.
+   grid-row: 1/4 on the marker means it stays left-centered
+   regardless of how tall the content column grows.
+   ============================================================ */
 @media (max-width: 1023px) {
     section.wp2-process {
         padding: 72px 0 80px;
@@ -1324,77 +1347,126 @@ section.wp2-process {
     .wp2-process__subtitle {
         font-size: 0.95rem;
     }
+
+    /* outer timeline: single column */
     .wp2-process__timeline {
         grid-template-columns: 1fr;
         gap: 14px;
     }
+
+    /* step card */
     .wp2-step {
         display: grid;
         grid-template-columns: 44px 1fr;
-        grid-template-rows: auto auto auto;
         column-gap: 16px;
-        align-items: start;
         text-align: left;
         padding: 18px;
         box-sizing: border-box;
+        /* remove desktop align-items:start interference */
+        align-items: start;
     }
-    /* marker: col 1, spans the three content rows */
+
+    /* marker: col 1; explicitly place it so auto-flow cant move it */
     .wp2-step__marker {
         grid-column: 1;
-        grid-row: 1 / 4;
+        grid-row: 1 / 3;
         margin: 0;
         align-self: start;
         justify-self: center;
     }
-    /* content column children â€” explicit placement */
-    .wp2-step__icon  { grid-column: 2; grid-row: 1; margin: 0 0 8px; justify-self: start; }
-    .wp2-step__title { grid-column: 2; grid-row: 2; margin: 0 0 6px; }
-    .wp2-step__desc  { grid-column: 2; grid-row: 3; margin: 0; }
-    /* vertical connector: axis = padding(18) + half-col(22) = 40 => left:39px */
+
+    /* hide icon â€” not needed in vertical layout */
+    .wp2-step__icon {
+        display: none;
+    }
+
+    /* title and desc: both in col 2 */
+    .wp2-step__title {
+        grid-column: 2;
+        grid-row: 1;
+        margin: 0 0 6px;
+    }
+    .wp2-step__desc {
+        grid-column: 2;
+        grid-row: 2;
+        margin: 0;
+    }
+
+    /* connector line
+       top: 38px = 18px card-padding + 20px half-marker
+       starts and ends at the marker centre on every card   */
     .wp2-step::before {
-        left: 39px;
+        left: 39px;          /* 18px padding + 22px half-col - 1px half-line */
         right: auto;
-        top: 0;
-        bottom: -14px;
+        top: 38px;           /* marker vertical centre */
+        bottom: -14px;       /* bridge the 14px inter-card gap */
         width: 2px;
         height: auto;
-        background: linear-gradient(180deg, rgba(124,80,204,0.22), rgba(129,199,82,0.28));
+        background: linear-gradient(180deg,
+            rgba(124, 80, 204, 0.3),
+            rgba(129, 199, 82, 0.35));
     }
-    .wp2-process__timeline .wp2-step:first-child::before { top: 38px; }
-    .wp2-process__timeline .wp2-step:last-child::before  { bottom: auto; height: 56px; }
+
+    /* last card: line ends at its own marker centre */
+    .wp2-process__timeline .wp2-step:last-child::before {
+        bottom: auto;
+        height: 56px;        /* 38px top-offset + 18px visual tail */
+    }
+
+    /* remove the first-child override â€” top:38px is already on every card */
+    .wp2-process__timeline .wp2-step:first-child::before {
+        top: 38px;
+    }
 }
 
-/* mobile: tighter column, hide icon, smaller type */
+/* ---- mobile: tighter sizing ---- */
 @media (max-width: 640px) {
     section.wp2-process { padding: 60px 0 68px; }
     .wp2-process__header { margin-bottom: 32px; }
     .wp2-process__timeline { gap: 12px; }
+
     .wp2-step {
         grid-template-columns: 40px 1fr;
-        column-gap: 14px;
+        column-gap: 12px;
         padding: 16px;
     }
-    /* axis = 16 + 20 = 36 => left:35px */
-    .wp2-step::before { left: 35px; bottom: -12px; }
+    /* axis = 16px padding + 20px half-col = 36px => left:35px */
+    .wp2-step::before {
+        left: 35px;
+        top: 36px;           /* 16px padding + 20px half-marker */
+        bottom: -12px;
+    }
     .wp2-process__timeline .wp2-step:first-child::before { top: 36px; }
     .wp2-process__timeline .wp2-step:last-child::before  { height: 52px; }
-    .wp2-step__icon  { display: none; }
+
+    .wp2-step__marker {
+        grid-row: 1 / 3;
+    }
     .wp2-step__title { font-size: 0.92rem; }
     .wp2-step__desc  { font-size: 0.8rem; }
 }
 
-/* small phones 320-380px */
+/* ---- small phones 320-380px ---- */
 @media (max-width: 380px) {
     .wp2-step {
         grid-template-columns: 36px 1fr;
-        column-gap: 12px;
+        column-gap: 10px;
         padding: 14px;
     }
-    .wp2-step__marker { width: 36px; height: 36px; font-size: 0.66rem; }
-    /* axis = 14 + 18 = 32 => left:31px */
-    .wp2-step::before { left: 31px; }
+    .wp2-step__marker {
+        width: 36px;
+        height: 36px;
+        font-size: 0.65rem;
+        grid-row: 1 / 3;
+    }
+    /* axis = 14px padding + 18px half-col = 32px => left:31px */
+    .wp2-step::before {
+        left: 31px;
+        top: 32px;
+        bottom: -12px;
+    }
     .wp2-process__timeline .wp2-step:first-child::before { top: 32px; }
-    .wp2-process__timeline .wp2-step:last-child::before  { height: 48px; }
+    .wp2-process__timeline .wp2-step:last-child::before  { height: 46px; }
 }
 /* ============================================================
    WORDPRESS SOLUTIONS - PORTFOLIO (Phase 6)
