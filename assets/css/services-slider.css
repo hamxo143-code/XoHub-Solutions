@@ -1,0 +1,252 @@
+/**
+ * XoHub Solutions — Services Slider
+ * Horizontal card slider for Web Development Services section
+ * Mirrors portfolio-slider.css architecture
+ */
+
+/* ============================================================
+   SLIDER CONTAINER
+   ============================================================ */
+.webdev-services-slider {
+    position: relative;
+    margin-top: 56px;
+}
+
+/* ============================================================
+   HEADER ROW — badge counter + controls
+   ============================================================ */
+.webdev-services-slider__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 32px;
+    gap: 16px;
+}
+
+.webdev-services-slider__count {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--color-gray-mid);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.webdev-services-slider__count strong {
+    color: var(--color-purple);
+}
+
+.webdev-services-slider__controls {
+    display: flex;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.webdev-services-slider__btn {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    border: 2px solid var(--color-purple);
+    background: var(--color-white);
+    color: var(--color-purple);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.webdev-services-slider__btn:hover {
+    background: var(--color-purple);
+    color: var(--color-white);
+    transform: scale(1.08);
+    box-shadow: 0 6px 20px rgba(124, 58, 237, 0.22);
+}
+
+.webdev-services-slider__btn:active {
+    transform: scale(0.95);
+}
+
+.webdev-services-slider__btn:focus-visible {
+    outline: 3px solid var(--color-lime);
+    outline-offset: 4px;
+}
+
+/* ============================================================
+   WRAPPER + TRACK
+   ============================================================ */
+.webdev-services-slider__wrapper {
+    position: relative;
+    overflow: hidden;
+}
+
+.webdev-services-slider__track {
+    display: flex;
+    gap: 24px;
+    transition: transform 0.55s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    will-change: transform;
+}
+
+.webdev-services-slider__track.wss-no-transition {
+    transition: none !important;
+}
+
+/* ============================================================
+   SERVICE CARDS IN SLIDER
+   ============================================================ */
+.webdev-services-slider__track .service-card {
+    /* 3-up desktop */
+    flex: 0 0 auto;
+    width: calc((100% - 48px) / 3);
+    min-height: 340px;
+    display: flex;
+    flex-direction: column;
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+
+    /* inherit base card style from style.css; just ensure flex layout */
+    background: var(--color-white);
+    border: 1px solid var(--color-gray-light);
+    border-radius: 16px;
+    padding: 20px;
+    transition: box-shadow 0.3s ease, border-color 0.3s ease;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    cursor: default;
+}
+
+.webdev-services-slider__track .service-card:hover {
+    border-color: rgba(124, 58, 237, 0.2);
+    box-shadow: 0 8px 32px rgba(124, 58, 237, 0.1);
+}
+
+/* Push actions to bottom */
+.webdev-services-slider__track .service-card__desc {
+    flex: 1;
+}
+
+/* ============================================================
+   PAGINATION DOTS
+   ============================================================ */
+.webdev-services-slider__pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 32px;
+}
+
+.wss-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: 2px solid var(--color-purple);
+    background: transparent;
+    cursor: pointer;
+    padding: 0;
+    transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.wss-dot:hover {
+    background: rgba(124, 58, 237, 0.3);
+    transform: scale(1.3);
+}
+
+.wss-dot.wss-dot--active {
+    background: var(--color-purple);
+    width: 28px;
+    border-radius: 5px;
+    box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.12);
+}
+
+.wss-dot:focus-visible {
+    outline: 3px solid var(--color-lime);
+    outline-offset: 3px;
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+
+/* Tablet — 2 cards */
+@media (max-width: 1024px) {
+    .webdev-services-slider__track .service-card {
+        width: calc((100% - 24px) / 2);
+    }
+}
+
+/* Tablet portrait — 2 cards */
+@media (max-width: 768px) {
+    .webdev-services-slider__track {
+        gap: 16px;
+    }
+
+    .webdev-services-slider__track .service-card {
+        width: calc((100% - 16px) / 2);
+    }
+
+    .webdev-services-slider__header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        margin-bottom: 24px;
+    }
+}
+
+/* Mobile — 1 card */
+@media (max-width: 480px) {
+    .webdev-services-slider__track {
+        gap: 12px;
+    }
+
+    .webdev-services-slider__track .service-card {
+        width: 100%;
+        min-height: auto;
+    }
+
+    .webdev-services-slider__btn {
+        width: 40px;
+        height: 40px;
+        font-size: 0.9rem;
+    }
+
+    .webdev-services-slider__pagination {
+        gap: 8px;
+        margin-top: 24px;
+    }
+
+    .wss-dot {
+        width: 8px;
+        height: 8px;
+    }
+
+    .wss-dot.wss-dot--active {
+        width: 22px;
+    }
+}
+
+/* ============================================================
+   ACCESSIBILITY
+   ============================================================ */
+@media (prefers-reduced-motion: reduce) {
+    .webdev-services-slider__track {
+        transition: none !important;
+    }
+    .webdev-services-slider__btn,
+    .wss-dot {
+        transition: none !important;
+    }
+}
+
+.webdev-services-slider__wrapper * {
+    -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none;
+    user-select: none;
+}
+
+/* Re-allow text selection inside card content */
+.webdev-services-slider__track .service-card__desc,
+.webdev-services-slider__track .service-card__title,
+.webdev-services-slider__track .service-card__ideal {
+    user-select: text;
+}

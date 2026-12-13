@@ -1,5 +1,5 @@
-/**
- * XoHub Solutions â€” Main JavaScript
+﻿/**
+ * XoHub Solutions Ã¢â‚¬â€ Main JavaScript
  * Version: 5.2.0
  * Description: Sticky header, mobile menu, search popup, Hero animations,
  *              mouse parallax, XoHubSolutions animated counters, announcement rotator, 
@@ -34,7 +34,7 @@
     const heroTrust = document.querySelector('.hero__trust');
 
     // ============================================================
-    // 1. ENHANCED STICKY HEADER â€” Top Bar hide/show with glassmorphism
+    // 1. ENHANCED STICKY HEADER Ã¢â‚¬â€ Top Bar hide/show with glassmorphism
     // ============================================================
     const topBar = document.getElementById('XoHubSolutions-TopBar');
     let lastScrollY = 0;
@@ -47,7 +47,7 @@
         // Wait for next frame to ensure CSS is applied
         requestAnimationFrame(() => {
             topBarHeight = topBar.offsetHeight;
-            console.log('ðŸŽ¯ Top Bar Height:', topBarHeight);
+            console.log('Ã°Å¸Å½Â¯ Top Bar Height:', topBarHeight);
         });
     }
 
@@ -92,7 +92,7 @@
     handleScroll();
 
     // ============================================================
-    // 2. MOBILE MENU â€” Enhanced with scroll lock and improved UX
+    // 2. MOBILE MENU Ã¢â‚¬â€ Enhanced with scroll lock and improved UX
     // ============================================================
     let mobileMenuScrollY = 0;
 
@@ -161,7 +161,7 @@
     });
 
     // ============================================================
-    // 3. MOBILE DROPDOWN ACCORDION â€” Enhanced for mega menus
+    // 3. MOBILE DROPDOWN ACCORDION Ã¢â‚¬â€ Enhanced for mega menus
     // ============================================================
     const mobileToggles = document.querySelectorAll('.mobile-dropdown-toggle');
 
@@ -197,7 +197,7 @@
     });
 
     // ============================================================
-    // 3.5. ACTIVE PAGE INDICATOR â€” Auto-detect current page
+    // 3.5. ACTIVE PAGE INDICATOR Ã¢â‚¬â€ Auto-detect current page
     // ============================================================
     const setActivePage = () => {
         const currentPath = window.location.pathname;
@@ -225,7 +225,7 @@
     setActivePage();
 
     // ============================================================
-    // 3.6. KEYBOARD NAVIGATION â€” Enhanced accessibility
+    // 3.6. KEYBOARD NAVIGATION Ã¢â‚¬â€ Enhanced accessibility
     // ============================================================
     const setupKeyboardNav = () => {
         const navLinks = document.querySelectorAll('.XoHubSolutions-NavLink');
@@ -543,14 +543,14 @@
 
             searchInput.addEventListener('keydown', (e) => {
                 if (e.key === 'Enter' && searchInput.value.trim() !== '') {
-                    console.log('ðŸ” Searching for:', searchInput.value);
+                    console.log('Ã°Å¸â€Â Searching for:', searchInput.value);
                 }
             });
         }
     }
 
     // ============================================================
-    // 5. HERO â€” SCROLL-TRIGGERED ANIMATIONS (Intersection Observer)
+    // 5. HERO Ã¢â‚¬â€ SCROLL-TRIGGERED ANIMATIONS (Intersection Observer)
     // ============================================================
     const heroElements = [
         { el: heroBadge, delay: 0 },
@@ -615,7 +615,7 @@
     }
 
     // ============================================================
-    // 6. HERO â€” MOUSE PARALLAX (3D effect on orbit container)
+    // 6. HERO Ã¢â‚¬â€ MOUSE PARALLAX (3D effect on orbit container)
     // ============================================================
     if (orbitContainer && window.innerWidth > 992) {
         let mouseX = 0;
@@ -699,7 +699,7 @@
     }
 
     // ============================================================
-    // 7. HERO â€” CARD INTERACTION (Enhanced hover effects)
+    // 7. HERO Ã¢â‚¬â€ CARD INTERACTION (Enhanced hover effects)
     // ============================================================
     floatingCards.forEach((card) => {
         card.addEventListener('mouseenter', function () {
@@ -716,7 +716,7 @@
     });
 
     // ============================================================
-    // 8. STATISTICS â€” COUNT-UP ANIMATION (XoHubSolutions Impact Section)
+    // 8. STATISTICS Ã¢â‚¬â€ COUNT-UP ANIMATION (XoHubSolutions Impact Section)
     // ============================================================
     const XoHubSolutionsCounters = document.querySelectorAll('.XoHubSolutions-AnimatedCounter');
     let XoHubSolutionsCountersAnimated = false;
@@ -778,7 +778,7 @@
     }
 
     // ============================================================
-    // 9. TRUST SECTION â€” SCROLL-TRIGGERED FADE-UP (Cards)
+    // 9. TRUST SECTION Ã¢â‚¬â€ SCROLL-TRIGGERED FADE-UP (Cards)
     // ============================================================
     const trustCards = document.querySelectorAll('.stat-card, .feature-card');
     const trustBadges = document.querySelectorAll('.trusted-by__badge, .stats__badge, .features__badge');
@@ -821,7 +821,7 @@
     }
 
     // ============================================================
-    // 10. LOGO ITEM â€” Enhanced hover with tooltip effect
+    // 10. LOGO ITEM Ã¢â‚¬â€ Enhanced hover with tooltip effect
     // ============================================================
     const logoItems = document.querySelectorAll('.logo-item');
     logoItems.forEach((item) => {
@@ -836,10 +836,10 @@
         hamburger.setAttribute('aria-expanded', 'false');
     }
 
-    console.log('ðŸš€ XoHub Solutions â€” Full website initialized (Phases 1, 2, & 3).');
+    console.log('Ã°Å¸Å¡â‚¬ XoHub Solutions Ã¢â‚¬â€ Full website initialized (Phases 1, 2, & 3).');
 
     // ============================================================
-    // 12. TOP BAR â€” ANNOUNCEMENT TEXT ROTATOR (FIXED)
+    // 12. TOP BAR Ã¢â‚¬â€ ANNOUNCEMENT TEXT ROTATOR (FIXED)
     // ============================================================
     const initTextRotator = () => {
         // Check for reduced motion preference
@@ -856,10 +856,10 @@
 
         // Define the messages
         const messages = [
-            { text: 'ðŸš€ Building something amazing', highlight: 'amazing' },
+            { text: 'Ã°Å¸Å¡â‚¬ Building something amazing', highlight: 'amazing' },
             { text: 'Site under construction - Launching soon', highlight: 'Launching soon' },
             { text: 'Premium experience coming soon', highlight: 'Premium' },
-            { text: 'Â© 2026 XoHub Solutions', highlight: 'XoHub Solutions' }
+            { text: 'Ã‚Â© 2026 XoHub Solutions', highlight: 'XoHub Solutions' }
         ];
 
         // Find the top bar text element
@@ -1052,7 +1052,7 @@
     }
 
     // ============================================================
-    // 13. SERVICES SECTION â€” SCROLL-TRIGGERED ANIMATIONS
+    // 13. SERVICES SECTION Ã¢â‚¬â€ SCROLL-TRIGGERED ANIMATIONS
     // ============================================================
     const initServicesAnimations = () => {
     const serviceCards = document.querySelectorAll('.service-card');
@@ -1073,7 +1073,7 @@
         }
     });
 
-    // Set initial state for cards â€” use a per-card stagger capped at 50ms so
+    // Set initial state for cards Ã¢â‚¬â€ use a per-card stagger capped at 50ms so
     // the last card in a large grid never waits more than ~550ms total.
     serviceCards.forEach((card, index) => {
         card.style.opacity = '0';
@@ -1095,7 +1095,7 @@
                     }
                 });
 
-                // Animate cards with staggered delay â€” base delay reduced to 150ms
+                // Animate cards with staggered delay Ã¢â‚¬â€ base delay reduced to 150ms
                 serviceCards.forEach((card, index) => {
                     setTimeout(() => {
                         card.style.opacity = '1';
@@ -1134,7 +1134,7 @@ if (document.readyState === 'loading') {
 }
 
 // ============================================================
-// 14. WHY CHOOSE US â€” SCROLL-TRIGGERED ANIMATIONS
+// 14. WHY CHOOSE US Ã¢â‚¬â€ SCROLL-TRIGGERED ANIMATIONS
 // ============================================================
 const initWhyChooseUsAnimations = () => {
     const featureCards = document.querySelectorAll('.feature-card');
@@ -1219,7 +1219,7 @@ if (document.readyState === 'loading') {
 }
 
 // ============================================================
-// 15. FEATURED PRODUCTS â€” SCROLL-TRIGGERED ANIMATIONS
+// 15. FEATURED PRODUCTS Ã¢â‚¬â€ SCROLL-TRIGGERED ANIMATIONS
 // ============================================================
 const initFeaturedProductsAnimations = () => {
     const productCards = document.querySelectorAll('.product-card');
@@ -1288,7 +1288,7 @@ if (document.readyState === 'loading') {
 }
 
 // ============================================================
-// 16. DEVELOPMENT PROCESS â€” SCROLL-TRIGGERED ANIMATIONS
+// 16. DEVELOPMENT PROCESS Ã¢â‚¬â€ SCROLL-TRIGGERED ANIMATIONS
 // ============================================================
 const initDevelopmentProcessAnimations = () => {
     const processSteps = document.querySelectorAll('.process-step');
@@ -1381,7 +1381,7 @@ if (document.readyState === 'loading') {
 }
 
 // ============================================================
-// 17. TECHNOLOGIES â€” SCROLL-TRIGGERED ANIMATIONS
+// 17. TECHNOLOGIES Ã¢â‚¬â€ SCROLL-TRIGGERED ANIMATIONS
 // ============================================================
 const initTechnologiesAnimations = () => {
     const techCategories = document.querySelectorAll('.tech-category');
@@ -1502,7 +1502,7 @@ if (document.readyState === 'loading') {
 }
 
 // ============================================================
-// 18. INDUSTRIES â€” SCROLL-TRIGGERED ANIMATIONS
+// 18. INDUSTRIES Ã¢â‚¬â€ SCROLL-TRIGGERED ANIMATIONS
 // ============================================================
 const initIndustriesAnimations = () => {
     const industryCards = document.querySelectorAll('.industry-card');
@@ -1571,13 +1571,13 @@ if (document.readyState === 'loading') {
 }
 
 // ============================================================
-// 19. PORTFOLIO â€” SCROLL-TRIGGERED ANIMATIONS
+// 19. PORTFOLIO Ã¢â‚¬â€ SCROLL-TRIGGERED ANIMATIONS
 // ============================================================
 // DISABLED: Portfolio section now uses slider, must be visible immediately
 // Animation conflicts with slider initialization
 const initPortfolioAnimations = () => {
     // Animation disabled for slider implementation
-    console.log('ðŸ“‚ Portfolio animations disabled - slider active');
+    console.log('Ã°Å¸â€œâ€š Portfolio animations disabled - slider active');
 };
 
 // Do not initialize portfolio animations
@@ -1588,7 +1588,7 @@ const initPortfolioAnimations = () => {
 // }
 
 // ============================================================
-// 20. TESTIMONIALS â€” SCROLL-TRIGGERED ANIMATIONS
+// 20. TESTIMONIALS Ã¢â‚¬â€ SCROLL-TRIGGERED ANIMATIONS
 // ============================================================
 const initTestimonialsAnimations = () => {
     const testimonialCards = document.querySelectorAll('.testimonial-card');
@@ -1712,7 +1712,7 @@ if (document.readyState === 'loading') {
 }
 
 // ============================================================
-// 21. CTA â€” SCROLL-TRIGGERED ANIMATIONS
+// 21. CTA Ã¢â‚¬â€ SCROLL-TRIGGERED ANIMATIONS
 // ============================================================
 const initCtaAnimations = () => {
     const ctaContent = document.querySelector('.cta-section__content');
@@ -1785,7 +1785,7 @@ if (document.readyState === 'loading') {
 }
 
 // ============================================================
-// 22. FOOTER â€” NEWSLETTER & BACK TO TOP
+// 22. FOOTER Ã¢â‚¬â€ NEWSLETTER & BACK TO TOP
 // ============================================================
 const initFooterInteractions = () => {
     // ----- Newsletter Form -----
@@ -1822,7 +1822,7 @@ const initFooterInteractions = () => {
                 successEl.classList.remove('visible');
             }, 5000);
 
-            console.log('ðŸ“§ Newsletter subscription:', email);
+            console.log('Ã°Å¸â€œÂ§ Newsletter subscription:', email);
         });
 
         // Clear error on input
@@ -1918,7 +1918,7 @@ const initFooterInteractions = () => {
         footerObserver.observe(footerSection);
     }
 
-    console.log('ðŸš€ Footer interactions initialized.');
+    console.log('Ã°Å¸Å¡â‚¬ Footer interactions initialized.');
 };
 
 // Initialize footer interactions
@@ -1929,7 +1929,7 @@ if (document.readyState === 'loading') {
 }
 
 // ============================================================
-// 23. ABOUT HERO â€” SCROLL-TRIGGERED ANIMATIONS
+// 23. ABOUT HERO Ã¢â‚¬â€ SCROLL-TRIGGERED ANIMATIONS
 // ============================================================
 const initAboutHeroAnimations = () => {
     const aboutContent = document.querySelector('.about-hero__content');
@@ -2024,7 +2024,7 @@ if (document.readyState === 'loading') {
 }
 
 // ============================================================
-// 24. WHO WE ARE â€” SCROLL-TRIGGERED ANIMATIONS
+// 24. WHO WE ARE Ã¢â‚¬â€ SCROLL-TRIGGERED ANIMATIONS
 // ============================================================
 const initWhoWeAreAnimations = () => {
     const content = document.querySelector('.who-we-are__content');
@@ -2147,7 +2147,7 @@ if (document.readyState === 'loading') {
 }
 
 // ============================================================
-// 25. OUR STORY â€” SCROLL-TRIGGERED ANIMATIONS
+// 25. OUR STORY Ã¢â‚¬â€ SCROLL-TRIGGERED ANIMATIONS
 // ============================================================
 const initOurStoryAnimations = () => {
     const storyChapters = document.querySelectorAll('.story-chapter');
@@ -2250,7 +2250,7 @@ if (document.readyState === 'loading') {
 }
 
 // ============================================================
-// 26. MISSION & VISION â€” SCROLL-TRIGGERED ANIMATIONS
+// 26. MISSION & VISION Ã¢â‚¬â€ SCROLL-TRIGGERED ANIMATIONS
 // ============================================================
 const initMissionVisionAnimations = () => {
     const mvCards = document.querySelectorAll('.mv-card');
@@ -2319,7 +2319,7 @@ if (document.readyState === 'loading') {
 }
 
 // ============================================================
-// 27. CORE VALUES â€” SCROLL-TRIGGERED ANIMATIONS
+// 27. CORE VALUES Ã¢â‚¬â€ SCROLL-TRIGGERED ANIMATIONS
 // ============================================================
 const initCoreValuesAnimations = () => {
     const valueCards = document.querySelectorAll('.value-card');
@@ -2388,7 +2388,7 @@ if (document.readyState === 'loading') {
 }
 
 // ============================================================
-// 28. WHY CHOOSE â€” SCROLL-TRIGGERED ANIMATIONS & COUNTERS
+// 28. WHY CHOOSE Ã¢â‚¬â€ SCROLL-TRIGGERED ANIMATIONS & COUNTERS
 // ============================================================
 const initWhyChooseAnimations = () => {
     const whyCards = document.querySelectorAll('.why-card');
@@ -2509,7 +2509,7 @@ if (document.readyState === 'loading') {
 }
 
 // ============================================================
-// 29. MEET OUR TEAM â€” SCROLL-TRIGGERED ANIMATIONS
+// 29. MEET OUR TEAM Ã¢â‚¬â€ SCROLL-TRIGGERED ANIMATIONS
 // ============================================================
 const initMeetTeamAnimations = () => {
     const founderCard = document.querySelector('.founder-card');
@@ -2626,7 +2626,7 @@ if (document.readyState === 'loading') {
 }
 
 // ============================================================
-// 30. COMPANY TIMELINE â€” SCROLL-TRIGGERED ANIMATIONS
+// 30. COMPANY TIMELINE Ã¢â‚¬â€ SCROLL-TRIGGERED ANIMATIONS
 // ============================================================
 const initCompanyTimelineAnimations = () => {
     const timelineItems = document.querySelectorAll('.timeline__item');
@@ -2716,7 +2716,7 @@ if (document.readyState === 'loading') {
 
 
     // ============================================================
-    // 31. AWARDS & CERTIFICATIONS â€” SCROLL-TRIGGERED ANIMATIONS
+    // 31. AWARDS & CERTIFICATIONS Ã¢â‚¬â€ SCROLL-TRIGGERED ANIMATIONS
     // ============================================================
     const initAwardsCertificationsAnimations = () => {
         const acStats = document.querySelectorAll('.ac-stat__count');
@@ -2889,7 +2889,7 @@ if (document.readyState === 'loading') {
 }
 
 // ============================================================
-// 32. WORK CULTURE â€” SCROLL-TRIGGERED ANIMATIONS
+// 32. WORK CULTURE Ã¢â‚¬â€ SCROLL-TRIGGERED ANIMATIONS
 // ============================================================
 const initWorkCultureAnimations = () => {
     const cultureCards = document.querySelectorAll('.culture-card');
@@ -3018,7 +3018,7 @@ if (document.readyState === 'loading') {
 }
 
 // ============================================================
-// 33. CAREERS HERO â€” SCROLL-TRIGGERED ANIMATIONS
+// 33. CAREERS HERO Ã¢â‚¬â€ SCROLL-TRIGGERED ANIMATIONS
 // ============================================================
 const initCareersHeroAnimations = () => {
     const careersContent = document.querySelector('.careers-hero__content');
@@ -3120,7 +3120,7 @@ const initCareersHeroAnimations = () => {
     }
 };
 
-// Initialize Careers Hero animations â€” only on careers page
+// Initialize Careers Hero animations Ã¢â‚¬â€ only on careers page
 if (document.getElementById('careers-hero')) {
     if (document.readyState === 'loading') {
         document.addEventListener('DOMContentLoaded', initCareersHeroAnimations);
@@ -3130,7 +3130,7 @@ if (document.getElementById('careers-hero')) {
 }
 
 // ============================================================
-// 34. WHY JOIN â€” SCROLL-TRIGGERED ANIMATIONS
+// 34. WHY JOIN Ã¢â‚¬â€ SCROLL-TRIGGERED ANIMATIONS
 // ============================================================
 const initWhyJoinAnimations = () => {
     const joinCards = document.querySelectorAll('.join-card');
@@ -3229,7 +3229,7 @@ const initWhyJoinAnimations = () => {
     }
 };
 
-// Initialize Why Join animations â€” only on careers page
+// Initialize Why Join animations Ã¢â‚¬â€ only on careers page
 if (document.getElementById('why-join')) {
     if (document.readyState === 'loading') {
         document.addEventListener('DOMContentLoaded', initWhyJoinAnimations);
@@ -3239,7 +3239,7 @@ if (document.getElementById('why-join')) {
 }
 
 // ============================================================
-// 35. BENEFITS & PERKS â€” SCROLL-TRIGGERED ANIMATIONS
+// 35. BENEFITS & PERKS Ã¢â‚¬â€ SCROLL-TRIGGERED ANIMATIONS
 // ============================================================
 const initBenefitsPerksAnimations = () => {
     const benefitCards = document.querySelectorAll('.benefit-card');
@@ -3322,7 +3322,7 @@ const initBenefitsPerksAnimations = () => {
     }
 };
 
-// Initialize Benefits & Perks animations â€” only on careers page
+// Initialize Benefits & Perks animations Ã¢â‚¬â€ only on careers page
 if (document.getElementById('benefits-perks')) {
     if (document.readyState === 'loading') {
         document.addEventListener('DOMContentLoaded', initBenefitsPerksAnimations);
@@ -3332,7 +3332,7 @@ if (document.getElementById('benefits-perks')) {
 }
 
 // ============================================================
-// 36. OPEN POSITIONS â€” FILTER & ANIMATIONS
+// 36. OPEN POSITIONS Ã¢â‚¬â€ FILTER & ANIMATIONS
 // ============================================================
 const initOpenPositions = () => {
     const jobCards = document.querySelectorAll('.job-card');
@@ -3521,10 +3521,10 @@ const initOpenPositions = () => {
         opObserver.observe(opSection);
     }
 
-    console.log('ðŸ’¼ Open Positions initialized with', jobCards.length, 'jobs.');
+    console.log('Ã°Å¸â€™Â¼ Open Positions initialized with', jobCards.length, 'jobs.');
 };
 
-// Initialize Open Positions â€” only on careers page
+// Initialize Open Positions Ã¢â‚¬â€ only on careers page
 if (document.getElementById('open-positions')) {
     if (document.readyState === 'loading') {
         document.addEventListener('DOMContentLoaded', initOpenPositions);
@@ -3534,7 +3534,7 @@ if (document.getElementById('open-positions')) {
 }
 
     // ============================================================
-    // 37. HIRING PROCESS â€” SCROLL-TRIGGERED ANIMATIONS
+    // 37. HIRING PROCESS Ã¢â‚¬â€ SCROLL-TRIGGERED ANIMATIONS
     // ============================================================
     const initHiringProcessAnimations = () => {
         const hpSteps = document.querySelectorAll('.hp-step');
@@ -3636,10 +3636,10 @@ if (document.getElementById('open-positions')) {
             hpObserver.observe(hpSection);
         }
 
-        console.log('â³ Hiring Process timeline initialized.');
+        console.log('Ã¢ÂÂ³ Hiring Process timeline initialized.');
     };
 
-    // Initialize Hiring Process animations â€” only on careers page
+    // Initialize Hiring Process animations Ã¢â‚¬â€ only on careers page
     if (document.getElementById('hiring-process') || document.getElementById('how-to-join')) {
         const hpTarget = document.getElementById('hiring-process') || document.getElementById('how-to-join');
         if (document.readyState === 'loading') {
@@ -3650,7 +3650,7 @@ if (document.getElementById('open-positions')) {
     }
 
         // ============================================================
-    // 38. CAREERS FAQ â€” ACCORDION & ANIMATIONS
+    // 38. CAREERS FAQ Ã¢â‚¬â€ ACCORDION & ANIMATIONS
     // ============================================================
     const initCareersFaq = () => {
         const faqItems = document.querySelectorAll('.faq-item');
@@ -3780,10 +3780,10 @@ if (document.getElementById('open-positions')) {
             faqObserver.observe(faqSection);
         }
 
-        console.log('â“ Careers FAQ initialized with', faqItems.length, 'questions.');
+        console.log('Ã¢Ââ€œ Careers FAQ initialized with', faqItems.length, 'questions.');
     };
 
-    // Initialize Careers FAQ â€” only run on careers page
+    // Initialize Careers FAQ Ã¢â‚¬â€ only run on careers page
     if (document.getElementById('careers-faq') || document.getElementById('program-faq')) {
         if (document.readyState === 'loading') {
             document.addEventListener('DOMContentLoaded', initCareersFaq);
@@ -3793,7 +3793,7 @@ if (document.getElementById('open-positions')) {
     }
 
         // ============================================================
-    // 39. FINAL CTA â€” SCROLL-TRIGGERED ANIMATIONS
+    // 39. FINAL CTA Ã¢â‚¬â€ SCROLL-TRIGGERED ANIMATIONS
     // ============================================================
     const initCareersCtaAnimations = () => {
         const ctaBanner = document.querySelector('.careers-cta__banner');
@@ -3922,10 +3922,10 @@ if (document.getElementById('open-positions')) {
             ctaObserver.observe(ctaSection);
         }
 
-        console.log('ðŸš€ Final CTA section initialized.');
+        console.log('Ã°Å¸Å¡â‚¬ Final CTA section initialized.');
     };
 
-    // Initialize Final CTA animations â€” only on careers page
+    // Initialize Final CTA animations Ã¢â‚¬â€ only on careers page
     if (document.getElementById('careers-cta')) {
         if (document.readyState === 'loading') {
             document.addEventListener('DOMContentLoaded', initCareersCtaAnimations);
@@ -4224,14 +4224,14 @@ START: Project Categories Filter JavaScript
     }
   }
 
-  // --- Filtering Logic (Futureâ€‘ready for Laravel) ---
+  // --- Filtering Logic (FutureÃ¢â‚¬â€˜ready for Laravel) ---
   const filterChips = document.querySelectorAll('.filter-chip');
   const projectCards = document.querySelectorAll('.project-card');
   const activeCountEl = document.getElementById('filterActiveCount');
 
   if (!filterChips.length || !projectCards.length) return;
 
-  // âš¡ï¸ Category mapping â€“ replace with API data later
+  // Ã¢Å¡Â¡Ã¯Â¸Â Category mapping Ã¢â‚¬â€œ replace with API data later
   const projectCategoryMap = [
     ['web-development', 'enterprise-systems', 'cloud-solutions'],          // Healthcare
     ['ai-solutions', 'business-automation', 'saas-platforms'],            // AI Support
@@ -4733,6 +4733,7 @@ START: Frequently Asked Questions JavaScript
       if (item !== exceptItem && item.classList.contains('active')) {
         const btn = item.querySelector('.faq-question');
         const answer = item.querySelector('.faq-answer-wrapper');
+        if (!btn || !answer) return;
         item.classList.remove('active');
         btn.setAttribute('aria-expanded', 'false');
         answer.setAttribute('hidden', '');
@@ -4745,6 +4746,7 @@ START: Frequently Asked Questions JavaScript
     const isActive = item.classList.contains('active');
     const btn = item.querySelector('.faq-question');
     const answer = item.querySelector('.faq-answer-wrapper');
+    if (!btn || !answer) return;
 
     closeAllExcept(item);
 
@@ -4767,6 +4769,8 @@ START: Frequently Asked Questions JavaScript
 
   accordionItems.forEach(item => {
     const btn = item.querySelector('.faq-question');
+    if (!btn) return; // Skip items without .faq-question (e.g. webdev FAQ uses .faq-item__trigger)
+    
     btn.addEventListener('click', () => toggleItem(item));
 
     // Allow keyboard activation
@@ -4826,7 +4830,7 @@ START: Portfolio Hero Banner JavaScript
 ================================================== */
 
     // ============================================================
-    // 40. PORTFOLIO HERO â€” SCROLL-TRIGGERED ANIMATIONS
+    // 40. PORTFOLIO HERO Ã¢â‚¬â€ SCROLL-TRIGGERED ANIMATIONS
     // ============================================================
     const initPortfolioHeroAnimations = () => {
         const phContent = document.querySelector('.portfolio-hero__content');
@@ -4912,7 +4916,7 @@ START: Portfolio Hero Banner JavaScript
             phObserver.observe(phSection);
         }
 
-        console.log('ðŸ“‚ Portfolio Hero initialized.');
+        console.log('Ã°Å¸â€œâ€š Portfolio Hero initialized.');
     };
 
     // Initialize Portfolio Hero animations
@@ -4931,7 +4935,7 @@ START: Portfolio Statistics JavaScript
 ================================================== */
 
     // ============================================================
-    // 41. PORTFOLIO STATISTICS â€” COUNTER ANIMATIONS
+    // 41. PORTFOLIO STATISTICS Ã¢â‚¬â€ COUNTER ANIMATIONS
     // ============================================================
     const initPortfolioStats = () => {
         const statNumbers = document.querySelectorAll('.stat-number');
@@ -5059,7 +5063,7 @@ START: Portfolio Statistics JavaScript
             psObserver.observe(psSection);
         }
 
-        console.log('ðŸ“Š Portfolio Statistics initialized.');
+        console.log('Ã°Å¸â€œÅ  Portfolio Statistics initialized.');
     };
 
     // Initialize Portfolio Statistics
@@ -5078,7 +5082,7 @@ START: Portfolio Categories & Filters JavaScript
 ================================================== */
 
     // ============================================================
-    // 42. PORTFOLIO FILTERS â€” CATEGORY FILTERING
+    // 42. PORTFOLIO FILTERS Ã¢â‚¬â€ CATEGORY FILTERING
     // ============================================================
     const initPortfolioFilters = () => {
         const filterButtons = document.querySelectorAll('.filter-btn');
@@ -5284,7 +5288,7 @@ START: Portfolio Categories & Filters JavaScript
             pfObserver.observe(pfSection);
         }
 
-        console.log('ðŸ” Portfolio Filters initialized with', projectCards.length, 'projects.');
+        console.log('Ã°Å¸â€Â Portfolio Filters initialized with', projectCards.length, 'projects.');
     };
 
     // Initialize Portfolio Filters
@@ -5303,7 +5307,7 @@ START: Featured Projects Showcase JavaScript
 ================================================== */
 
     // ============================================================
-    // 43. FEATURED PROJECTS â€” SCROLL-TRIGGERED ANIMATIONS
+    // 43. FEATURED PROJECTS Ã¢â‚¬â€ SCROLL-TRIGGERED ANIMATIONS
     // ============================================================
     const initFeaturedProjects = () => {
         const projectCards = document.querySelectorAll('.project-card');
@@ -5379,7 +5383,7 @@ START: Featured Projects Showcase JavaScript
             fpObserver.observe(fpSection);
         }
 
-        console.log('ðŸš€ Featured Projects Showcase initialized with', projectCards.length, 'projects.');
+        console.log('Ã°Å¸Å¡â‚¬ Featured Projects Showcase initialized with', projectCards.length, 'projects.');
     };
 
     // Initialize Featured Projects
@@ -5398,7 +5402,7 @@ START: Interactive Portfolio Gallery JavaScript
 ================================================== */
 
     // ============================================================
-    // 44. INTERACTIVE PORTFOLIO GALLERY â€” LOAD MORE
+    // 44. INTERACTIVE PORTFOLIO GALLERY Ã¢â‚¬â€ LOAD MORE
     // ============================================================
     const initPortfolioGallery = () => {
         const grid = document.getElementById('gallery-grid');
@@ -5469,7 +5473,7 @@ START: Interactive Portfolio Gallery JavaScript
 
                 updateResultsCount();
 
-                console.log(`ðŸ“‚ Loaded ${batch.length} more projects. Total: ${currentlyVisible}`);
+                console.log(`Ã°Å¸â€œâ€š Loaded ${batch.length} more projects. Total: ${currentlyVisible}`);
             }, 800); // Simulated network delay
         };
 
@@ -5575,7 +5579,7 @@ START: Interactive Portfolio Gallery JavaScript
             pgObserver.observe(pgSection);
         }
 
-        console.log('ðŸ“‚ Interactive Portfolio Gallery initialized with', totalCards, 'projects.');
+        console.log('Ã°Å¸â€œâ€š Interactive Portfolio Gallery initialized with', totalCards, 'projects.');
     };
 
     // Initialize Portfolio Gallery
@@ -5594,7 +5598,7 @@ START: Technologies Used Across Our Portfolio JavaScript
 ================================================== */
 
     // ============================================================
-    // 45. PORTFOLIO TECHNOLOGIES â€” SCROLL-TRIGGERED ANIMATIONS
+    // 45. PORTFOLIO TECHNOLOGIES Ã¢â‚¬â€ SCROLL-TRIGGERED ANIMATIONS
     // ============================================================
     const initPortfolioTechnologies = () => {
         const techCategories = document.querySelectorAll('.tech-category');
@@ -5686,7 +5690,7 @@ START: Technologies Used Across Our Portfolio JavaScript
             ptObserver.observe(ptSection);
         }
 
-        console.log('ðŸ› ï¸ Portfolio Technologies initialized with', techCategories.length, 'categories.');
+        console.log('Ã°Å¸â€ºÂ Ã¯Â¸Â Portfolio Technologies initialized with', techCategories.length, 'categories.');
     };
 
     // Initialize Portfolio Technologies
@@ -5705,7 +5709,7 @@ START: Client Results & Business Impact JavaScript
 ================================================== */
 
     // ============================================================
-    // 46. BUSINESS IMPACT â€” COUNTER & SCROLL ANIMATIONS
+    // 46. BUSINESS IMPACT Ã¢â‚¬â€ COUNTER & SCROLL ANIMATIONS
     // ============================================================
     const initBusinessImpact = () => {
         const metricNumbers = document.querySelectorAll('.metric-number');
@@ -5821,7 +5825,7 @@ START: Client Results & Business Impact JavaScript
             biObserver.observe(biSection);
         }
 
-        console.log('ðŸ’¼ Business Impact section initialized.');
+        console.log('Ã°Å¸â€™Â¼ Business Impact section initialized.');
     };
 
     // Initialize Business Impact
@@ -5840,7 +5844,7 @@ START: Portfolio FAQ JavaScript
 ================================================== */
 
     // ============================================================
-    // 47. PORTFOLIO FAQ â€” ACCORDION & ANIMATIONS
+    // 47. PORTFOLIO FAQ Ã¢â‚¬â€ ACCORDION & ANIMATIONS
     // ============================================================
     const initPortfolioFaq = () => {
         const faqItems = document.querySelectorAll('.faq-item');
@@ -5969,10 +5973,10 @@ START: Portfolio FAQ JavaScript
             pfObserver.observe(pfSection);
         }
 
-        console.log('â“ Portfolio FAQ initialized with', faqItems.length, 'questions.');
+        console.log('Ã¢Ââ€œ Portfolio FAQ initialized with', faqItems.length, 'questions.');
     };
 
-    // Initialize Portfolio FAQ â€” only run on portfolio page
+    // Initialize Portfolio FAQ Ã¢â‚¬â€ only run on portfolio page
     if (document.querySelector('.portfolio-faq__accordion, .portfolio-faq__grid')) {
         if (document.readyState === 'loading') {
             document.addEventListener('DOMContentLoaded', initPortfolioFaq);
@@ -5990,7 +5994,7 @@ START: Blog Hero Banner JavaScript
 ================================================== */
 
     // ============================================================
-    // 49. BLOG HERO â€” SCROLL-TRIGGERED ANIMATIONS & SEARCH
+    // 49. BLOG HERO Ã¢â‚¬â€ SCROLL-TRIGGERED ANIMATIONS & SEARCH
     // ============================================================
     const initBlogHero = () => {
         const bhContent = document.querySelector('.blog-hero__content');
@@ -6126,7 +6130,7 @@ START: Blog Hero Banner JavaScript
                 e.preventDefault();
                 const query = searchInput.value.trim();
                 if (query) {
-                    console.log('ðŸ” Blog search:', query);
+                    console.log('Ã°Å¸â€Â Blog search:', query);
                     // Future: AJAX search integration
                 }
             });
@@ -6136,14 +6140,14 @@ START: Blog Hero Banner JavaScript
                     e.preventDefault();
                     const query = this.value.trim();
                     if (query) {
-                        console.log('ðŸ” Blog search:', query);
+                        console.log('Ã°Å¸â€Â Blog search:', query);
                         // Future: AJAX search integration
                     }
                 }
             });
         }
 
-        console.log('ðŸ“š Blog Knowledge Hub initialized.');
+        console.log('Ã°Å¸â€œÅ¡ Blog Knowledge Hub initialized.');
     };
 
     // Initialize Blog Hero
@@ -6162,7 +6166,7 @@ START: Featured Article JavaScript
 ================================================== */
 
     // ============================================================
-    // 50. FEATURED ARTICLE â€” SCROLL-TRIGGERED ANIMATIONS
+    // 50. FEATURED ARTICLE Ã¢â‚¬â€ SCROLL-TRIGGERED ANIMATIONS
     // ============================================================
     const initFeaturedArticle = () => {
         const mainArticle = document.querySelector('.article-card--featured');
@@ -6287,7 +6291,7 @@ START: Featured Article JavaScript
             });
         }
 
-        console.log('â­ Featured Article section initialized.');
+        console.log('Ã¢Â­Â Featured Article section initialized.');
     };
 
     // Initialize Featured Article
@@ -6306,7 +6310,7 @@ START: Blog Categories Hub JavaScript
 ================================================== */
 
     // ============================================================
-    // 51. BLOG CATEGORIES â€” FILTER & ANIMATIONS
+    // 51. BLOG CATEGORIES Ã¢â‚¬â€ FILTER & ANIMATIONS
     // ============================================================
     const initBlogCategories = () => {
         const categoryCards = document.querySelectorAll('.category-card');
@@ -6446,7 +6450,7 @@ START: Blog Categories Hub JavaScript
             bcObserver.observe(bcSection);
         }
 
-        console.log('ðŸ“‚ Blog Categories Hub initialized with', categoryCards.length, 'categories.');
+        console.log('Ã°Å¸â€œâ€š Blog Categories Hub initialized with', categoryCards.length, 'categories.');
     };
 
     // Initialize Blog Categories
@@ -6584,7 +6588,7 @@ START: Advanced Search & Smart Filters JavaScript
             voiceBtn.addEventListener('click', function() {
                 if ('webkitSpeechRecognition' in window || 'SpeechRecognition' in window) {
                     // Placeholder for future voice search implementation
-                    console.log('ðŸŽ¤ Voice search activated');
+                    console.log('Ã°Å¸Å½Â¤ Voice search activated');
                     this.style.color = 'var(--color-lime)';
                     setTimeout(() => {
                         this.style.color = '';
@@ -6721,7 +6725,7 @@ START: Advanced Search & Smart Filters JavaScript
                 showEmptyState(false);
             }
 
-            console.log('ðŸ” Search performed:', { searchTerm, filters: activeFilters });
+            console.log('Ã°Å¸â€Â Search performed:', { searchTerm, filters: activeFilters });
         };
 
         const applyFilters = () => {
@@ -6750,7 +6754,7 @@ START: Advanced Search & Smart Filters JavaScript
                 'most-viewed': 'Most Viewed',
                 'trending': 'Trending',
                 'editors-pick': 'Editor\'s Pick',
-                'a-z': 'Aâ€“Z'
+                'a-z': 'AÃ¢â‚¬â€œZ'
             };
             const sortLabel = document.querySelector('.summary-right strong');
             if (sortLabel) {
@@ -7017,7 +7021,7 @@ START: Advanced Search & Smart Filters JavaScript
             bsObserver.observe(bsSection);
         }
 
-        console.log('ðŸ” Advanced Search & Smart Filters initialized.');
+        console.log('Ã°Å¸â€Â Advanced Search & Smart Filters initialized.');
     };
 
     // Initialize Blog Search
@@ -7036,7 +7040,7 @@ START: Latest Articles Grid JavaScript
 ================================================== */
 
     // ============================================================
-    // 53. LATEST ARTICLES GRID â€” LOAD MORE & INTERACTIONS
+    // 53. LATEST ARTICLES GRID Ã¢â‚¬â€ LOAD MORE & INTERACTIONS
     // ============================================================
     const initBlogFeed = () => {
         const feedGrid = document.getElementById('feed-grid');
@@ -7331,7 +7335,7 @@ START: Latest Articles Grid JavaScript
             bfObserver.observe(bfSection);
         }
 
-        console.log('ðŸ“° Latest Articles Feed initialized with', allCards.length, 'articles.');
+        console.log('Ã°Å¸â€œÂ° Latest Articles Feed initialized with', allCards.length, 'articles.');
     };
 
     // Initialize Blog Feed
@@ -7350,7 +7354,7 @@ START: Featured Learning Collections JavaScript
 ================================================== */
 
     // ============================================================
-    // 54. LEARNING COLLECTIONS â€” SCROLL ANIMATIONS & INTERACTIONS
+    // 54. LEARNING COLLECTIONS Ã¢â‚¬â€ SCROLL ANIMATIONS & INTERACTIONS
     // ============================================================
     const initLearningCollections = () => {
         const collectionCards = document.querySelectorAll('.collection-card');
@@ -7514,7 +7518,7 @@ START: Featured Learning Collections JavaScript
             lcObserver.observe(lcSection);
         }
 
-        console.log('ðŸ“š Learning Collections initialized with', collectionCards.length, 'collections.');
+        console.log('Ã°Å¸â€œÅ¡ Learning Collections initialized with', collectionCards.length, 'collections.');
     };
 
     // Initialize Learning Collections
@@ -7533,7 +7537,7 @@ START: Trending Articles, Popular Topics & Editor's Choice JavaScript
 ================================================== */
 
     // ============================================================
-    // 55. TRENDING CONTENT â€” CAROUSEL & INTERACTIONS
+    // 55. TRENDING CONTENT Ã¢â‚¬â€ CAROUSEL & INTERACTIONS
     // ============================================================
     const initTrendingContent = () => {
         const track = document.getElementById('carousel-track');
@@ -7663,7 +7667,7 @@ START: Trending Articles, Popular Topics & Editor's Choice JavaScript
         topicItems.forEach((item) => {
             item.addEventListener('click', function() {
                 const topic = this.textContent.trim();
-                console.log('ðŸ” Topic clicked:', topic);
+                console.log('Ã°Å¸â€Â Topic clicked:', topic);
                 // Future: Filter articles by topic
                 this.style.color = 'var(--color-lime-dark)';
                 setTimeout(() => {
@@ -7770,7 +7774,7 @@ START: Trending Articles, Popular Topics & Editor's Choice JavaScript
             tcObserver.observe(tcSection);
         }
 
-        console.log('ðŸ”¥ Trending Content section initialized.');
+        console.log('Ã°Å¸â€Â¥ Trending Content section initialized.');
     };
 
     // Initialize Trending Content
@@ -7789,7 +7793,7 @@ START: Newsletter, Community & Content Subscription Hub JavaScript
 ================================================== */
 
     // ============================================================
-    // 56. COMMUNITY SUBSCRIPTION â€” FORM HANDLING & ANIMATIONS
+    // 56. COMMUNITY SUBSCRIPTION Ã¢â‚¬â€ FORM HANDLING & ANIMATIONS
     // ============================================================
     const initCommunitySubscription = () => {
         const form = document.getElementById('subscription-form');
@@ -7845,7 +7849,7 @@ START: Newsletter, Community & Content Subscription Hub JavaScript
                     });
 
                     // Log subscription data (future Laravel integration)
-                    console.log('ðŸ“§ Subscription Data:', {
+                    console.log('Ã°Å¸â€œÂ§ Subscription Data:', {
                         name: name,
                         email: email,
                         company: document.getElementById('subscriber-company')?.value || '',
@@ -7858,7 +7862,7 @@ START: Newsletter, Community & Content Subscription Hub JavaScript
                     subscribeBtn.classList.remove('loading');
                     subscribeBtn.disabled = false;
                     subscribeBtn.classList.add('success');
-                    subscribeBtn.querySelector('.btn-text').textContent = 'âœ“ Subscribed!';
+                    subscribeBtn.querySelector('.btn-text').textContent = 'Ã¢Å“â€œ Subscribed!';
 
                     successMsg.style.display = 'flex';
                     successMsg.querySelector('span').textContent =
@@ -8038,7 +8042,7 @@ START: Newsletter, Community & Content Subscription Hub JavaScript
             csObserver.observe(csSection);
         }
 
-        console.log('ðŸ“¬ Community Subscription Hub initialized.');
+        console.log('Ã°Å¸â€œÂ¬ Community Subscription Hub initialized.');
     };
 
     // Initialize Community Subscription
@@ -8057,7 +8061,7 @@ START: Meet Our Authors & Expert Contributors JavaScript
 ================================================== */
 
     // ============================================================
-    // 57. MEET AUTHORS â€” SCROLL ANIMATIONS & INTERACTIONS
+    // 57. MEET AUTHORS Ã¢â‚¬â€ SCROLL ANIMATIONS & INTERACTIONS
     // ============================================================
     const initMeetAuthors = () => {
         const authorCards = document.querySelectorAll('.author-card');
@@ -8144,7 +8148,7 @@ START: Meet Our Authors & Expert Contributors JavaScript
         contributionBadges.forEach((badge) => {
             badge.addEventListener('click', function() {
                 const text = this.textContent.trim();
-                console.log('ðŸ” Filter by contribution:', text);
+                console.log('Ã°Å¸â€Â Filter by contribution:', text);
                 this.style.color = 'var(--color-lime-dark)';
                 this.style.borderColor = 'var(--color-lime)';
                 setTimeout(() => {
@@ -8232,7 +8236,7 @@ START: Meet Our Authors & Expert Contributors JavaScript
             maObserver.observe(maSection);
         }
 
-        console.log('âœï¸ Meet Our Authors section initialized with', authorCards.length, 'authors.');
+        console.log('Ã¢Å“ÂÃ¯Â¸Â Meet Our Authors section initialized with', authorCards.length, 'authors.');
     };
 
     // Initialize Meet Authors
@@ -8251,7 +8255,7 @@ START: Blog Statistics, Knowledge Impact & Final CTA JavaScript
 ================================================== */
 
     // ============================================================
-    // 58. BLOG IMPACT â€” COUNTER ANIMATIONS & INTERACTIONS
+    // 58. BLOG IMPACT Ã¢â‚¬â€ COUNTER ANIMATIONS & INTERACTIONS
     // ============================================================
     const initBlogImpact = () => {
         const statNumbers = document.querySelectorAll('#blog-impact .stat-number');
@@ -8340,7 +8344,7 @@ START: Blog Statistics, Knowledge Impact & Final CTA JavaScript
         trustItems.forEach((item) => {
             item.addEventListener('click', function() {
                 const text = this.querySelector('.trust-item__text')?.textContent || '';
-                console.log('ðŸ” Trust indicator clicked:', text);
+                console.log('Ã°Å¸â€Â Trust indicator clicked:', text);
                 this.style.color = 'var(--color-lime-dark)';
                 setTimeout(() => {
                     this.style.color = '';
@@ -8352,7 +8356,7 @@ START: Blog Statistics, Knowledge Impact & Final CTA JavaScript
         journeySteps.forEach((step) => {
             step.addEventListener('click', function() {
                 const label = this.querySelector('.journey-step__label')?.textContent || '';
-                console.log('ðŸ“ Journey step clicked:', label);
+                console.log('Ã°Å¸â€œÂ Journey step clicked:', label);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.1)';
                 setTimeout(() => {
@@ -8367,7 +8371,7 @@ START: Blog Statistics, Knowledge Impact & Final CTA JavaScript
             link.addEventListener('click', function(e) {
                 e.preventDefault();
                 const text = this.querySelector('.quick-link__text')?.textContent || '';
-                console.log('ðŸ”— Quick link clicked:', text);
+                console.log('Ã°Å¸â€â€” Quick link clicked:', text);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 setTimeout(() => {
@@ -8455,7 +8459,7 @@ START: Blog Statistics, Knowledge Impact & Final CTA JavaScript
             biObserver.observe(biSection);
         }
 
-        console.log('ðŸ“Š Blog Impact & Final CTA section initialized.');
+        console.log('Ã°Å¸â€œÅ  Blog Impact & Final CTA section initialized.');
     };
 
     // Initialize Blog Impact
@@ -8474,7 +8478,7 @@ START: Documentation Hero Banner JavaScript
 ================================================== */
 
     // ============================================================
-    // 59. DOCUMENTATION HERO â€” ANIMATIONS & INTERACTIONS
+    // 59. DOCUMENTATION HERO Ã¢â‚¬â€ ANIMATIONS & INTERACTIONS
     // ============================================================
     const initDocsHero = () => {
         const dhContent = document.querySelector('.docs-hero__content');
@@ -8568,7 +8572,7 @@ START: Documentation Hero Banner JavaScript
                     e.preventDefault();
                     const query = this.value.trim();
                     if (query) {
-                        console.log('ðŸ” Docs search:', query);
+                        console.log('Ã°Å¸â€Â Docs search:', query);
                     }
                 }
             });
@@ -8581,7 +8585,7 @@ START: Documentation Hero Banner JavaScript
                 if (searchInput) {
                     const query = searchInput.value.trim();
                     if (query) {
-                        console.log('ðŸ” Docs search:', query);
+                        console.log('Ã°Å¸â€Â Docs search:', query);
                     }
                 }
             });
@@ -8591,7 +8595,7 @@ START: Documentation Hero Banner JavaScript
         if (searchVoice) {
             searchVoice.addEventListener('click', function() {
                 if ('webkitSpeechRecognition' in window || 'SpeechRecognition' in window) {
-                    console.log('ðŸŽ¤ Voice search activated');
+                    console.log('Ã°Å¸Å½Â¤ Voice search activated');
                     this.style.color = 'var(--color-lime)';
                     setTimeout(() => {
                         this.style.color = '';
@@ -8615,7 +8619,7 @@ START: Documentation Hero Banner JavaScript
                     if (searchRecent) {
                         searchRecent.style.display = 'flex';
                     }
-                    console.log('ðŸ” Recent search:', term);
+                    console.log('Ã°Å¸â€Â Recent search:', term);
                 }
             });
         });
@@ -8625,7 +8629,7 @@ START: Documentation Hero Banner JavaScript
         quickChips.forEach((chip) => {
             chip.addEventListener('click', function() {
                 const term = this.textContent.trim();
-                console.log('ðŸ” Quick access:', term);
+                console.log('Ã°Å¸â€Â Quick access:', term);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.color = 'var(--color-lime-dark)';
                 setTimeout(() => {
@@ -8729,7 +8733,7 @@ START: Documentation Hero Banner JavaScript
             dhObserver.observe(dhSection);
         }
 
-        console.log('ðŸ“š Documentation Hero initialized.');
+        console.log('Ã°Å¸â€œÅ¡ Documentation Hero initialized.');
     };
 
     // Initialize Documentation Hero
@@ -8748,7 +8752,7 @@ START: Documentation Categories Hub JavaScript
 ================================================== */
 
     // ============================================================
-    // 60. DOCUMENTATION CATEGORIES â€” FILTER & ANIMATIONS
+    // 60. DOCUMENTATION CATEGORIES Ã¢â‚¬â€ FILTER & ANIMATIONS
     // ============================================================
     const initDocsCategories = () => {
         const categoryCards = document.querySelectorAll('.category-card');
@@ -8966,7 +8970,7 @@ START: Documentation Categories Hub JavaScript
             dcObserver.observe(dcSection);
         }
 
-        console.log('ðŸ“‚ Documentation Categories Hub initialized with', categoryCards.length, 'categories.');
+        console.log('Ã°Å¸â€œâ€š Documentation Categories Hub initialized with', categoryCards.length, 'categories.');
     };
 
     // Initialize Documentation Categories
@@ -8985,7 +8989,7 @@ START: Quick Start Guides & Developer Onboarding JavaScript
 ================================================== */
 
     // ============================================================
-    // 61. QUICK START â€” TIMELINE ANIMATION & INTERACTIONS
+    // 61. QUICK START Ã¢â‚¬â€ TIMELINE ANIMATION & INTERACTIONS
     // ============================================================
     const initQuickStart = () => {
         const timelineSteps = document.querySelectorAll('.timeline-step');
@@ -9012,7 +9016,7 @@ START: Quick Start Guides & Developer Onboarding JavaScript
             item.addEventListener('click', function(e) {
                 e.preventDefault();
                 const label = this.querySelector('.resource-item__label')?.textContent || '';
-                console.log('ðŸ“¦ Quick resource clicked:', label);
+                console.log('Ã°Å¸â€œÂ¦ Quick resource clicked:', label);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 setTimeout(() => {
@@ -9194,7 +9198,7 @@ START: Quick Start Guides & Developer Onboarding JavaScript
             qsObserver.observe(qsSection);
         }
 
-        console.log('ðŸš€ Quick Start & Developer Onboarding initialized.');
+        console.log('Ã°Å¸Å¡â‚¬ Quick Start & Developer Onboarding initialized.');
     };
 
     // Initialize Quick Start
@@ -9213,7 +9217,7 @@ START: Documentation Explorer & Interactive Navigation JavaScript
 ================================================== */
 
     // ============================================================
-    // 62. DOCUMENTATION EXPLORER â€” NAVIGATION & INTERACTIONS
+    // 62. DOCUMENTATION EXPLORER Ã¢â‚¬â€ NAVIGATION & INTERACTIONS
     // ============================================================
     const initDocsExplorer = () => {
         // Sidebar tree toggle
@@ -9278,7 +9282,7 @@ START: Documentation Explorer & Interactive Navigation JavaScript
         quickActions.forEach((action) => {
             action.addEventListener('click', function() {
                 const label = this.querySelector('.quick-action__label')?.textContent || '';
-                console.log('âš¡ Quick action:', label);
+                console.log('Ã¢Å¡Â¡ Quick action:', label);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 setTimeout(() => {
@@ -9293,7 +9297,7 @@ START: Documentation Explorer & Interactive Navigation JavaScript
         actionBtns.forEach((btn) => {
             btn.addEventListener('click', function() {
                 const label = this.textContent.trim();
-                console.log('ðŸ”§ Action button:', label);
+                console.log('Ã°Å¸â€Â§ Action button:', label);
                 this.style.background = 'var(--color-lime)';
                 this.style.color = 'var(--color-charcoal)';
                 this.style.borderColor = 'var(--color-lime)';
@@ -9313,7 +9317,7 @@ START: Documentation Explorer & Interactive Navigation JavaScript
                 e.preventDefault();
                 const query = searchInput?.value.trim();
                 if (query) {
-                    console.log('ðŸ” Sidebar search:', query);
+                    console.log('Ã°Å¸â€Â Sidebar search:', query);
                 }
             });
         }
@@ -9323,7 +9327,7 @@ START: Documentation Explorer & Interactive Navigation JavaScript
                     e.preventDefault();
                     const query = this.value.trim();
                     if (query) {
-                        console.log('ðŸ” Sidebar search:', query);
+                        console.log('Ã°Å¸â€Â Sidebar search:', query);
                     }
                 }
             });
@@ -9476,7 +9480,7 @@ START: Documentation Explorer & Interactive Navigation JavaScript
             deObserver.observe(deSection);
         }
 
-        console.log('ðŸ“– Documentation Explorer initialized.');
+        console.log('Ã°Å¸â€œâ€“ Documentation Explorer initialized.');
     };
 
     // Initialize Documentation Explorer
@@ -9495,7 +9499,7 @@ START: Featured Documentation, Popular Guides & Recently Updated JavaScript
 ================================================== */
 
     // ============================================================
-    // 63. FEATURED DOCUMENTATION â€” FILTER & ANIMATIONS
+    // 63. FEATURED DOCUMENTATION Ã¢â‚¬â€ FILTER & ANIMATIONS
     // ============================================================
     const initFeaturedDocs = () => {
         const filterPills = document.querySelectorAll('.filter-pill');
@@ -9558,7 +9562,7 @@ START: Featured Documentation, Popular Guides & Recently Updated JavaScript
         timelineLinks.forEach((link) => {
             link.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“– Timeline update clicked:', this.textContent.trim());
+                console.log('Ã°Å¸â€œâ€“ Timeline update clicked:', this.textContent.trim());
                 this.style.color = 'var(--color-lime-dark)';
                 setTimeout(() => {
                     this.style.color = '';
@@ -9748,7 +9752,7 @@ START: Featured Documentation, Popular Guides & Recently Updated JavaScript
             fdObserver.observe(fdSection);
         }
 
-        console.log('ðŸ“š Featured Documentation section initialized.');
+        console.log('Ã°Å¸â€œÅ¡ Featured Documentation section initialized.');
     };
 
     // Initialize Featured Documentation
@@ -9767,7 +9771,7 @@ START: API Documentation Center & Interactive Endpoint Explorer JavaScript
 ================================================== */
 
     // ============================================================
-    // 64. API DOCUMENTATION â€” ENDPOINT EXPLORER & INTERACTIONS
+    // 64. API DOCUMENTATION Ã¢â‚¬â€ ENDPOINT EXPLORER & INTERACTIONS
     // ============================================================
     const initApiDocs = () => {
         // ----- Endpoint Toggle -----
@@ -9882,7 +9886,7 @@ START: API Documentation Center & Interactive Endpoint Explorer JavaScript
                     methodUrl.textContent = endpointText;
                 }
 
-                console.log('ðŸ”— API endpoint selected:', endpointText);
+                console.log('Ã°Å¸â€â€” API endpoint selected:', endpointText);
             });
         });
 
@@ -9915,7 +9919,7 @@ START: API Documentation Center & Interactive Endpoint Explorer JavaScript
 
         tryButtons.forEach((btn) => {
             btn.addEventListener('click', function() {
-                console.log('ðŸ”§ Try API clicked');
+                console.log('Ã°Å¸â€Â§ Try API clicked');
                 this.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Trying...';
                 setTimeout(() => {
                     this.innerHTML = '<i class="fas fa-check"></i> Success!';
@@ -9938,7 +9942,7 @@ START: API Documentation Center & Interactive Endpoint Explorer JavaScript
                 e.preventDefault();
                 const card = this.closest('.sdk-card');
                 const name = card?.querySelector('.sdk-card__name')?.textContent || 'SDK';
-                console.log('ðŸ“¦ Downloading:', name);
+                console.log('Ã°Å¸â€œÂ¦ Downloading:', name);
                 this.innerHTML = '<i class="fas fa-check"></i>';
                 this.style.background = 'var(--color-lime)';
                 this.style.color = 'var(--color-charcoal)';
@@ -9960,7 +9964,7 @@ START: API Documentation Center & Interactive Endpoint Explorer JavaScript
                 e.preventDefault();
                 const card = this.closest('.sdk-card');
                 const name = card?.querySelector('.sdk-card__name')?.textContent || 'SDK';
-                console.log('ðŸ“– Documentation for:', name);
+                console.log('Ã°Å¸â€œâ€“ Documentation for:', name);
             });
         });
 
@@ -9971,7 +9975,7 @@ START: API Documentation Center & Interactive Endpoint Explorer JavaScript
             btn.addEventListener('click', function(e) {
                 e.preventDefault();
                 const label = this.querySelector('.quick-action-btn__label')?.textContent || '';
-                console.log('âš¡ Quick action:', label);
+                console.log('Ã¢Å¡Â¡ Quick action:', label);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 setTimeout(() => {
@@ -9990,7 +9994,7 @@ START: API Documentation Center & Interactive Endpoint Explorer JavaScript
                 e.preventDefault();
                 const query = apiSearchInput?.value.trim();
                 if (query) {
-                    console.log('ðŸ” API search:', query);
+                    console.log('Ã°Å¸â€Â API search:', query);
                 }
             });
         }
@@ -10001,7 +10005,7 @@ START: API Documentation Center & Interactive Endpoint Explorer JavaScript
                     e.preventDefault();
                     const query = this.value.trim();
                     if (query) {
-                        console.log('ðŸ” API search:', query);
+                        console.log('Ã°Å¸â€Â API search:', query);
                     }
                 }
             });
@@ -10187,7 +10191,7 @@ START: API Documentation Center & Interactive Endpoint Explorer JavaScript
             apiObserver.observe(apiSection);
         }
 
-        console.log('ðŸ”Œ API Documentation Center initialized.');
+        console.log('Ã°Å¸â€Å’ API Documentation Center initialized.');
     };
 
     // Initialize API Documentation
@@ -10206,7 +10210,7 @@ START: Code Examples, Interactive Snippets & Developer Playground JavaScript
 ================================================== */
 
     // ============================================================
-    // 65. CODE PLAYGROUND â€” LANGUAGE TABS & INTERACTIONS
+    // 65. CODE PLAYGROUND Ã¢â‚¬â€ LANGUAGE TABS & INTERACTIONS
     // ============================================================
     const initCodePlayground = () => {
         // ----- Language Tab Switching -----
@@ -10262,7 +10266,7 @@ START: Code Examples, Interactive Snippets & Developer Playground JavaScript
 
                 // Update status
                 if (workspaceStatus) {
-                    workspaceStatus.textContent = 'â— Ready';
+                    workspaceStatus.textContent = 'Ã¢â€”Â Ready';
                     workspaceStatus.style.color = '#34D399';
                 }
 
@@ -10281,7 +10285,7 @@ START: Code Examples, Interactive Snippets & Developer Playground JavaScript
                     }
                 }
 
-                console.log('ðŸ’» Language switched to:', lang);
+                console.log('Ã°Å¸â€™Â» Language switched to:', lang);
             });
         });
 
@@ -10379,7 +10383,7 @@ START: Code Examples, Interactive Snippets & Developer Playground JavaScript
             runBtn.addEventListener('click', function() {
                 const status = document.getElementById('workspace-status');
                 if (status) {
-                    status.textContent = 'â— Running...';
+                    status.textContent = 'Ã¢â€”Â Running...';
                     status.style.color = '#FBBF24';
                 }
 
@@ -10387,7 +10391,7 @@ START: Code Examples, Interactive Snippets & Developer Playground JavaScript
 
                 setTimeout(() => {
                     if (status) {
-                        status.textContent = 'â— Ready';
+                        status.textContent = 'Ã¢â€”Â Ready';
                         status.style.color = '#34D399';
                     }
                     this.innerHTML = '<i class="fas fa-play"></i> Run';
@@ -10406,7 +10410,7 @@ START: Code Examples, Interactive Snippets & Developer Playground JavaScript
                             font-size: 0.7rem;
                             color: rgba(255,255,255,0.6);
                         `;
-                        output.textContent = 'âœ… Example executed successfully!';
+                        output.textContent = 'Ã¢Å“â€¦ Example executed successfully!';
                         output.id = 'mock-output';
 
                         const existingOutput = document.getElementById('mock-output');
@@ -10430,7 +10434,7 @@ START: Code Examples, Interactive Snippets & Developer Playground JavaScript
             resetBtn.addEventListener('click', function() {
                 const status = document.getElementById('workspace-status');
                 if (status) {
-                    status.textContent = 'â— Ready';
+                    status.textContent = 'Ã¢â€”Â Ready';
                     status.style.color = '#34D399';
                 }
 
@@ -10444,7 +10448,7 @@ START: Code Examples, Interactive Snippets & Developer Playground JavaScript
                     this.innerHTML = '<i class="fas fa-undo"></i>';
                 }, 1000);
 
-                console.log('ðŸ”„ Code example reset');
+                console.log('Ã°Å¸â€â€ž Code example reset');
             });
         }
 
@@ -10455,7 +10459,7 @@ START: Code Examples, Interactive Snippets & Developer Playground JavaScript
             link.addEventListener('click', function(e) {
                 e.preventDefault();
                 const name = this.closest('.sdk-example')?.querySelector('.sdk-example__name')?.textContent || '';
-                console.log('ðŸ“š SDK example:', name);
+                console.log('Ã°Å¸â€œÅ¡ SDK example:', name);
                 this.style.color = 'var(--color-lime-dark)';
                 setTimeout(() => {
                     this.style.color = '';
@@ -10600,7 +10604,7 @@ START: Code Examples, Interactive Snippets & Developer Playground JavaScript
             cpObserver.observe(cpSection);
         }
 
-        console.log('ðŸ’» Code Playground initialized with', langTabsAll.length, 'languages.');
+        console.log('Ã°Å¸â€™Â» Code Playground initialized with', langTabsAll.length, 'languages.');
     };
 
     // Initialize Code Playground
@@ -10619,7 +10623,7 @@ START: Downloads Center, SDK Library & Developer Resources JavaScript
 ================================================== */
 
     // ============================================================
-    // 66. DOWNLOADS CENTER â€” INTERACTIONS & ANIMATIONS
+    // 66. DOWNLOADS CENTER Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initDownloadsCenter = () => {
         // ----- SDK Download Buttons -----
@@ -10630,7 +10634,7 @@ START: Downloads Center, SDK Library & Developer Resources JavaScript
                 e.preventDefault();
                 const card = this.closest('.sdk-card');
                 const name = card?.querySelector('.sdk-card__name')?.textContent || 'SDK';
-                console.log('ðŸ“¦ Downloading SDK:', name);
+                console.log('Ã°Å¸â€œÂ¦ Downloading SDK:', name);
 
                 this.innerHTML = '<i class="fas fa-check"></i>';
                 this.style.borderColor = 'var(--color-lime)';
@@ -10654,7 +10658,7 @@ START: Downloads Center, SDK Library & Developer Resources JavaScript
                 e.preventDefault();
                 const card = this.closest('.sdk-card');
                 const name = card?.querySelector('.sdk-card__name')?.textContent || 'SDK';
-                console.log('ðŸ“– SDK Documentation:', name);
+                console.log('Ã°Å¸â€œâ€“ SDK Documentation:', name);
             });
         });
 
@@ -10666,7 +10670,7 @@ START: Downloads Center, SDK Library & Developer Resources JavaScript
                 e.preventDefault();
                 const card = this.closest('.sdk-card');
                 const name = card?.querySelector('.sdk-card__name')?.textContent || 'SDK';
-                console.log('ðŸ“‹ Release Notes for:', name);
+                console.log('Ã°Å¸â€œâ€¹ Release Notes for:', name);
 
                 this.innerHTML = '<i class="fas fa-check"></i>';
                 setTimeout(() => {
@@ -10683,7 +10687,7 @@ START: Downloads Center, SDK Library & Developer Resources JavaScript
                 e.preventDefault();
                 const item = this.closest('.library-item');
                 const name = item?.querySelector('.library-item__name')?.textContent || 'Resource';
-                console.log('ðŸ“¥ Downloading:', name);
+                console.log('Ã°Å¸â€œÂ¥ Downloading:', name);
 
                 this.innerHTML = '<i class="fas fa-check"></i>';
                 this.style.borderColor = 'var(--color-lime)';
@@ -10704,7 +10708,7 @@ START: Downloads Center, SDK Library & Developer Resources JavaScript
             item.addEventListener('click', function(e) {
                 e.preventDefault();
                 const label = this.querySelector('.toolkit-item__label')?.textContent || '';
-                console.log('ðŸ”§ Toolkit item clicked:', label);
+                console.log('Ã°Å¸â€Â§ Toolkit item clicked:', label);
 
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
@@ -10867,7 +10871,7 @@ START: Downloads Center, SDK Library & Developer Resources JavaScript
             dcObserver.observe(dcSection);
         }
 
-        console.log('ðŸ“¦ Downloads Center & SDK Library initialized.');
+        console.log('Ã°Å¸â€œÂ¦ Downloads Center & SDK Library initialized.');
     };
 
     // Initialize Downloads Center
@@ -10886,18 +10890,18 @@ START: Developer FAQ, Troubleshooting & Support Hub JavaScript
 ================================================== */
 
     // ============================================================
-    // 67. SUPPORT HUB â€” FAQ ACCORDION, SEARCH, INTERACTIONS
+    // 67. SUPPORT HUB Ã¢â‚¬â€ FAQ ACCORDION, SEARCH, INTERACTIONS
     // ============================================================
     const initSupportHub = () => {
         // ----- FAQ Accordion -----
-        const faqTriggers = document.querySelectorAll('.faq-item__trigger');
+        const faqTriggers = document.querySelectorAll('#support-hub .faq-item__trigger, .support-hub__faq .faq-item__trigger');
 
         faqTriggers.forEach((trigger) => {
             trigger.addEventListener('click', function(e) {
                 const isExpanded = this.getAttribute('aria-expanded') === 'true';
                 // Close others (optional: we can keep all open, but typical accordion closes siblings)
                 // For better UX, we'll allow multiple open but will toggle this one.
-                this.setAttribute('aria-expanded', !isExpanded);
+                this.setAttribute('aria-expanded', isExpanded ? 'false' : 'true');
             });
         });
 
@@ -10949,10 +10953,10 @@ START: Developer FAQ, Troubleshooting & Support Hub JavaScript
             const performSearch = () => {
                 const query = searchInput.value.trim();
                 if (query.length > 2) {
-                    console.log('ðŸ” Searching support for:', query);
+                    console.log('Ã°Å¸â€Â Searching support for:', query);
                     // Future AJAX search integration
                 } else {
-                    console.log('ðŸ” Please enter at least 3 characters.');
+                    console.log('Ã°Å¸â€Â Please enter at least 3 characters.');
                 }
             };
 
@@ -10976,7 +10980,7 @@ START: Developer FAQ, Troubleshooting & Support Hub JavaScript
                 if (searchInput) {
                     searchInput.value = this.textContent.trim();
                     // Optionally trigger search
-                    console.log('ðŸ” Quick search:', this.textContent.trim());
+                    console.log('Ã°Å¸â€Â Quick search:', this.textContent.trim());
                 }
             });
         });
@@ -11023,7 +11027,7 @@ START: Developer FAQ, Troubleshooting & Support Hub JavaScript
         }
 
         // Set initial state for FAQ items (staggered)
-        const faqItems = document.querySelectorAll('.faq-item');
+        const faqItems = document.querySelectorAll('#support-hub .faq-item, .support-hub__faq .faq-item');
         faqItems.forEach((item, index) => {
             item.style.opacity = '0';
             item.style.transform = 'translateY(15px)';
@@ -11183,14 +11187,16 @@ START: Developer FAQ, Troubleshooting & Support Hub JavaScript
             shObserver.observe(shSection);
         }
 
-        console.log('ðŸ›Ÿ Support Hub & FAQ initialized.');
+        console.log('Ã°Å¸â€ºÅ¸ Support Hub & FAQ initialized.');
     };
 
-    // Initialize Support Hub
-    if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', initSupportHub);
-    } else {
-        initSupportHub();
+    // Initialize Support Hub - only run on support-hub page
+    if (document.getElementById('support-hub')) {
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', initSupportHub);
+        } else {
+            initSupportHub();
+        }
     }
 
 /* ==================================================
@@ -11202,7 +11208,7 @@ START: Documentation CTA & Developer Community JavaScript
 ================================================== */
 
     // ============================================================
-    // 68. DEV COMMUNITY â€” NEWSLETTER, INTERACTIONS & ANIMATIONS
+    // 68. DEV COMMUNITY Ã¢â‚¬â€ NEWSLETTER, INTERACTIONS & ANIMATIONS
     // ============================================================
     const initDevCommunity = () => {
         // ----- Newsletter Form -----
@@ -11247,8 +11253,8 @@ START: Documentation CTA & Developer Community JavaScript
                 e.preventDefault();
                 const card = this.closest('.benefit-card');
                 const name = card?.querySelector('.benefit-card__name')?.textContent || 'Benefit';
-                console.log('â­ Benefit clicked:', name);
-                this.textContent = 'âœ“ Done';
+                console.log('Ã¢Â­Â Benefit clicked:', name);
+                this.textContent = 'Ã¢Å“â€œ Done';
                 this.style.background = 'var(--color-lime)';
                 this.style.color = 'var(--color-charcoal)';
                 setTimeout(() => {
@@ -11273,8 +11279,8 @@ START: Documentation CTA & Developer Community JavaScript
                 e.preventDefault();
                 const card = this.closest('.resource-card');
                 const name = card?.querySelector('.resource-card__name')?.textContent || 'Resource';
-                console.log('ðŸ“š Resource clicked:', name);
-                this.textContent = 'âœ“ Done';
+                console.log('Ã°Å¸â€œÅ¡ Resource clicked:', name);
+                this.textContent = 'Ã¢Å“â€œ Done';
                 this.style.background = 'var(--color-lime)';
                 this.style.color = 'var(--color-charcoal)';
                 setTimeout(() => {
@@ -11298,7 +11304,7 @@ START: Documentation CTA & Developer Community JavaScript
             btn.addEventListener('click', function(e) {
                 e.preventDefault();
                 const label = this.querySelector('.quick-action-btn__label')?.textContent || '';
-                console.log('ðŸš€ Quick action:', label);
+                console.log('Ã°Å¸Å¡â‚¬ Quick action:', label);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 setTimeout(() => {
@@ -11463,7 +11469,7 @@ START: Documentation CTA & Developer Community JavaScript
             dcObserver.observe(dcSection);
         }
 
-        console.log('ðŸŒ Developer Community & CTA initialized.');
+        console.log('Ã°Å¸Å’Â Developer Community & CTA initialized.');
     };
 
     // Initialize Developer Community
@@ -11482,7 +11488,7 @@ START: Contact Hero Banner JavaScript
 ================================================== */
 
     // ============================================================
-    // 69. CONTACT HERO â€” INTERACTIONS & ANIMATIONS
+    // 69. CONTACT HERO Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initContactHero = () => {
         // ----- Hero Visual Floating Elements -----
@@ -11495,7 +11501,7 @@ START: Contact Hero Banner JavaScript
         if (startProjectBtn) {
             startProjectBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸš€ Start Your Project clicked');
+                console.log('Ã°Å¸Å¡â‚¬ Start Your Project clicked');
                 // Future: open modal or redirect
             });
         }
@@ -11503,7 +11509,7 @@ START: Contact Hero Banner JavaScript
         if (bookConsultBtn) {
             bookConsultBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“… Book a Free Consultation clicked');
+                console.log('Ã°Å¸â€œâ€¦ Book a Free Consultation clicked');
                 // Future: open booking form
             });
         }
@@ -11602,7 +11608,7 @@ START: Contact Hero Banner JavaScript
             chObserver.observe(chSection);
         }
 
-        console.log('ðŸ“ž Contact Hero initialized.');
+        console.log('Ã°Å¸â€œÅ¾ Contact Hero initialized.');
     };
 
     // Initialize Contact Hero
@@ -11621,7 +11627,7 @@ START: Multiple Contact Options & Communication Channels JavaScript
 ================================================== */
 
     // ============================================================
-    // 70. CONTACT CHANNELS â€” INTERACTIONS & ANIMATIONS
+    // 70. CONTACT CHANNELS Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initContactChannels = () => {
         // ----- Channel Card Buttons -----
@@ -11631,10 +11637,10 @@ START: Multiple Contact Options & Communication Channels JavaScript
                 e.preventDefault();
                 const card = this.closest('.channel-card');
                 const name = card?.querySelector('.channel-card__name')?.textContent || 'Channel';
-                console.log('ðŸ“± Channel selected:', name);
+                console.log('Ã°Å¸â€œÂ± Channel selected:', name);
 
                 // Visual feedback
-                this.textContent = 'âœ“ Done';
+                this.textContent = 'Ã¢Å“â€œ Done';
                 this.style.background = 'var(--color-lime)';
                 this.style.color = 'var(--color-charcoal)';
                 setTimeout(() => {
@@ -11657,8 +11663,8 @@ START: Multiple Contact Options & Communication Channels JavaScript
                 e.preventDefault();
                 const card = this.closest('.inquiry-card');
                 const name = card?.querySelector('.inquiry-card__name')?.textContent || 'Inquiry';
-                console.log('ðŸ” Inquiry category:', name);
-                this.textContent = 'âœ“ Sent';
+                console.log('Ã°Å¸â€Â Inquiry category:', name);
+                this.textContent = 'Ã¢Å“â€œ Sent';
                 this.style.background = 'var(--color-lime)';
                 this.style.color = 'var(--color-charcoal)';
                 setTimeout(() => {
@@ -11674,7 +11680,7 @@ START: Multiple Contact Options & Communication Channels JavaScript
         socialLinks.forEach((link) => {
             link.addEventListener('click', function(e) {
                 const platform = this.getAttribute('aria-label') || 'Social';
-                console.log('ðŸŒ Social link clicked:', platform);
+                console.log('Ã°Å¸Å’Â Social link clicked:', platform);
             });
         });
 
@@ -11685,7 +11691,7 @@ START: Multiple Contact Options & Communication Channels JavaScript
         if (whatsappBtn) {
             whatsappBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ’¬ WhatsApp chat initiated');
+                console.log('Ã°Å¸â€™Â¬ WhatsApp chat initiated');
                 // Future: open WhatsApp
             });
         }
@@ -11693,7 +11699,7 @@ START: Multiple Contact Options & Communication Channels JavaScript
         if (emailFeaturedBtn) {
             emailFeaturedBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“§ Email compose initiated');
+                console.log('Ã°Å¸â€œÂ§ Email compose initiated');
                 // Future: open email client or modal
             });
         }
@@ -11851,7 +11857,7 @@ START: Multiple Contact Options & Communication Channels JavaScript
             ccObserver.observe(ccSection);
         }
 
-        console.log('ðŸ“ž Communication Channels initialized.');
+        console.log('Ã°Å¸â€œÅ¾ Communication Channels initialized.');
     };
 
     // Initialize Contact Channels
@@ -11870,7 +11876,7 @@ START: Smart Contact Form & Project Inquiry JavaScript
 ================================================== */
 
     // ============================================================
-    // 71. SMART CONTACT FORM â€” MULTI-STEP, VALIDATION, INTERACTIONS
+    // 71. SMART CONTACT FORM Ã¢â‚¬â€ MULTI-STEP, VALIDATION, INTERACTIONS
     // ============================================================
     const initContactForm = () => {
         const form = document.getElementById('project-inquiry-form');
@@ -11926,14 +11932,14 @@ START: Smart Contact Form & Project Inquiry JavaScript
             Object.entries(fields).forEach(([reviewId, fieldName]) => {
                 const el = document.getElementById(reviewId);
                 if (!el) return;
-                let value = 'â€”';
+                let value = 'Ã¢â‚¬â€';
 
                 if (fieldName === 'budget' || fieldName === 'timeline' || fieldName === 'comm_pref') {
                     const checked = form.querySelector(`input[name="${fieldName}"]:checked`);
                     if (checked) value = checked.value;
                 } else {
                     const input = form.querySelector(`[name="${fieldName}"]`);
-                    if (input) value = input.value || 'â€”';
+                    if (input) value = input.value || 'Ã¢â‚¬â€';
                 }
 
                 el.textContent = value;
@@ -12147,7 +12153,7 @@ START: Smart Contact Form & Project Inquiry JavaScript
 
                 // Log form data
                 const formData = new FormData(form);
-                console.log('ðŸ“ Form submitted:', Object.fromEntries(formData));
+                console.log('Ã°Å¸â€œÂ Form submitted:', Object.fromEntries(formData));
 
                 // Reset button after a delay
                 setTimeout(() => {
@@ -12176,13 +12182,13 @@ START: Smart Contact Form & Project Inquiry JavaScript
                     submitBtn.disabled = false;
                 }
                 if (errorGlobal) errorGlobal.style.display = 'none';
-                console.log('ðŸ”„ Form reset');
+                console.log('Ã°Å¸â€â€ž Form reset');
             });
         }
 
         // ----- Init -----
         showSection(0);
-        console.log('ðŸ“‹ Smart Contact Form initialized.');
+        console.log('Ã°Å¸â€œâ€¹ Smart Contact Form initialized.');
     };
 
     // Initialize Contact Form
@@ -12201,7 +12207,7 @@ START: Office Location, Interactive Map & Global Presence JavaScript
 ================================================== */
 
     // ============================================================
-    // 72. OFFICE LOCATION â€” MAP INTERACTIONS & ANIMATIONS
+    // 72. OFFICE LOCATION Ã¢â‚¬â€ MAP INTERACTIONS & ANIMATIONS
     // ============================================================
     const initOfficeLocation = () => {
         // ----- Map Controls (UI only - placeholder for real map integration) -----
@@ -12212,7 +12218,7 @@ START: Office Location, Interactive Map & Global Presence JavaScript
 
         if (zoomInBtn) {
             zoomInBtn.addEventListener('click', function() {
-                console.log('ðŸ” Map zoom in');
+                console.log('Ã°Å¸â€Â Map zoom in');
                 // Future: integrate with Google Maps API
                 this.style.transform = 'scale(0.9)';
                 setTimeout(() => { this.style.transform = ''; }, 200);
@@ -12221,7 +12227,7 @@ START: Office Location, Interactive Map & Global Presence JavaScript
 
         if (zoomOutBtn) {
             zoomOutBtn.addEventListener('click', function() {
-                console.log('ðŸ” Map zoom out');
+                console.log('Ã°Å¸â€Â Map zoom out');
                 this.style.transform = 'scale(0.9)';
                 setTimeout(() => { this.style.transform = ''; }, 200);
             });
@@ -12229,7 +12235,7 @@ START: Office Location, Interactive Map & Global Presence JavaScript
 
         if (fullscreenBtn) {
             fullscreenBtn.addEventListener('click', function() {
-                console.log('ðŸ–¥ï¸ Map fullscreen toggle');
+                console.log('Ã°Å¸â€“Â¥Ã¯Â¸Â Map fullscreen toggle');
                 const container = this.closest('.map-container');
                 if (container) {
                     if (!document.fullscreenElement) {
@@ -12243,7 +12249,7 @@ START: Office Location, Interactive Map & Global Presence JavaScript
 
         if (routeBtn) {
             routeBtn.addEventListener('click', function() {
-                console.log('ðŸ—ºï¸ Get directions');
+                console.log('Ã°Å¸â€”ÂºÃ¯Â¸Â Get directions');
                 // Future: open Google Maps directions
                 this.style.transform = 'scale(0.9)';
                 setTimeout(() => { this.style.transform = ''; }, 200);
@@ -12257,7 +12263,7 @@ START: Office Location, Interactive Map & Global Presence JavaScript
         if (directionsBtn) {
             directionsBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ—ºï¸ Get directions clicked');
+                console.log('Ã°Å¸â€”ÂºÃ¯Â¸Â Get directions clicked');
                 // Future: open Google Maps with coordinates
             });
         }
@@ -12267,7 +12273,7 @@ START: Office Location, Interactive Map & Global Presence JavaScript
         if (scheduleBtn) {
             scheduleBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“… Schedule a visit clicked');
+                console.log('Ã°Å¸â€œâ€¦ Schedule a visit clicked');
                 // Future: open booking modal
             });
         }
@@ -12277,7 +12283,7 @@ START: Office Location, Interactive Map & Global Presence JavaScript
         regionBadges.forEach((badge) => {
             badge.addEventListener('click', function() {
                 const region = this.textContent.trim();
-                console.log('ðŸŒ Region selected:', region);
+                console.log('Ã°Å¸Å’Â Region selected:', region);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 setTimeout(() => {
@@ -12435,7 +12441,7 @@ START: Office Location, Interactive Map & Global Presence JavaScript
             olObserver.observe(olSection);
         }
 
-        console.log('ðŸ“ Office Location & Global Presence initialized.');
+        console.log('Ã°Å¸â€œÂ Office Location & Global Presence initialized.');
     };
 
     // Initialize Office Location
@@ -12454,7 +12460,7 @@ START: Business Hours, Response Time & Customer Support Availability JavaScript
 ================================================== */
 
     // ============================================================
-    // 73. SUPPORT AVAILABILITY â€” STATUS, INTERACTIONS & ANIMATIONS
+    // 73. SUPPORT AVAILABILITY Ã¢â‚¬â€ STATUS, INTERACTIONS & ANIMATIONS
     // ============================================================
     const initSupportAvailability = () => {
         // ----- Business Hours Status (Dynamic simulation) -----
@@ -12478,17 +12484,17 @@ START: Business Hours, Response Time & Customer Support Availability JavaScript
             if (isOpen) {
                 statusIndicator.className = 'status-indicator status-indicator--open';
                 statusText.textContent = 'Open Now';
-                if (statusTime) statusTime.textContent = 'â€” 9:00 AM â€“ 6:00 PM (PKT)';
+                if (statusTime) statusTime.textContent = 'Ã¢â‚¬â€ 9:00 AM Ã¢â‚¬â€œ 6:00 PM (PKT)';
             } else {
                 statusIndicator.className = 'status-indicator status-indicator--closed';
                 if (day === 0) {
-                    statusText.textContent = 'Closed â€” Sunday';
+                    statusText.textContent = 'Closed Ã¢â‚¬â€ Sunday';
                 } else if (day === 6) {
-                    statusText.textContent = 'By Appointment â€” Saturday';
+                    statusText.textContent = 'By Appointment Ã¢â‚¬â€ Saturday';
                 } else {
-                    statusText.textContent = 'Closed â€” Outside Business Hours';
+                    statusText.textContent = 'Closed Ã¢â‚¬â€ Outside Business Hours';
                 }
-                if (statusTime) statusTime.textContent = 'â€” We\'ll respond within 24 hours';
+                if (statusTime) statusTime.textContent = 'Ã¢â‚¬â€ We\'ll respond within 24 hours';
             }
         }
 
@@ -12499,8 +12505,8 @@ START: Business Hours, Response Time & Customer Support Availability JavaScript
                 e.preventDefault();
                 const card = this.closest('.channel-support-card');
                 const name = card?.querySelector('.channel-support-card__name')?.textContent || 'Channel';
-                console.log('ðŸ“± Support channel selected:', name);
-                this.textContent = 'âœ“ Done';
+                console.log('Ã°Å¸â€œÂ± Support channel selected:', name);
+                this.textContent = 'Ã¢Å“â€œ Done';
                 this.style.background = 'var(--color-lime)';
                 this.style.color = 'var(--color-charcoal)';
                 setTimeout(() => {
@@ -12523,14 +12529,14 @@ START: Business Hours, Response Time & Customer Support Availability JavaScript
         if (contactBtn) {
             contactBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“ž Contact Support clicked');
+                console.log('Ã°Å¸â€œÅ¾ Contact Support clicked');
             });
         }
 
         if (scheduleBtn) {
             scheduleBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“… Schedule a call clicked');
+                console.log('Ã°Å¸â€œâ€¦ Schedule a call clicked');
             });
         }
 
@@ -12704,7 +12710,7 @@ START: Business Hours, Response Time & Customer Support Availability JavaScript
             saObserver.observe(saSection);
         }
 
-        console.log('ðŸ• Support Availability Dashboard initialized.');
+        console.log('Ã°Å¸â€¢Â Support Availability Dashboard initialized.');
     };
 
     // Initialize Support Availability
@@ -12723,7 +12729,7 @@ START: Why Contact XoHub Solutions & Client Success Highlights JavaScript
 ================================================== */
 
     // ============================================================
-    // 74. WHY XOHUB â€” COUNTERS, INTERACTIONS & ANIMATIONS
+    // 74. WHY XOHUB Ã¢â‚¬â€ COUNTERS, INTERACTIONS & ANIMATIONS
     // ============================================================
     const initWhyXohub = () => {
         // ----- Feature Card Buttons -----
@@ -12733,8 +12739,8 @@ START: Why Contact XoHub Solutions & Client Success Highlights JavaScript
                 e.preventDefault();
                 const card = this.closest('.feature-card');
                 const name = card?.querySelector('.feature-card__title')?.textContent || 'Feature';
-                console.log('â­ Feature clicked:', name);
-                this.textContent = 'âœ“ Done';
+                console.log('Ã¢Â­Â Feature clicked:', name);
+                this.textContent = 'Ã¢Å“â€œ Done';
                 this.style.background = 'var(--color-lime)';
                 this.style.color = 'var(--color-charcoal)';
                 setTimeout(() => {
@@ -12752,8 +12758,8 @@ START: Why Contact XoHub Solutions & Client Success Highlights JavaScript
                 e.preventDefault();
                 const card = this.closest('.project-card');
                 const name = card?.querySelector('.project-card__title')?.textContent || 'Project';
-                console.log('ðŸ“ Project clicked:', name);
-                this.textContent = 'âœ“';
+                console.log('Ã°Å¸â€œÂ Project clicked:', name);
+                this.textContent = 'Ã¢Å“â€œ';
                 this.style.background = 'var(--color-lime)';
                 this.style.color = 'var(--color-charcoal)';
                 setTimeout(() => {
@@ -12771,14 +12777,14 @@ START: Why Contact XoHub Solutions & Client Success Highlights JavaScript
         if (startBtn) {
             startBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸš€ Start Your Project from banner');
+                console.log('Ã°Å¸Å¡â‚¬ Start Your Project from banner');
             });
         }
 
         if (portfolioBtn) {
             portfolioBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“‚ View Portfolio clicked');
+                console.log('Ã°Å¸â€œâ€š View Portfolio clicked');
             });
         }
 
@@ -12952,7 +12958,7 @@ START: Why Contact XoHub Solutions & Client Success Highlights JavaScript
             wxObserver.observe(wxSection);
         }
 
-        console.log('â­ Why XoHub Solutions & Client Success initialized.');
+        console.log('Ã¢Â­Â Why XoHub Solutions & Client Success initialized.');
     };
 
     // Initialize Why XoHub
@@ -12971,7 +12977,7 @@ START: Meet Our Team, Departments & Direct Contacts JavaScript
 ================================================== */
 
     // ============================================================
-    // 75. TEAM DIRECTORY â€” ACCORDION, INTERACTIONS & ANIMATIONS
+    // 75. TEAM DIRECTORY Ã¢â‚¬â€ ACCORDION, INTERACTIONS & ANIMATIONS
     // ============================================================
     const initTeamDirectory = () => {
         // ----- Department Accordion -----
@@ -12991,8 +12997,8 @@ START: Meet Our Team, Departments & Direct Contacts JavaScript
                 e.preventDefault();
                 const card = this.closest('.department-card');
                 const name = card?.querySelector('.department-card__name')?.textContent || 'Department';
-                console.log('ðŸ¢ Department contact:', name);
-                this.textContent = 'âœ“ Sent';
+                console.log('Ã°Å¸ÂÂ¢ Department contact:', name);
+                this.textContent = 'Ã¢Å“â€œ Sent';
                 this.style.background = 'var(--color-lime)';
                 this.style.color = 'var(--color-charcoal)';
                 setTimeout(() => {
@@ -13008,8 +13014,8 @@ START: Meet Our Team, Departments & Direct Contacts JavaScript
         if (leaderBtn) {
             leaderBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ‘¤ Leadership contact initiated');
-                this.textContent = 'âœ“ Message Sent';
+                console.log('Ã°Å¸â€˜Â¤ Leadership contact initiated');
+                this.textContent = 'Ã¢Å“â€œ Message Sent';
                 this.style.background = 'var(--color-lime-dark)';
                 setTimeout(() => {
                     this.innerHTML = '<i class="fas fa-envelope" aria-hidden="true"></i> Contact';
@@ -13023,7 +13029,7 @@ START: Meet Our Team, Departments & Direct Contacts JavaScript
         if (linkedinBtn) {
             linkedinBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ”— LinkedIn profile viewed');
+                console.log('Ã°Å¸â€â€” LinkedIn profile viewed');
             });
         }
 
@@ -13160,7 +13166,7 @@ START: Meet Our Team, Departments & Direct Contacts JavaScript
             tdObserver.observe(tdSection);
         }
 
-        console.log('ðŸ‘¥ Team Directory & Departments initialized.');
+        console.log('Ã°Å¸â€˜Â¥ Team Directory & Departments initialized.');
     };
 
     // Initialize Team Directory
@@ -13179,7 +13185,7 @@ START: Contact FAQ, Consultation Process & Final CTA JavaScript
 ================================================== */
 
     // ============================================================
-    // 76. CONTACT FAQ FINAL â€” ACCORDION, INTERACTIONS & ANIMATIONS
+    // 76. CONTACT FAQ FINAL Ã¢â‚¬â€ ACCORDION, INTERACTIONS & ANIMATIONS
     // ============================================================
     const initContactFaqFinal = () => {
         // ----- FAQ Accordion -----
@@ -13238,14 +13244,14 @@ START: Contact FAQ, Consultation Process & Final CTA JavaScript
         if (ctaStartBtn) {
             ctaStartBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸš€ Start Your Project from final CTA');
+                console.log('Ã°Å¸Å¡â‚¬ Start Your Project from final CTA');
             });
         }
 
         if (ctaConsultBtn) {
             ctaConsultBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“… Book Free Consultation from final CTA');
+                console.log('Ã°Å¸â€œâ€¦ Book Free Consultation from final CTA');
             });
         }
 
@@ -13381,7 +13387,7 @@ START: Contact FAQ, Consultation Process & Final CTA JavaScript
             cfObserver.observe(cfSection);
         }
 
-        console.log('ðŸ“‹ Contact FAQ, Consultation Process & Final CTA initialized.');
+        console.log('Ã°Å¸â€œâ€¹ Contact FAQ, Consultation Process & Final CTA initialized.');
     };
 
     // Initialize Contact FAQ Final
@@ -13400,7 +13406,7 @@ START: Services Hero Banner JavaScript
 ================================================== */
 
     // ============================================================
-    // 77. SERVICES HERO â€” INTERACTIONS & ANIMATIONS
+    // 77. SERVICES HERO Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initServicesHero = () => {
         // ----- Button Interactions -----
@@ -13410,14 +13416,14 @@ START: Services Hero Banner JavaScript
         if (startBtn) {
             startBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸš€ Start Your Project clicked from Services Hero');
+                console.log('Ã°Å¸Å¡â‚¬ Start Your Project clicked from Services Hero');
             });
         }
 
         if (consultBtn) {
             consultBtn.addEventListener('click', function(e) {
-                e.preventDefault();
-                console.log('ðŸ“… Book Free Consultation clicked from Services Hero');
+                
+                console.log('Ã°Å¸â€œâ€¦ Book Free Consultation clicked from Services Hero');
             });
         }
 
@@ -13426,7 +13432,7 @@ START: Services Hero Banner JavaScript
         trustBadges.forEach((badge) => {
             badge.addEventListener('click', function() {
                 const label = this.textContent.trim();
-                console.log('ðŸ·ï¸ Trust badge clicked:', label);
+                console.log('Ã°Å¸ÂÂ·Ã¯Â¸Â Trust badge clicked:', label);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 setTimeout(() => {
@@ -13529,7 +13535,7 @@ START: Services Hero Banner JavaScript
             shObserver.observe(shSection);
         }
 
-        console.log('ðŸš€ Services Hero initialized.');
+        console.log('Ã°Å¸Å¡â‚¬ Services Hero initialized.');
     };
 
     // Initialize Services Hero
@@ -13548,7 +13554,7 @@ START: Services Categories Overview JavaScript
 ================================================== */
 
     // ============================================================
-    // 78. SERVICES CATEGORIES â€” INTERACTIONS & ANIMATIONS
+    // 78. SERVICES CATEGORIES Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initServicesCategories = () => {
         // ----- Category Card Buttons -----
@@ -13559,7 +13565,7 @@ START: Services Categories Overview JavaScript
                 e.preventDefault();
                 const card = this.closest('.category-card');
                 const title = card?.querySelector('.category-card__title')?.textContent || 'Category';
-                console.log('ðŸ“‚ Category explored:', title);
+                console.log('Ã°Å¸â€œâ€š Category explored:', title);
                 // Visual feedback
                 this.style.color = 'var(--color-lime-dark)';
                 this.querySelector('i').style.transform = 'translateX(8px)';
@@ -13576,7 +13582,7 @@ START: Services Categories Overview JavaScript
         chips.forEach((chip) => {
             chip.addEventListener('click', function() {
                 const label = this.textContent.trim();
-                console.log('ðŸ·ï¸ Service chip clicked:', label);
+                console.log('Ã°Å¸ÂÂ·Ã¯Â¸Â Service chip clicked:', label);
                 this.style.background = 'rgba(124, 58, 237, 0.08)';
                 this.style.borderColor = 'var(--color-purple)';
                 this.style.color = 'var(--color-purple)';
@@ -13595,14 +13601,14 @@ START: Services Categories Overview JavaScript
         if (ctaConsultBtn) {
             ctaConsultBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“… Get Free Consultation clicked');
+                console.log('Ã°Å¸â€œâ€¦ Get Free Consultation clicked');
             });
         }
 
         if (ctaAllBtn) {
             ctaAllBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“‹ View All Services clicked');
+                console.log('Ã°Å¸â€œâ€¹ View All Services clicked');
             });
         }
 
@@ -13735,7 +13741,7 @@ START: Services Categories Overview JavaScript
             scObserver.observe(scSection);
         }
 
-        console.log('ðŸ“‚ Services Categories Overview initialized.');
+        console.log('Ã°Å¸â€œâ€š Services Categories Overview initialized.');
     };
 
     // Initialize Services Categories
@@ -13754,7 +13760,7 @@ START: Featured Services Grid JavaScript
 ================================================== */
 
     // ============================================================
-    // 79. FEATURED SERVICES â€” FILTER, INTERACTIONS & ANIMATIONS
+    // 79. FEATURED SERVICES Ã¢â‚¬â€ FILTER, INTERACTIONS & ANIMATIONS
     // ============================================================
     const initFeaturedServices = () => {
         // ----- Filter Bar (UI Only - Demo) -----
@@ -13789,7 +13795,7 @@ START: Featured Services Grid JavaScript
                     }
                 });
 
-                console.log('ðŸ” Filtering by:', filter);
+                console.log('Ã°Å¸â€Â Filtering by:', filter);
             });
         });
 
@@ -13798,12 +13804,12 @@ START: Featured Services Grid JavaScript
 
         learnBtns.forEach((btn) => {
             btn.addEventListener('click', function(e) {
-                e.preventDefault();
+                
                 const card = this.closest('.service-card');
                 const title = card?.querySelector('.service-card__title')?.textContent || 'Service';
-                console.log('ðŸ“– Learn More about:', title);
+                console.log('Ã°Å¸â€œâ€“ Learn More about:', title);
                 // Visual feedback
-                this.textContent = 'âœ“ Read';
+                this.textContent = 'Ã¢Å“â€œ Read';
                 this.style.background = 'var(--color-lime)';
                 this.style.color = 'var(--color-charcoal)';
                 setTimeout(() => {
@@ -13819,11 +13825,11 @@ START: Featured Services Grid JavaScript
 
         quoteBtns.forEach((btn) => {
             btn.addEventListener('click', function(e) {
-                e.preventDefault();
+                
                 const card = this.closest('.service-card');
                 const title = card?.querySelector('.service-card__title')?.textContent || 'Service';
-                console.log('ðŸ’° Quote requested for:', title);
-                this.textContent = 'âœ“ Sent';
+                console.log('Ã°Å¸â€™Â° Quote requested for:', title);
+                this.textContent = 'Ã¢Å“â€œ Sent';
                 this.style.background = 'var(--color-lime-dark)';
                 setTimeout(() => {
                     this.textContent = 'Quote';
@@ -13839,14 +13845,14 @@ START: Featured Services Grid JavaScript
         if (spotlightDiscuss) {
             spotlightDiscuss.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸš€ Discuss Your Project from Spotlight');
+                console.log('Ã°Å¸Å¡â‚¬ Discuss Your Project from Spotlight');
             });
         }
 
         if (spotlightSchedule) {
             spotlightSchedule.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“… Schedule Consultation from Spotlight');
+                console.log('Ã°Å¸â€œâ€¦ Schedule Consultation from Spotlight');
             });
         }
 
@@ -13857,14 +13863,14 @@ START: Featured Services Grid JavaScript
         if (ctaStart) {
             ctaStart.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸš€ Start Your Project from bottom CTA');
+                console.log('Ã°Å¸Å¡â‚¬ Start Your Project from bottom CTA');
             });
         }
 
         if (ctaContact) {
             ctaContact.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“ž Contact Sales from bottom CTA');
+                console.log('Ã°Å¸â€œÅ¾ Contact Sales from bottom CTA');
             });
         }
 
@@ -13874,7 +13880,7 @@ START: Featured Services Grid JavaScript
         techItems.forEach((item) => {
             item.addEventListener('click', function() {
                 const label = this.textContent.trim();
-                console.log('ðŸ”§ Technology clicked:', label);
+                console.log('Ã°Å¸â€Â§ Technology clicked:', label);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 setTimeout(() => {
@@ -13985,7 +13991,7 @@ START: Featured Services Grid JavaScript
             fsObserver.observe(fsSection);
         }
 
-        console.log('â­ Featured Services Grid initialized.');
+        console.log('Ã¢Â­Â Featured Services Grid initialized.');
     };
 
     // Initialize Featured Services
@@ -14004,7 +14010,7 @@ START: Detailed Service Showcase JavaScript
 ================================================== */
 
     // ============================================================
-    // 80. SERVICE SHOWCASE â€” INTERACTIONS & ANIMATIONS
+    // 80. SERVICE SHOWCASE Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initServiceShowcase = () => {
         // ----- Showcase Buttons (Learn More) -----
@@ -14015,8 +14021,8 @@ START: Detailed Service Showcase JavaScript
                 e.preventDefault();
                 const block = this.closest('.showcase-block');
                 const title = block?.querySelector('.showcase-block__title')?.textContent || 'Service';
-                console.log('ðŸ“– Learn More about:', title);
-                this.textContent = 'âœ“ Reading';
+                console.log('Ã°Å¸â€œâ€“ Learn More about:', title);
+                this.textContent = 'Ã¢Å“â€œ Reading';
                 this.style.background = 'var(--color-lime-dark)';
                 setTimeout(() => {
                     this.textContent = 'Learn More';
@@ -14033,8 +14039,8 @@ START: Detailed Service Showcase JavaScript
                 e.preventDefault();
                 const block = this.closest('.showcase-block');
                 const title = block?.querySelector('.showcase-block__title')?.textContent || 'Service';
-                console.log('ðŸ“„ Proposal requested for:', title);
-                this.textContent = 'âœ“ Requested';
+                console.log('Ã°Å¸â€œâ€ž Proposal requested for:', title);
+                this.textContent = 'Ã¢Å“â€œ Requested';
                 this.style.background = 'var(--color-lime)';
                 this.style.color = 'var(--color-charcoal)';
                 this.style.borderColor = 'var(--color-lime)';
@@ -14054,14 +14060,14 @@ START: Detailed Service Showcase JavaScript
         if (strategyBtn) {
             strategyBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“… Book Free Strategy Session clicked');
+                console.log('Ã°Å¸â€œâ€¦ Book Free Strategy Session clicked');
             });
         }
 
         if (expertBtn) {
             expertBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ’¬ Talk to an Expert clicked');
+                console.log('Ã°Å¸â€™Â¬ Talk to an Expert clicked');
             });
         }
 
@@ -14141,7 +14147,7 @@ START: Detailed Service Showcase JavaScript
             ssObserver.observe(ssSection);
         }
 
-        console.log('ðŸ¢ Detailed Service Showcase initialized.');
+        console.log('Ã°Å¸ÂÂ¢ Detailed Service Showcase initialized.');
     };
 
     // Initialize Service Showcase
@@ -14160,7 +14166,7 @@ START: Our Development Process & Delivery Methodology JavaScript
 ================================================== */
 
     // ============================================================
-    // 81. DELIVERY PROCESS â€” ACCORDION, INTERACTIONS & ANIMATIONS
+    // 81. DELIVERY PROCESS Ã¢â‚¬â€ ACCORDION, INTERACTIONS & ANIMATIONS
     // ============================================================
     const initDeliveryProcess = () => {
         // ----- Phase Detail Accordion -----
@@ -14197,7 +14203,7 @@ START: Our Development Process & Delivery Methodology JavaScript
                         targetCard.style.boxShadow = '';
                     }, 2000);
                 }
-                console.log('ðŸ“Œ Phase clicked:', phaseNum);
+                console.log('Ã°Å¸â€œÅ’ Phase clicked:', phaseNum);
             });
         });
 
@@ -14208,14 +14214,14 @@ START: Our Development Process & Delivery Methodology JavaScript
         if (processStartBtn) {
             processStartBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸš€ Start Your Project from Process CTA');
+                console.log('Ã°Å¸Å¡â‚¬ Start Your Project from Process CTA');
             });
         }
 
         if (processDiscoveryBtn) {
             processDiscoveryBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“… Schedule a Discovery Call from Process CTA');
+                console.log('Ã°Å¸â€œâ€¦ Schedule a Discovery Call from Process CTA');
             });
         }
 
@@ -14389,7 +14395,7 @@ START: Our Development Process & Delivery Methodology JavaScript
             dpObserver.observe(dpSection);
         }
 
-        console.log('ðŸ“‹ Development Process & Delivery Methodology initialized.');
+        console.log('Ã°Å¸â€œâ€¹ Development Process & Delivery Methodology initialized.');
     };
 
     // Initialize Delivery Process
@@ -14408,7 +14414,7 @@ START: Technologies, Platforms & Tools We Use JavaScript
 ================================================== */
 
     // ============================================================
-    // 82. TECH ECOSYSTEM â€” FILTER, INTERACTIONS & ANIMATIONS
+    // 82. TECH ECOSYSTEM Ã¢â‚¬â€ FILTER, INTERACTIONS & ANIMATIONS
     // ============================================================
     const initTechEcosystem = () => {
         // ----- Technology Tabs (UI Only - Demo) -----
@@ -14443,7 +14449,7 @@ START: Technologies, Platforms & Tools We Use JavaScript
                     }
                 });
 
-                console.log('ðŸ”§ Filtering technologies by:', filter);
+                console.log('Ã°Å¸â€Â§ Filtering technologies by:', filter);
             });
         });
 
@@ -14453,7 +14459,7 @@ START: Technologies, Platforms & Tools We Use JavaScript
         techItems.forEach((item) => {
             item.addEventListener('click', function() {
                 const label = this.textContent.trim();
-                console.log('ðŸ’» Technology clicked:', label);
+                console.log('Ã°Å¸â€™Â» Technology clicked:', label);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 this.style.transform = 'translateY(-3px) scale(1.05)';
@@ -14470,7 +14476,7 @@ START: Technologies, Platforms & Tools We Use JavaScript
         if (spotlightBtn) {
             spotlightBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ”¬ Learn More About Our Stack clicked');
+                console.log('Ã°Å¸â€Â¬ Learn More About Our Stack clicked');
             });
         }
 
@@ -14481,14 +14487,14 @@ START: Technologies, Platforms & Tools We Use JavaScript
         if (techDiscussBtn) {
             techDiscussBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ’¬ Discuss Your Project from Tech CTA');
+                console.log('Ã°Å¸â€™Â¬ Discuss Your Project from Tech CTA');
             });
         }
 
         if (techArchitectBtn) {
             techArchitectBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ‘¨â€ðŸ’» Talk to a Solutions Architect clicked');
+                console.log('Ã°Å¸â€˜Â¨Ã¢â‚¬ÂÃ°Å¸â€™Â» Talk to a Solutions Architect clicked');
             });
         }
 
@@ -14630,7 +14636,7 @@ START: Technologies, Platforms & Tools We Use JavaScript
             teObserver.observe(teSection);
         }
 
-        console.log('ðŸ”§ Technology Ecosystem initialized.');
+        console.log('Ã°Å¸â€Â§ Technology Ecosystem initialized.');
     };
 
     // Initialize Tech Ecosystem
@@ -14649,7 +14655,7 @@ START: Industries We Serve JavaScript
 ================================================== */
 
     // ============================================================
-    // 83. INDUSTRIES WE SERVE â€” INTERACTIONS & ANIMATIONS
+    // 83. INDUSTRIES WE SERVE Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initIndustriesServed = () => {
         // ----- Industry Card Buttons -----
@@ -14660,8 +14666,8 @@ START: Industries We Serve JavaScript
                 e.preventDefault();
                 const card = this.closest('.industry-card');
                 const name = card?.querySelector('.industry-card__title')?.textContent || 'Industry';
-                console.log('ðŸ­ Industry clicked:', name);
-                this.textContent = 'âœ“ Exploring';
+                console.log('Ã°Å¸ÂÂ­ Industry clicked:', name);
+                this.textContent = 'Ã¢Å“â€œ Exploring';
                 this.style.background = 'var(--color-lime)';
                 this.style.color = 'var(--color-charcoal)';
                 setTimeout(() => {
@@ -14679,14 +14685,14 @@ START: Industries We Serve JavaScript
         if (bannerIndustryBtn) {
             bannerIndustryBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ­ Discuss Your Industry clicked');
+                console.log('Ã°Å¸ÂÂ­ Discuss Your Industry clicked');
             });
         }
 
         if (bannerConsultBtn) {
             bannerConsultBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“… Book Consultation clicked');
+                console.log('Ã°Å¸â€œâ€¦ Book Consultation clicked');
             });
         }
 
@@ -14697,14 +14703,14 @@ START: Industries We Serve JavaScript
         if (industryExpertBtn) {
             industryExpertBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ‘¨â€ðŸ’¼ Talk to an Industry Expert clicked');
+                console.log('Ã°Å¸â€˜Â¨Ã¢â‚¬ÂÃ°Å¸â€™Â¼ Talk to an Industry Expert clicked');
             });
         }
 
         if (industryProposalBtn) {
             industryProposalBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“„ Request Custom Proposal clicked');
+                console.log('Ã°Å¸â€œâ€ž Request Custom Proposal clicked');
             });
         }
 
@@ -14713,7 +14719,7 @@ START: Industries We Serve JavaScript
         svcTags.forEach((tag) => {
             tag.addEventListener('click', function() {
                 const label = this.textContent.trim();
-                console.log('ðŸ”§ Service tag clicked:', label);
+                console.log('Ã°Å¸â€Â§ Service tag clicked:', label);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 setTimeout(() => {
@@ -14727,7 +14733,7 @@ START: Industries We Serve JavaScript
         indTechs.forEach((tag) => {
             tag.addEventListener('click', function() {
                 const label = this.textContent.trim();
-                console.log('ðŸ’» Technology tag clicked:', label);
+                console.log('Ã°Å¸â€™Â» Technology tag clicked:', label);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 setTimeout(() => {
@@ -14874,7 +14880,7 @@ START: Industries We Serve JavaScript
             isObserver.observe(isSection);
         }
 
-        console.log('ðŸ­ Industries We Serve initialized.');
+        console.log('Ã°Å¸ÂÂ­ Industries We Serve initialized.');
     };
 
     // Initialize Industries Served
@@ -14893,7 +14899,7 @@ START: Why Choose XoHub Solutions & Competitive Advantages JavaScript
 ================================================== */
 
     // ============================================================
-    // 84. WHY CHOOSE XOHUB â€” INTERACTIONS & ANIMATIONS
+    // 84. WHY CHOOSE XOHUB Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initWhyChooseXohub = () => {
         // ----- Advantage Card Buttons -----
@@ -14904,8 +14910,8 @@ START: Why Choose XoHub Solutions & Competitive Advantages JavaScript
                 e.preventDefault();
                 const card = this.closest('.advantage-card');
                 const name = card?.querySelector('.advantage-card__title')?.textContent || 'Advantage';
-                console.log('â­ Advantage explored:', name);
-                this.textContent = 'âœ“ Done';
+                console.log('Ã¢Â­Â Advantage explored:', name);
+                this.textContent = 'Ã¢Å“â€œ Done';
                 this.style.background = 'var(--color-lime)';
                 this.style.color = 'var(--color-charcoal)';
                 setTimeout(() => {
@@ -14923,14 +14929,14 @@ START: Why Choose XoHub Solutions & Competitive Advantages JavaScript
         if (bannerStartBtn) {
             bannerStartBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸš€ Start Your Project from trust banner');
+                console.log('Ã°Å¸Å¡â‚¬ Start Your Project from trust banner');
             });
         }
 
         if (bannerStrategyBtn) {
             bannerStrategyBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“… Book Strategy Session from trust banner');
+                console.log('Ã°Å¸â€œâ€¦ Book Strategy Session from trust banner');
             });
         }
 
@@ -14941,14 +14947,14 @@ START: Why Choose XoHub Solutions & Competitive Advantages JavaScript
         if (ctaProposalBtn) {
             ctaProposalBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“„ Request a Proposal clicked');
+                console.log('Ã°Å¸â€œâ€ž Request a Proposal clicked');
             });
         }
 
         if (ctaExpertsBtn) {
             ctaExpertsBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ’¬ Talk to Our Experts clicked');
+                console.log('Ã°Å¸â€™Â¬ Talk to Our Experts clicked');
             });
         }
 
@@ -15104,7 +15110,7 @@ START: Why Choose XoHub Solutions & Competitive Advantages JavaScript
             wcObserver.observe(wcSection);
         }
 
-        console.log('â­ Why Choose XoHub Solutions & Competitive Advantages initialized.');
+        console.log('Ã¢Â­Â Why Choose XoHub Solutions & Competitive Advantages initialized.');
     };
 
     // Initialize Why Choose XoHub
@@ -15124,7 +15130,7 @@ START: Services FAQ & Final Call-to-Action JavaScript
 ================================================== */
 
     // ============================================================
-    // 85. SERVICES FAQ FINAL â€” ACCORDION, INTERACTIONS & ANIMATIONS
+    // 85. SERVICES FAQ FINAL Ã¢â‚¬â€ ACCORDION, INTERACTIONS & ANIMATIONS
     // ============================================================
     const initServicesFaqFinal = () => {
         // ----- FAQ Accordion -----
@@ -15184,8 +15190,8 @@ START: Services FAQ & Final Call-to-Action JavaScript
                 e.preventDefault();
                 const card = this.closest('.model-card');
                 const name = card?.querySelector('.model-card__title')?.textContent || 'Model';
-                console.log('ðŸ“‹ Engagement model selected:', name);
-                this.textContent = 'âœ“ Selected';
+                console.log('Ã°Å¸â€œâ€¹ Engagement model selected:', name);
+                this.textContent = 'Ã¢Å“â€œ Selected';
                 this.style.background = 'var(--color-lime)';
                 this.style.color = 'var(--color-charcoal)';
                 setTimeout(() => {
@@ -15203,14 +15209,14 @@ START: Services FAQ & Final Call-to-Action JavaScript
         if (ctaStartBtn) {
             ctaStartBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸš€ Start Your Project from final services CTA');
+                console.log('Ã°Å¸Å¡â‚¬ Start Your Project from final services CTA');
             });
         }
 
         if (ctaConsultBtn) {
             ctaConsultBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“… Book Free Consultation from final services CTA');
+                console.log('Ã°Å¸â€œâ€¦ Book Free Consultation from final services CTA');
             });
         }
 
@@ -15346,7 +15352,7 @@ START: Services FAQ & Final Call-to-Action JavaScript
             sfObserver.observe(sfSection);
         }
 
-        console.log('ðŸ“‹ Services FAQ & Final Call-to-Action initialized.');
+        console.log('Ã°Å¸â€œâ€¹ Services FAQ & Final Call-to-Action initialized.');
     };
 
     // Initialize Services FAQ Final
@@ -15365,7 +15371,7 @@ START: Web Development Hero Banner JavaScript
 ================================================== */
 
     // ============================================================
-    // 87. WEB DEVELOPMENT HERO â€” INTERACTIONS & ANIMATIONS
+    // 87. WEB DEVELOPMENT HERO Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initWebDevHero = () => {
         // ----- Button Interactions -----
@@ -15375,14 +15381,14 @@ START: Web Development Hero Banner JavaScript
         if (startBtn) {
             startBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸš€ Start Your Project clicked from Web Dev Hero');
+                console.log('Ã°Å¸Å¡â‚¬ Start Your Project clicked from Web Dev Hero');
             });
         }
 
         if (portfolioBtn) {
             portfolioBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“‚ View Our Portfolio clicked from Web Dev Hero');
+                console.log('Ã°Å¸â€œâ€š View Our Portfolio clicked from Web Dev Hero');
             });
         }
 
@@ -15391,7 +15397,7 @@ START: Web Development Hero Banner JavaScript
         trustBadges.forEach((badge) => {
             badge.addEventListener('click', function() {
                 const label = this.textContent.trim();
-                console.log('ðŸ·ï¸ Trust badge clicked:', label);
+                console.log('Ã°Å¸ÂÂ·Ã¯Â¸Â Trust badge clicked:', label);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 setTimeout(() => {
@@ -15494,7 +15500,7 @@ START: Web Development Hero Banner JavaScript
             whObserver.observe(whSection);
         }
 
-        console.log('ðŸŒ Web Development Hero initialized.');
+        console.log('Ã°Å¸Å’Â Web Development Hero initialized.');
     };
 
     // Initialize Web Development Hero
@@ -15513,7 +15519,7 @@ START: Why Professional Web Development Matters JavaScript
 ================================================== */
 
     // ============================================================
-    // 88. WHY WEB DEV MATTERS â€” INTERACTIONS & ANIMATIONS
+    // 88. WHY WEB DEV MATTERS Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initWhyWebDevMatters = () => {
         // ----- Banner Buttons -----
@@ -15523,14 +15529,14 @@ START: Why Professional Web Development Matters JavaScript
         if (discussBtn) {
             discussBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ’¬ Discuss Your Website clicked');
+                console.log('Ã°Å¸â€™Â¬ Discuss Your Website clicked');
             });
         }
 
         if (consultBtn) {
             consultBtn.addEventListener('click', function(e) {
-                e.preventDefault();
-                console.log('ðŸ“… Request a Consultation clicked');
+                
+                console.log('Ã°Å¸â€œâ€¦ Request a Consultation clicked');
             });
         }
 
@@ -15541,14 +15547,14 @@ START: Why Professional Web Development Matters JavaScript
         if (ctaStartBtn) {
             ctaStartBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸš€ Start Your Project from Why Matters CTA');
+                console.log('Ã°Å¸Å¡â‚¬ Start Your Project from Why Matters CTA');
             });
         }
 
         if (ctaPortfolioBtn) {
             ctaPortfolioBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“‚ View Our Portfolio from Why Matters CTA');
+                console.log('Ã°Å¸â€œâ€š View Our Portfolio from Why Matters CTA');
             });
         }
 
@@ -15667,7 +15673,7 @@ START: Why Professional Web Development Matters JavaScript
             wmObserver.observe(wmSection);
         }
 
-        console.log('ðŸ“š Why Professional Web Development Matters initialized.');
+        console.log('Ã°Å¸â€œÅ¡ Why Professional Web Development Matters initialized.');
     };
 
     // Initialize Why Web Dev Matters
@@ -15686,7 +15692,7 @@ START: Web Development Services Overview JavaScript
 ================================================== */
 
     // ============================================================
-    // 89. WEBDEV SERVICES â€” INTERACTIONS & ANIMATIONS
+    // 89. WEBDEV SERVICES Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initWebDevServices = () => {
         // ----- Service Card Buttons (Learn More) -----
@@ -15694,11 +15700,11 @@ START: Web Development Services Overview JavaScript
 
         learnBtns.forEach((btn) => {
             btn.addEventListener('click', function(e) {
-                e.preventDefault();
+                
                 const card = this.closest('.service-card');
                 const title = card?.querySelector('.service-card__title')?.textContent || 'Service';
-                console.log('ðŸ“– Learn More about:', title);
-                this.textContent = 'âœ“ Read';
+                console.log('Ã°Å¸â€œâ€“ Learn More about:', title);
+                this.textContent = 'Ã¢Å“â€œ Read';
                 this.style.background = 'var(--color-lime)';
                 this.style.color = 'var(--color-charcoal)';
                 setTimeout(() => {
@@ -15714,11 +15720,11 @@ START: Web Development Services Overview JavaScript
 
         quoteBtns.forEach((btn) => {
             btn.addEventListener('click', function(e) {
-                e.preventDefault();
+                
                 const card = this.closest('.service-card');
                 const title = card?.querySelector('.service-card__title')?.textContent || 'Service';
-                console.log('ðŸ’° Quote requested for:', title);
-                this.textContent = 'âœ“ Sent';
+                console.log('Ã°Å¸â€™Â° Quote requested for:', title);
+                this.textContent = 'Ã¢Å“â€œ Sent';
                 this.style.background = 'var(--color-lime-dark)';
                 setTimeout(() => {
                     this.textContent = 'Quote';
@@ -15734,14 +15740,14 @@ START: Web Development Services Overview JavaScript
         if (spotlightDiscuss) {
             spotlightDiscuss.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ’¬ Discuss Your Requirements from Spotlight');
+                console.log('Ã°Å¸â€™Â¬ Discuss Your Requirements from Spotlight');
             });
         }
 
         if (spotlightProcess) {
             spotlightProcess.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“‹ Explore Our Process from Spotlight');
+                console.log('Ã°Å¸â€œâ€¹ Explore Our Process from Spotlight');
             });
         }
 
@@ -15752,14 +15758,14 @@ START: Web Development Services Overview JavaScript
         if (ctaStart) {
             ctaStart.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸš€ Start Your Project from services bottom CTA');
+                console.log('Ã°Å¸Å¡â‚¬ Start Your Project from services bottom CTA');
             });
         }
 
         if (ctaPortfolio) {
             ctaPortfolio.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“‚ View Portfolio from services bottom CTA');
+                console.log('Ã°Å¸â€œâ€š View Portfolio from services bottom CTA');
             });
         }
 
@@ -15863,7 +15869,7 @@ START: Web Development Services Overview JavaScript
             wsObserver.observe(wsSection);
         }
 
-        console.log('ðŸŒ Web Development Services Overview initialized.');
+        console.log('Ã°Å¸Å’Â Web Development Services Overview initialized.');
     };
 
     // Initialize WebDev Services
@@ -15882,7 +15888,7 @@ START: Our Web Development Process JavaScript
 ================================================== */
 
     // ============================================================
-    // 90. WEBDEV PROCESS â€” ACCORDION, INTERACTIONS & ANIMATIONS
+    // 90. WEBDEV PROCESS Ã¢â‚¬â€ ACCORDION, INTERACTIONS & ANIMATIONS
     // ============================================================
     const initWebDevProcess = () => {
         // ----- Stage Detail Accordion -----
@@ -15964,7 +15970,7 @@ START: Our Web Development Process JavaScript
                         targetCard.style.boxShadow = '';
                     }, 2000);
                 }
-                console.log('ðŸ“Œ Stage clicked:', stageNum);
+                console.log('Ã°Å¸â€œÅ’ Stage clicked:', stageNum);
             });
         });
 
@@ -15975,14 +15981,14 @@ START: Our Web Development Process JavaScript
         if (processStartBtn) {
             processStartBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸš€ Start Your Web Project from Process CTA');
+                console.log('Ã°Å¸Å¡â‚¬ Start Your Web Project from Process CTA');
             });
         }
 
         if (processDiscoveryBtn) {
             processDiscoveryBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“… Schedule a Discovery Call from Process CTA');
+                console.log('Ã°Å¸â€œâ€¦ Schedule a Discovery Call from Process CTA');
             });
         }
 
@@ -16009,7 +16015,8 @@ START: Our Web Development Process JavaScript
         });
 
         // Set initial state for sections
-        const sectionsWP = [wpTimeline, wpDetails, wpQa, wpCollaboration, wpCta];
+        // wpDetails excluded â€” accordion container must always be visible for scrollHeight to work
+        const sectionsWP = [wpTimeline, wpQa, wpCollaboration, wpCta];
         sectionsWP.forEach((el, index) => {
             if (el) {
                 el.style.opacity = '0';
@@ -16017,6 +16024,12 @@ START: Our Web Development Process JavaScript
                 el.style.transition = `opacity 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94) ${100 + (index * 60)}ms, transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94) ${100 + (index * 60)}ms`;
             }
         });
+        // wpDetails fades in quickly but is never hidden â€” ensures accordion scrollHeight is accurate
+        if (wpDetails) {
+            wpDetails.style.opacity = '0';
+            wpDetails.style.transition = 'opacity 0.5s ease 0.2s';
+            setTimeout(() => { wpDetails.style.opacity = '1'; }, 300);
+        }
 
         // Set initial state for timeline stages
         const timelineStageItems = document.querySelectorAll('.timeline-stage');
@@ -16128,7 +16141,7 @@ START: Our Web Development Process JavaScript
             wpObserver.observe(wpSection);
         }
 
-        console.log('ðŸ”„ Web Development Process initialized.');
+        console.log('Ã°Å¸â€â€ž Web Development Process initialized.');
     };
 
     // Initialize WebDev Process
@@ -16147,7 +16160,7 @@ START: Technologies & Frameworks We Use JavaScript
 ================================================== */
 
     // ============================================================
-    // 91. WEBDEV TECH STACK â€” FILTER, INTERACTIONS & ANIMATIONS
+    // 91. WEBDEV TECH STACK Ã¢â‚¬â€ FILTER, INTERACTIONS & ANIMATIONS
     // ============================================================
     const initWebDevTechStack = () => {
         // ----- Technology Tabs (UI Only - Demo) -----
@@ -16182,7 +16195,7 @@ START: Technologies & Frameworks We Use JavaScript
                     }
                 });
 
-                console.log('ðŸ”§ Filtering technologies by:', filter);
+                console.log('Ã°Å¸â€Â§ Filtering technologies by:', filter);
             });
         });
 
@@ -16192,7 +16205,7 @@ START: Technologies & Frameworks We Use JavaScript
         techCards.forEach((card) => {
             card.addEventListener('click', function() {
                 const name = this.querySelector('.tech-card__name')?.textContent || 'Technology';
-                console.log('ðŸ’» Technology explored:', name);
+                console.log('Ã°Å¸â€™Â» Technology explored:', name);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 this.style.transform = 'translateY(-4px) scale(1.02)';
@@ -16211,14 +16224,14 @@ START: Technologies & Frameworks We Use JavaScript
         if (techDiscussBtn) {
             techDiscussBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ’¬ Discuss Your Project from Tech CTA');
+                console.log('Ã°Å¸â€™Â¬ Discuss Your Project from Tech CTA');
             });
         }
 
         if (techArchitectBtn) {
             techArchitectBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ‘¨â€ðŸ’» Speak With a Solutions Architect clicked');
+                console.log('Ã°Å¸â€˜Â¨Ã¢â‚¬ÂÃ°Å¸â€™Â» Speak With a Solutions Architect clicked');
             });
         }
 
@@ -16376,7 +16389,7 @@ START: Technologies & Frameworks We Use JavaScript
             tsObserver.observe(tsSection);
         }
 
-        console.log('ðŸ”§ Technology Stack section initialized.');
+        console.log('Ã°Å¸â€Â§ Technology Stack section initialized.');
     };
 
     // Initialize WebDev Tech Stack
@@ -16395,7 +16408,7 @@ START: Types of Websites & Web Applications We Build JavaScript
 ================================================== */
 
     // ============================================================
-    // 92. WEBDEV SOLUTIONS â€” INTERACTIONS & ANIMATIONS
+    // 92. WEBDEV SOLUTIONS Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initWebDevSolutions = () => {
         // ----- Solution Card Buttons (Learn More) -----
@@ -16406,8 +16419,8 @@ START: Types of Websites & Web Applications We Build JavaScript
                 e.preventDefault();
                 const card = this.closest('.solution-card');
                 const title = card?.querySelector('.solution-card__title')?.textContent || 'Solution';
-                console.log('ðŸ“– Learn More about:', title);
-                this.textContent = 'âœ“ Read';
+                console.log('Ã°Å¸â€œâ€“ Learn More about:', title);
+                this.textContent = 'Ã¢Å“â€œ Read';
                 this.style.background = 'var(--color-lime)';
                 this.style.color = 'var(--color-charcoal)';
                 setTimeout(() => {
@@ -16426,8 +16439,8 @@ START: Types of Websites & Web Applications We Build JavaScript
                 e.preventDefault();
                 const card = this.closest('.solution-card');
                 const title = card?.querySelector('.solution-card__title')?.textContent || 'Solution';
-                console.log('ðŸ’° Quote requested for:', title);
-                this.textContent = 'âœ“ Sent';
+                console.log('Ã°Å¸â€™Â° Quote requested for:', title);
+                this.textContent = 'Ã¢Å“â€œ Sent';
                 this.style.background = 'var(--color-lime-dark)';
                 setTimeout(() => {
                     this.textContent = 'Quote';
@@ -16442,7 +16455,7 @@ START: Types of Websites & Web Applications We Build JavaScript
         featChips.forEach((chip) => {
             chip.addEventListener('click', function() {
                 const label = this.textContent.trim();
-                console.log('ðŸ·ï¸ Feature chip clicked:', label);
+                console.log('Ã°Å¸ÂÂ·Ã¯Â¸Â Feature chip clicked:', label);
                 this.style.background = 'rgba(124, 58, 237, 0.08)';
                 this.style.borderColor = 'var(--color-purple)';
                 this.style.color = 'var(--color-purple)';
@@ -16461,14 +16474,14 @@ START: Types of Websites & Web Applications We Build JavaScript
         if (bannerDiscuss) {
             bannerDiscuss.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ’¬ Discuss Your Requirements from solutions banner');
+                console.log('Ã°Å¸â€™Â¬ Discuss Your Requirements from solutions banner');
             });
         }
 
         if (bannerExplore) {
             bannerExplore.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“‹ Explore Our Services from solutions banner');
+                console.log('Ã°Å¸â€œâ€¹ Explore Our Services from solutions banner');
             });
         }
 
@@ -16479,14 +16492,14 @@ START: Types of Websites & Web Applications We Build JavaScript
         if (ctaConsult) {
             ctaConsult.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“… Book a Consultation from solutions CTA');
+                console.log('Ã°Å¸â€œâ€¦ Book a Consultation from solutions CTA');
             });
         }
 
         if (ctaExperts) {
             ctaExperts.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ’¬ Talk to Our Experts from solutions CTA');
+                console.log('Ã°Å¸â€™Â¬ Talk to Our Experts from solutions CTA');
             });
         }
 
@@ -16607,7 +16620,7 @@ START: Types of Websites & Web Applications We Build JavaScript
             wsObserver.observe(wsSection);
         }
 
-        console.log('ðŸŒ Web Development Solutions initialized.');
+        console.log('Ã°Å¸Å’Â Web Development Solutions initialized.');
     };
 
     // Initialize WebDev Solutions
@@ -16626,7 +16639,7 @@ START: Features Included in Every Website We Build JavaScript
 ================================================== */
 
     // ============================================================
-    // 93. WEBDEV FEATURES â€” INTERACTIONS & ANIMATIONS
+    // 93. WEBDEV FEATURES Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initWebDevFeatures = () => {
         // ----- Feature Card Click Tracking -----
@@ -16635,7 +16648,7 @@ START: Features Included in Every Website We Build JavaScript
         featureCards.forEach((card) => {
             card.addEventListener('click', function() {
                 const title = this.querySelector('.feature-card__title')?.textContent || 'Feature';
-                console.log('â­ Feature explored:', title);
+                console.log('Ã¢Â­Â Feature explored:', title);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 this.style.transform = 'translateY(-6px) scale(1.01)';
@@ -16654,14 +16667,14 @@ START: Features Included in Every Website We Build JavaScript
         if (bannerStart) {
             bannerStart.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸš€ Start Your Project from features banner');
+                console.log('Ã°Å¸Å¡â‚¬ Start Your Project from features banner');
             });
         }
 
         if (bannerDiscuss) {
             bannerDiscuss.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ’¬ Discuss Your Requirements from features banner');
+                console.log('Ã°Å¸â€™Â¬ Discuss Your Requirements from features banner');
             });
         }
 
@@ -16672,14 +16685,14 @@ START: Features Included in Every Website We Build JavaScript
         if (commitMaintenance) {
             commitMaintenance.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ”§ Explore Maintenance Services clicked');
+                console.log('Ã°Å¸â€Â§ Explore Maintenance Services clicked');
             });
         }
 
         if (commitContact) {
             commitContact.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“ž Contact Our Team from commitment banner');
+                console.log('Ã°Å¸â€œÅ¾ Contact Our Team from commitment banner');
             });
         }
 
@@ -16690,14 +16703,14 @@ START: Features Included in Every Website We Build JavaScript
         if (ctaProposal) {
             ctaProposal.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“„ Request a Proposal from features CTA');
+                console.log('Ã°Å¸â€œâ€ž Request a Proposal from features CTA');
             });
         }
 
         if (ctaDiscovery) {
             ctaDiscovery.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“… Book a Discovery Call from features CTA');
+                console.log('Ã°Å¸â€œâ€¦ Book a Discovery Call from features CTA');
             });
         }
 
@@ -16802,7 +16815,7 @@ START: Features Included in Every Website We Build JavaScript
             wfObserver.observe(wfSection);
         }
 
-        console.log('â­ Web Development Features initialized.');
+        console.log('Ã¢Â­Â Web Development Features initialized.');
     };
 
     // Initialize WebDev Features
@@ -16821,7 +16834,7 @@ START: Industries We Build Websites For JavaScript
 ================================================== */
 
     // ============================================================
-    // 94. WEBDEV INDUSTRIES â€” INTERACTIONS & ANIMATIONS
+    // 94. WEBDEV INDUSTRIES Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initWebDevIndustries = () => {
         // ----- Industry Card Buttons (Learn More) -----
@@ -16829,11 +16842,11 @@ START: Industries We Build Websites For JavaScript
 
         learnBtns.forEach((btn) => {
             btn.addEventListener('click', function(e) {
-                e.preventDefault();
+                
                 const card = this.closest('.industry-solution-card');
                 const title = card?.querySelector('.industry-solution-card__title')?.textContent || 'Industry';
-                console.log('ðŸ­ Learn More about:', title);
-                this.textContent = 'âœ“ Read';
+                console.log('Ã°Å¸ÂÂ­ Learn More about:', title);
+                this.textContent = 'Ã¢Å“â€œ Read';
                 this.style.background = 'var(--color-lime)';
                 this.style.color = 'var(--color-charcoal)';
                 setTimeout(() => {
@@ -16849,11 +16862,11 @@ START: Industries We Build Websites For JavaScript
 
         consultBtns.forEach((btn) => {
             btn.addEventListener('click', function(e) {
-                e.preventDefault();
+                
                 const card = this.closest('.industry-solution-card');
                 const title = card?.querySelector('.industry-solution-card__title')?.textContent || 'Industry';
-                console.log('ðŸ’¬ Consult requested for:', title);
-                this.textContent = 'âœ“ Sent';
+                console.log('Ã°Å¸â€™Â¬ Consult requested for:', title);
+                this.textContent = 'Ã¢Å“â€œ Sent';
                 this.style.background = 'var(--color-lime-dark)';
                 setTimeout(() => {
                     this.textContent = 'Consult';
@@ -16868,7 +16881,7 @@ START: Industries We Build Websites For JavaScript
         needTags.forEach((tag) => {
             tag.addEventListener('click', function() {
                 const label = this.textContent.trim();
-                console.log('ðŸ·ï¸ Need tag clicked:', label);
+                console.log('Ã°Å¸ÂÂ·Ã¯Â¸Â Need tag clicked:', label);
                 this.style.background = 'rgba(124, 58, 237, 0.08)';
                 this.style.borderColor = 'var(--color-purple)';
                 this.style.color = 'var(--color-purple)';
@@ -16887,14 +16900,14 @@ START: Industries We Build Websites For JavaScript
         if (bannerDiscuss) {
             bannerDiscuss.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ­ Discuss Your Industry from banner');
+                console.log('Ã°Å¸ÂÂ­ Discuss Your Industry from banner');
             });
         }
 
         if (bannerExplore) {
             bannerExplore.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“‹ Explore Our Solutions from banner');
+                console.log('Ã°Å¸â€œâ€¹ Explore Our Solutions from banner');
             });
         }
 
@@ -16905,14 +16918,14 @@ START: Industries We Build Websites For JavaScript
         if (ctaConsult) {
             ctaConsult.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“… Book a Consultation from industries CTA');
+                console.log('Ã°Å¸â€œâ€¦ Book a Consultation from industries CTA');
             });
         }
 
         if (ctaStart) {
             ctaStart.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸš€ Start Your Project from industries CTA');
+                console.log('Ã°Å¸Å¡â‚¬ Start Your Project from industries CTA');
             });
         }
 
@@ -17033,7 +17046,7 @@ START: Industries We Build Websites For JavaScript
             wiObserver.observe(wiSection);
         }
 
-        console.log('ðŸ­ Industries We Build Websites For initialized.');
+        console.log('Ã°Å¸ÂÂ­ Industries We Build Websites For initialized.');
     };
 
     // Initialize WebDev Industries
@@ -17052,7 +17065,7 @@ START: Portfolio & Case Studies Preview JavaScript
 ================================================== */
 
     // ============================================================
-    // 95. PORTFOLIO PREVIEW â€” INTERACTIONS & ANIMATIONS
+    // 95. PORTFOLIO PREVIEW Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initWebDevPortfolioPreview = () => {
         // ----- Featured Project Buttons -----
@@ -17062,14 +17075,14 @@ START: Portfolio & Case Studies Preview JavaScript
         if (featuredView) {
             featuredView.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“– View Project from featured showcase');
+                console.log('Ã°Å¸â€œâ€“ View Project from featured showcase');
             });
         }
 
         if (featuredCase) {
             featuredCase.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“„ View Case Study from featured showcase');
+                console.log('Ã°Å¸â€œâ€ž View Case Study from featured showcase');
             });
         }
 
@@ -17081,8 +17094,8 @@ START: Portfolio & Case Studies Preview JavaScript
                 e.preventDefault();
                 const card = this.closest('.project-card');
                 const title = card?.querySelector('.project-card__title')?.textContent || 'Project';
-                console.log('ðŸ“‚ Project details viewed:', title);
-                this.textContent = 'âœ“ Viewing';
+                console.log('Ã°Å¸â€œâ€š Project details viewed:', title);
+                this.textContent = 'Ã¢Å“â€œ Viewing';
                 this.style.background = 'var(--color-lime)';
                 this.style.color = 'var(--color-charcoal)';
                 setTimeout(() => {
@@ -17101,8 +17114,8 @@ START: Portfolio & Case Studies Preview JavaScript
                 e.preventDefault();
                 const card = this.closest('.case-study-card');
                 const title = card?.querySelector('.case-study-card__title')?.textContent || 'Case Study';
-                console.log('ðŸ“„ Case study read:', title);
-                this.textContent = 'âœ“ Reading';
+                console.log('Ã°Å¸â€œâ€ž Case study read:', title);
+                this.textContent = 'Ã¢Å“â€œ Reading';
                 this.style.background = 'var(--color-lime)';
                 this.style.color = 'var(--color-charcoal)';
                 setTimeout(() => {
@@ -17120,14 +17133,14 @@ START: Portfolio & Case Studies Preview JavaScript
         if (ctaView) {
             ctaView.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“‚ View Portfolio from preview CTA');
+                console.log('Ã°Å¸â€œâ€š View Portfolio from preview CTA');
             });
         }
 
         if (ctaCases) {
             ctaCases.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“„ Explore Case Studies from preview CTA');
+                console.log('Ã°Å¸â€œâ€ž Explore Case Studies from preview CTA');
             });
         }
 
@@ -17231,7 +17244,7 @@ START: Portfolio & Case Studies Preview JavaScript
             ppObserver.observe(ppSection);
         }
 
-        console.log('ðŸ“‚ Portfolio & Case Studies Preview initialized.');
+        console.log('Ã°Å¸â€œâ€š Portfolio & Case Studies Preview initialized.');
     };
 
     // Initialize Portfolio Preview
@@ -17250,7 +17263,7 @@ START: Web Development FAQ & Final CTA JavaScript
 ================================================== */
 
     // ============================================================
-    // 96. WEBDEV FAQ FINAL â€” ACCORDION, INTERACTIONS & ANIMATIONS
+    // 96. WEBDEV FAQ FINAL Ã¢â‚¬â€ ACCORDION, INTERACTIONS & ANIMATIONS
     // ============================================================
     const initWebDevFaqFinal = () => {
         // ----- FAQ Accordion -----
@@ -17268,9 +17281,9 @@ START: Web Development FAQ & Final CTA JavaScript
                 });
 
                 // Toggle current item
-                this.setAttribute('aria-expanded', !isExpanded);
+                this.setAttribute('aria-expanded', isExpanded ? 'false' : 'true');
 
-                console.log(`â“ FAQ ${isExpanded ? 'collapsed' : 'expanded'}`);
+                console.log(`Ã¢Ââ€œ FAQ ${isExpanded ? 'collapsed' : 'expanded'}`);
             });
 
             // Keyboard support
@@ -17332,15 +17345,15 @@ START: Web Development FAQ & Final CTA JavaScript
 
         if (proposalBtn) {
             proposalBtn.addEventListener('click', function(e) {
-                e.preventDefault();
-                console.log('ðŸ“„ Request a Proposal from contact panel');
+                
+                console.log('Ã°Å¸â€œâ€ž Request a Proposal from contact panel');
             });
         }
 
         if (consultBtn) {
             consultBtn.addEventListener('click', function(e) {
-                e.preventDefault();
-                console.log('ðŸ“… Book a Consultation from contact panel');
+                
+                console.log('Ã°Å¸â€œâ€¦ Book a Consultation from contact panel');
             });
         }
 
@@ -17350,15 +17363,15 @@ START: Web Development FAQ & Final CTA JavaScript
 
         if (finalStartBtn) {
             finalStartBtn.addEventListener('click', function(e) {
-                e.preventDefault();
-                console.log('ðŸš€ Start Your Project from final CTA');
+                
+                console.log('Ã°Å¸Å¡â‚¬ Start Your Project from final CTA');
             });
         }
 
         if (finalContactBtn) {
             finalContactBtn.addEventListener('click', function(e) {
-                e.preventDefault();
-                console.log('ðŸ“ž Contact XoHub Solutions from final CTA');
+                
+                console.log('Ã°Å¸â€œÅ¾ Contact XoHub Solutions from final CTA');
             });
         }
 
@@ -17392,7 +17405,7 @@ START: Web Development FAQ & Final CTA JavaScript
         });
 
         // Set initial state for FAQ items
-        const faqItems = document.querySelectorAll('.faq-item');
+        const faqItems = document.querySelectorAll('#webdev-faq-final .faq-item');
         faqItems.forEach((item, index) => {
             item.style.opacity = '0';
             item.style.transform = 'translateY(15px)';
@@ -17467,8 +17480,8 @@ START: Web Development FAQ & Final CTA JavaScript
                 }
             });
         }, {
-            threshold: 0.05,
-            rootMargin: '0px 0px -50px 0px'
+            threshold: 0.01,
+            rootMargin: '0px'
         });
 
         const wfSection = document.getElementById('webdev-faq-final');
@@ -17476,7 +17489,7 @@ START: Web Development FAQ & Final CTA JavaScript
             wfObserver.observe(wfSection);
         }
 
-        console.log('ðŸ“‹ Web Development FAQ & Final CTA initialized.');
+        console.log('Ã°Å¸â€œâ€¹ Web Development FAQ & Final CTA initialized.');
     };
 
     // Initialize WebDev FAQ Final
@@ -17495,7 +17508,7 @@ START: Privacy Policy Hero Banner JavaScript
 ================================================== */
 
     // ============================================================
-    // 97. PRIVACY HERO â€” INTERACTIONS & ANIMATIONS
+    // 97. PRIVACY HERO Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initPrivacyHero = () => {
         // ----- Button Interactions -----
@@ -17505,14 +17518,14 @@ START: Privacy Policy Hero Banner JavaScript
         if (contactBtn) {
             contactBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“ž Contact Us clicked from Privacy Hero');
+                console.log('Ã°Å¸â€œÅ¾ Contact Us clicked from Privacy Hero');
             });
         }
 
         if (homeBtn) {
             homeBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ  Back to Home clicked from Privacy Hero');
+                console.log('Ã°Å¸ÂÂ  Back to Home clicked from Privacy Hero');
             });
         }
 
@@ -17521,7 +17534,7 @@ START: Privacy Policy Hero Banner JavaScript
         trustBadges.forEach((badge) => {
             badge.addEventListener('click', function() {
                 const label = this.textContent.trim();
-                console.log('ðŸ·ï¸ Trust badge clicked:', label);
+                console.log('Ã°Å¸ÂÂ·Ã¯Â¸Â Trust badge clicked:', label);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 setTimeout(() => {
@@ -17628,7 +17641,7 @@ START: Privacy Policy Hero Banner JavaScript
             phObserver.observe(phSection);
         }
 
-        console.log('ðŸ”’ Privacy Policy Hero initialized.');
+        console.log('Ã°Å¸â€â€™ Privacy Policy Hero initialized.');
     };
 
     // Initialize Privacy Hero
@@ -17647,7 +17660,7 @@ START: Privacy Overview & Our Commitment JavaScript
 ================================================== */
 
     // ============================================================
-    // 98. PRIVACY OVERVIEW â€” INTERACTIONS & ANIMATIONS
+    // 98. PRIVACY OVERVIEW Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initPrivacyOverview = () => {
         // ----- Banner Buttons -----
@@ -17657,14 +17670,14 @@ START: Privacy Overview & Our Commitment JavaScript
         if (bannerContact) {
             bannerContact.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“ž Contact Our Team from commitment banner');
+                console.log('Ã°Å¸â€œÅ¾ Contact Our Team from commitment banner');
             });
         }
 
         if (bannerView) {
             bannerView.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ‘ï¸ View Contact Page from commitment banner');
+                console.log('Ã°Å¸â€˜ÂÃ¯Â¸Â View Contact Page from commitment banner');
             });
         }
 
@@ -17674,7 +17687,7 @@ START: Privacy Overview & Our Commitment JavaScript
         if (readPolicyBtn) {
             readPolicyBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“„ Read Full Policy clicked');
+                console.log('Ã°Å¸â€œâ€ž Read Full Policy clicked');
                 // Smooth scroll to policy content (future implementation)
             });
         }
@@ -17685,7 +17698,7 @@ START: Privacy Overview & Our Commitment JavaScript
         principleCards.forEach((card) => {
             card.addEventListener('click', function() {
                 const title = this.querySelector('.principle-card__title')?.textContent || 'Principle';
-                console.log('ðŸ” Principle explored:', title);
+                console.log('Ã°Å¸â€Â Principle explored:', title);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 this.style.transform = 'translateY(-4px) scale(1.01)';
@@ -17703,7 +17716,7 @@ START: Privacy Overview & Our Commitment JavaScript
         summaryCards.forEach((card) => {
             card.addEventListener('click', function() {
                 const title = this.querySelector('.summary-card__title')?.textContent || 'Summary';
-                console.log('ðŸ“‹ Summary explored:', title);
+                console.log('Ã°Å¸â€œâ€¹ Summary explored:', title);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 this.style.transform = 'translateY(-4px) scale(1.01)';
@@ -17815,7 +17828,7 @@ START: Privacy Overview & Our Commitment JavaScript
             poObserver.observe(poSection);
         }
 
-        console.log('ðŸ” Privacy Overview & Our Commitment initialized.');
+        console.log('Ã°Å¸â€Â Privacy Overview & Our Commitment initialized.');
     };
 
     // Initialize Privacy Overview
@@ -17834,7 +17847,7 @@ START: Information We Collect JavaScript
 ================================================== */
 
     // ============================================================
-    // 99. PRIVACY COLLECT â€” INTERACTIONS & ANIMATIONS
+    // 99. PRIVACY COLLECT Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initPrivacyCollect = () => {
         // ----- Banner Buttons -----
@@ -17844,14 +17857,14 @@ START: Information We Collect JavaScript
         if (collectContact) {
             collectContact.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“ž Contact Us from information banner');
+                console.log('Ã°Å¸â€œÅ¾ Contact Us from information banner');
             });
         }
 
         if (collectQuestion) {
             collectQuestion.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('â“ Ask a Privacy Question from information banner');
+                console.log('Ã¢Ââ€œ Ask a Privacy Question from information banner');
             });
         }
 
@@ -17863,7 +17876,7 @@ START: Information We Collect JavaScript
                 // Don't trigger if clicking on the link
                 if (e.target.closest('.category-card__link')) return;
                 const title = this.querySelector('.category-card__title')?.textContent || 'Category';
-                console.log('ðŸ“‚ Category explored:', title);
+                console.log('Ã°Å¸â€œâ€š Category explored:', title);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 this.style.transform = 'translateY(-4px) scale(1.01)';
@@ -17881,7 +17894,7 @@ START: Information We Collect JavaScript
         catChips.forEach((chip) => {
             chip.addEventListener('click', function() {
                 const label = this.textContent.trim();
-                console.log('ðŸ·ï¸ Data type chip clicked:', label);
+                console.log('Ã°Å¸ÂÂ·Ã¯Â¸Â Data type chip clicked:', label);
                 this.style.background = 'rgba(124, 58, 237, 0.08)';
                 this.style.borderColor = 'var(--color-purple)';
                 this.style.color = 'var(--color-purple)';
@@ -17993,7 +18006,7 @@ START: Information We Collect JavaScript
             pcObserver.observe(pcSection);
         }
 
-        console.log('ðŸ“‹ Information We Collected initialized.');
+        console.log('Ã°Å¸â€œâ€¹ Information We Collected initialized.');
     };
 
     // Initialize Privacy Collect
@@ -18012,7 +18025,7 @@ START: How We Use Your Information JavaScript
 ================================================== */
 
     // ============================================================
-    // 100. PRIVACY USE â€” INTERACTIONS & ANIMATIONS
+    // 100. PRIVACY USE Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initPrivacyUse = () => {
         // ----- Banner Buttons -----
@@ -18022,14 +18035,14 @@ START: How We Use Your Information JavaScript
         if (useContact) {
             useContact.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“ž Contact Us from purpose banner');
+                console.log('Ã°Å¸â€œÅ¾ Contact Us from purpose banner');
             });
         }
 
         if (useSecurity) {
             useSecurity.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ”’ Learn About Security from purpose banner');
+                console.log('Ã°Å¸â€â€™ Learn About Security from purpose banner');
             });
         }
 
@@ -18039,7 +18052,7 @@ START: How We Use Your Information JavaScript
         purposeCards.forEach((card) => {
             card.addEventListener('click', function() {
                 const title = this.querySelector('.purpose-card__title')?.textContent || 'Purpose';
-                console.log('ðŸŽ¯ Purpose explored:', title);
+                console.log('Ã°Å¸Å½Â¯ Purpose explored:', title);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 this.style.transform = 'translateY(-4px) scale(1.01)';
@@ -18057,7 +18070,7 @@ START: How We Use Your Information JavaScript
         flowNodes.forEach((node) => {
             node.addEventListener('click', function() {
                 const label = this.querySelector('.flow-node__label')?.textContent || 'Stage';
-                console.log('ðŸ”„ Flow stage clicked:', label);
+                console.log('Ã°Å¸â€â€ž Flow stage clicked:', label);
                 const icon = this.querySelector('.flow-node__icon');
                 if (icon) {
                     icon.style.background = 'linear-gradient(135deg, var(--color-purple), var(--color-lime))';
@@ -18172,7 +18185,7 @@ START: How We Use Your Information JavaScript
             puObserver.observe(puSection);
         }
 
-        console.log('ðŸŽ¯ How We Use Your Information initialized.');
+        console.log('Ã°Å¸Å½Â¯ How We Use Your Information initialized.');
     };
 
     // Initialize Privacy Use
@@ -18191,7 +18204,7 @@ START: Cookies & Tracking Technologies JavaScript
 ================================================== */
 
     // ============================================================
-    // 101. PRIVACY COOKIES â€” INTERACTIONS & ANIMATIONS
+    // 101. PRIVACY COOKIES Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initPrivacyCookies = () => {
         // ----- Banner Buttons -----
@@ -18201,14 +18214,14 @@ START: Cookies & Tracking Technologies JavaScript
         if (cookiesContact) {
             cookiesContact.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“ž Contact Our Team from cookies banner');
+                console.log('Ã°Å¸â€œÅ¾ Contact Our Team from cookies banner');
             });
         }
 
         if (cookiesPrivacy) {
             cookiesPrivacy.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ”’ Learn More About Privacy from cookies banner');
+                console.log('Ã°Å¸â€â€™ Learn More About Privacy from cookies banner');
             });
         }
 
@@ -18218,7 +18231,7 @@ START: Cookies & Tracking Technologies JavaScript
         cookieCards.forEach((card) => {
             card.addEventListener('click', function() {
                 const title = this.querySelector('.cookie-card__title')?.textContent || 'Category';
-                console.log('ðŸª Cookie category explored:', title);
+                console.log('Ã°Å¸ÂÂª Cookie category explored:', title);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 this.style.transform = 'translateY(-4px) scale(1.01)';
@@ -18236,7 +18249,7 @@ START: Cookies & Tracking Technologies JavaScript
         cookieChips.forEach((chip) => {
             chip.addEventListener('click', function() {
                 const label = this.textContent.trim();
-                console.log('ðŸ·ï¸ Cookie example clicked:', label);
+                console.log('Ã°Å¸ÂÂ·Ã¯Â¸Â Cookie example clicked:', label);
                 this.style.background = 'rgba(124, 58, 237, 0.08)';
                 this.style.borderColor = 'var(--color-purple)';
                 this.style.color = 'var(--color-purple)';
@@ -18254,7 +18267,7 @@ START: Cookies & Tracking Technologies JavaScript
         prefCards.forEach((card) => {
             card.addEventListener('click', function() {
                 const title = this.querySelector('.preference-card__title')?.textContent || 'Preference';
-                console.log('âš™ï¸ Preference option explored:', title);
+                console.log('Ã¢Å¡â„¢Ã¯Â¸Â Preference option explored:', title);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 this.style.transform = 'translateY(-4px) scale(1.01)';
@@ -18272,7 +18285,7 @@ START: Cookies & Tracking Technologies JavaScript
         lifecycleNodes.forEach((node) => {
             node.addEventListener('click', function() {
                 const label = this.querySelector('.lifecycle-node__label')?.textContent || 'Stage';
-                console.log('ðŸ”„ Lifecycle stage clicked:', label);
+                console.log('Ã°Å¸â€â€ž Lifecycle stage clicked:', label);
                 const icon = this.querySelector('.lifecycle-node__icon');
                 if (icon) {
                     icon.style.background = 'linear-gradient(135deg, var(--color-purple), var(--color-lime))';
@@ -18404,7 +18417,7 @@ START: Cookies & Tracking Technologies JavaScript
             pcObserver.observe(pcSection);
         }
 
-        console.log('ðŸª Cookies & Tracking Technologies initialized.');
+        console.log('Ã°Å¸ÂÂª Cookies & Tracking Technologies initialized.');
     };
 
     // Initialize Privacy Cookies
@@ -18423,7 +18436,7 @@ START: Data Sharing & Third-Party Services JavaScript
 ================================================== */
 
     // ============================================================
-    // 102. PRIVACY SHARING â€” INTERACTIONS & ANIMATIONS
+    // 102. PRIVACY SHARING Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initPrivacySharing = () => {
         // ----- Banner Buttons -----
@@ -18433,14 +18446,14 @@ START: Data Sharing & Third-Party Services JavaScript
         if (sharingContact) {
             sharingContact.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“ž Contact Our Team from sharing banner');
+                console.log('Ã°Å¸â€œÅ¾ Contact Our Team from sharing banner');
             });
         }
 
         if (sharingQuestion) {
             sharingQuestion.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('â“ Privacy Questions from sharing banner');
+                console.log('Ã¢Ââ€œ Privacy Questions from sharing banner');
             });
         }
 
@@ -18450,7 +18463,7 @@ START: Data Sharing & Third-Party Services JavaScript
         sharingCards.forEach((card) => {
             card.addEventListener('click', function() {
                 const title = this.querySelector('.sharing-card__title')?.textContent || 'Category';
-                console.log('ðŸ”— Sharing category explored:', title);
+                console.log('Ã°Å¸â€â€” Sharing category explored:', title);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 this.style.transform = 'translateY(-4px) scale(1.01)';
@@ -18468,7 +18481,7 @@ START: Data Sharing & Third-Party Services JavaScript
         shareChips.forEach((chip) => {
             chip.addEventListener('click', function() {
                 const label = this.textContent.trim();
-                console.log('ðŸ·ï¸ Share example clicked:', label);
+                console.log('Ã°Å¸ÂÂ·Ã¯Â¸Â Share example clicked:', label);
                 this.style.background = 'rgba(124, 58, 237, 0.08)';
                 this.style.borderColor = 'var(--color-purple)';
                 this.style.color = 'var(--color-purple)';
@@ -18486,7 +18499,7 @@ START: Data Sharing & Third-Party Services JavaScript
         trustCards.forEach((card) => {
             card.addEventListener('click', function() {
                 const title = this.querySelector('.trust-card__title')?.textContent || 'Commitment';
-                console.log('ðŸ¤ Trust commitment explored:', title);
+                console.log('Ã°Å¸Â¤Â Trust commitment explored:', title);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 this.style.transform = 'translateY(-4px) scale(1.01)';
@@ -18504,7 +18517,7 @@ START: Data Sharing & Third-Party Services JavaScript
         shareFlowNodes.forEach((node) => {
             node.addEventListener('click', function() {
                 const label = this.querySelector('.share-flow-node__label')?.textContent || 'Stage';
-                console.log('ðŸ”„ Share flow stage clicked:', label);
+                console.log('Ã°Å¸â€â€ž Share flow stage clicked:', label);
                 const icon = this.querySelector('.share-flow-node__icon');
                 if (icon) {
                     icon.style.background = 'linear-gradient(135deg, var(--color-purple), var(--color-lime))';
@@ -18636,7 +18649,7 @@ START: Data Sharing & Third-Party Services JavaScript
             psObserver.observe(psSection);
         }
 
-        console.log('ðŸ”— Data Sharing & Third-Party Services initialized.');
+        console.log('Ã°Å¸â€â€” Data Sharing & Third-Party Services initialized.');
     };
 
     // Initialize Privacy Sharing
@@ -18655,7 +18668,7 @@ START: Data Security, Retention & Your Privacy Rights JavaScript
 ================================================== */
 
     // ============================================================
-    // 103. PRIVACY SECURITY RIGHTS â€” INTERACTIONS & ANIMATIONS
+    // 103. PRIVACY SECURITY RIGHTS Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initPrivacySecurityRights = () => {
         // ----- Banner Buttons -----
@@ -18665,14 +18678,14 @@ START: Data Security, Retention & Your Privacy Rights JavaScript
         if (secContact) {
             secContact.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“ž Contact Our Team from security banner');
+                console.log('Ã°Å¸â€œÅ¾ Contact Our Team from security banner');
             });
         }
 
         if (secQuestion) {
             secQuestion.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('â“ Privacy Questions from security banner');
+                console.log('Ã¢Ââ€œ Privacy Questions from security banner');
             });
         }
 
@@ -18682,7 +18695,7 @@ START: Data Security, Retention & Your Privacy Rights JavaScript
         measureCards.forEach((card) => {
             card.addEventListener('click', function() {
                 const title = this.querySelector('.measure-card__title')?.textContent || 'Measure';
-                console.log('ðŸ”’ Security measure explored:', title);
+                console.log('Ã°Å¸â€â€™ Security measure explored:', title);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 this.style.transform = 'translateY(-4px) scale(1.01)';
@@ -18700,7 +18713,7 @@ START: Data Security, Retention & Your Privacy Rights JavaScript
         rightCards.forEach((card) => {
             card.addEventListener('click', function() {
                 const title = this.querySelector('.right-card__title')?.textContent || 'Right';
-                console.log('ðŸ”‘ Privacy right explored:', title);
+                console.log('Ã°Å¸â€â€˜ Privacy right explored:', title);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 this.style.transform = 'translateY(-4px) scale(1.01)';
@@ -18718,7 +18731,7 @@ START: Data Security, Retention & Your Privacy Rights JavaScript
         retentionSteps.forEach((step) => {
             step.addEventListener('click', function() {
                 const label = this.querySelector('.retention-step__label')?.textContent || 'Stage';
-                console.log('â±ï¸ Retention stage clicked:', label);
+                console.log('Ã¢ÂÂ±Ã¯Â¸Â Retention stage clicked:', label);
                 const number = this.querySelector('.retention-step__number');
                 if (number) {
                     number.style.background = 'var(--color-lime)';
@@ -18739,7 +18752,7 @@ START: Data Security, Retention & Your Privacy Rights JavaScript
         requestNodes.forEach((node) => {
             node.addEventListener('click', function() {
                 const label = this.querySelector('.request-node__label')?.textContent || 'Stage';
-                console.log('ðŸ“‹ Request stage clicked:', label);
+                console.log('Ã°Å¸â€œâ€¹ Request stage clicked:', label);
                 const icon = this.querySelector('.request-node__icon');
                 if (icon) {
                     icon.style.background = 'linear-gradient(135deg, var(--color-purple), var(--color-lime))';
@@ -18761,14 +18774,14 @@ START: Data Security, Retention & Your Privacy Rights JavaScript
         if (rightsContact) {
             rightsContact.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“ž Contact Privacy Team clicked');
+                console.log('Ã°Å¸â€œÅ¾ Contact Privacy Team clicked');
             });
         }
 
         if (rightsVisit) {
             rightsVisit.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“‹ Visit Contact Page from rights CTA');
+                console.log('Ã°Å¸â€œâ€¹ Visit Contact Page from rights CTA');
             });
         }
 
@@ -18906,7 +18919,7 @@ START: Data Security, Retention & Your Privacy Rights JavaScript
             srObserver.observe(srSection);
         }
 
-        console.log('ðŸ” Data Security, Retention & Privacy Rights initialized.');
+        console.log('Ã°Å¸â€Â Data Security, Retention & Privacy Rights initialized.');
     };
 
     // Initialize Privacy Security Rights
@@ -18925,7 +18938,7 @@ START: Policy Updates, Contact Information & Final Notice JavaScript
 ================================================== */
 
     // ============================================================
-    // 104. PRIVACY FINAL â€” INTERACTIONS & ANIMATIONS
+    // 104. PRIVACY FINAL Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initPrivacyFinal = () => {
         // ----- Banner Buttons -----
@@ -18935,14 +18948,14 @@ START: Policy Updates, Contact Information & Final Notice JavaScript
         if (updatesContact) {
             updatesContact.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“‹ View Contact Page from updates banner');
+                console.log('Ã°Å¸â€œâ€¹ View Contact Page from updates banner');
             });
         }
 
         if (updatesHome) {
             updatesHome.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ  Back to Home from updates banner');
+                console.log('Ã°Å¸ÂÂ  Back to Home from updates banner');
             });
         }
 
@@ -18954,8 +18967,8 @@ START: Policy Updates, Contact Information & Final Notice JavaScript
                 e.preventDefault();
                 const card = this.closest('.contact-final-card');
                 const label = card?.querySelector('.contact-final-card__label')?.textContent || 'Contact';
-                console.log('ðŸ“ž Contact action:', label);
-                this.textContent = 'âœ“ Done';
+                console.log('Ã°Å¸â€œÅ¾ Contact action:', label);
+                this.textContent = 'Ã¢Å“â€œ Done';
                 this.style.background = 'var(--color-lime)';
                 this.style.color = 'var(--color-charcoal)';
                 setTimeout(() => {
@@ -18976,7 +18989,7 @@ START: Policy Updates, Contact Information & Final Notice JavaScript
         policySteps.forEach((step) => {
             step.addEventListener('click', function() {
                 const label = this.querySelector('.policy-step__label')?.textContent || 'Milestone';
-                console.log('ðŸ“‹ Policy milestone clicked:', label);
+                console.log('Ã°Å¸â€œâ€¹ Policy milestone clicked:', label);
                 const number = this.querySelector('.policy-step__number');
                 if (number) {
                     number.style.background = 'var(--color-lime)';
@@ -18998,14 +19011,14 @@ START: Policy Updates, Contact Information & Final Notice JavaScript
         if (finalContact) {
             finalContact.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“ž Contact Us from final CTA');
+                console.log('Ã°Å¸â€œÅ¾ Contact Us from final CTA');
             });
         }
 
         if (finalChat) {
             finalChat.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ’¬ Start a Conversation from final CTA');
+                console.log('Ã°Å¸â€™Â¬ Start a Conversation from final CTA');
             });
         }
 
@@ -19110,7 +19123,7 @@ START: Policy Updates, Contact Information & Final Notice JavaScript
             pfObserver.observe(pfSection);
         }
 
-        console.log('ðŸ“‹ Privacy Policy Final section initialized.');
+        console.log('Ã°Å¸â€œâ€¹ Privacy Policy Final section initialized.');
     };
 
     // Initialize Privacy Final
@@ -19129,7 +19142,7 @@ START: Terms & Conditions Hero Banner JavaScript
 ================================================== */
 
     // ============================================================
-    // 105. TERMS HERO â€” INTERACTIONS & ANIMATIONS
+    // 105. TERMS HERO Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initTermsHero = () => {
         // ----- Button Interactions -----
@@ -19139,14 +19152,14 @@ START: Terms & Conditions Hero Banner JavaScript
         if (contactBtn) {
             contactBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“ž Contact Us clicked from Terms Hero');
+                console.log('Ã°Å¸â€œÅ¾ Contact Us clicked from Terms Hero');
             });
         }
 
         if (homeBtn) {
             homeBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ  Back to Home clicked from Terms Hero');
+                console.log('Ã°Å¸ÂÂ  Back to Home clicked from Terms Hero');
             });
         }
 
@@ -19155,7 +19168,7 @@ START: Terms & Conditions Hero Banner JavaScript
         trustBadges.forEach((badge) => {
             badge.addEventListener('click', function() {
                 const label = this.textContent.trim();
-                console.log('ðŸ·ï¸ Trust badge clicked:', label);
+                console.log('Ã°Å¸ÂÂ·Ã¯Â¸Â Trust badge clicked:', label);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 setTimeout(() => {
@@ -19262,7 +19275,7 @@ START: Terms & Conditions Hero Banner JavaScript
             thObserver.observe(thSection);
         }
 
-        console.log('ðŸ“„ Terms & Conditions Hero initialized.');
+        console.log('Ã°Å¸â€œâ€ž Terms & Conditions Hero initialized.');
     };
 
     // Initialize Terms Hero
@@ -19281,7 +19294,7 @@ START: Agreement Overview & Acceptance JavaScript
 ================================================== */
 
     // ============================================================
-    // 106. TERMS OVERVIEW â€” INTERACTIONS & ANIMATIONS
+    // 106. TERMS OVERVIEW Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initTermsOverview = () => {
         // ----- Banner Buttons -----
@@ -19291,14 +19304,14 @@ START: Agreement Overview & Acceptance JavaScript
         if (bannerContact) {
             bannerContact.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“ž Contact Our Team from agreement banner');
+                console.log('Ã°Å¸â€œÅ¾ Contact Our Team from agreement banner');
             });
         }
 
         if (bannerServices) {
             bannerServices.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“‹ View Services from agreement banner');
+                console.log('Ã°Å¸â€œâ€¹ View Services from agreement banner');
             });
         }
 
@@ -19308,7 +19321,7 @@ START: Agreement Overview & Acceptance JavaScript
         principleCards.forEach((card) => {
             card.addEventListener('click', function() {
                 const title = this.querySelector('.principle-card__title')?.textContent || 'Principle';
-                console.log('ðŸ“œ Principle explored:', title);
+                console.log('Ã°Å¸â€œÅ“ Principle explored:', title);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 this.style.transform = 'translateY(-4px) scale(1.01)';
@@ -19326,7 +19339,7 @@ START: Agreement Overview & Acceptance JavaScript
         acceptanceSteps.forEach((step) => {
             step.addEventListener('click', function() {
                 const label = this.querySelector('.acceptance-step__label')?.textContent || 'Step';
-                console.log('ðŸ“‹ Acceptance step clicked:', label);
+                console.log('Ã°Å¸â€œâ€¹ Acceptance step clicked:', label);
                 const number = this.querySelector('.acceptance-step__number');
                 if (number) {
                     number.style.background = 'var(--color-lime)';
@@ -19441,7 +19454,7 @@ START: Agreement Overview & Acceptance JavaScript
             toObserver.observe(toSection);
         }
 
-        console.log('ðŸ“„ Agreement Overview & Acceptance initialized.');
+        console.log('Ã°Å¸â€œâ€ž Agreement Overview & Acceptance initialized.');
     };
 
     // Initialize Terms Overview
@@ -19460,7 +19473,7 @@ START: Website Use & User Responsibilities JavaScript
 ================================================== */
 
     // ============================================================
-    // 107. TERMS USE â€” INTERACTIONS & ANIMATIONS
+    // 107. TERMS USE Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initTermsUse = () => {
         // ----- Banner Buttons -----
@@ -19470,14 +19483,14 @@ START: Website Use & User Responsibilities JavaScript
         if (useExplore) {
             useExplore.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“‹ Explore Services from use banner');
+                console.log('Ã°Å¸â€œâ€¹ Explore Services from use banner');
             });
         }
 
         if (useContact) {
             useContact.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“ž Contact Us from use banner');
+                console.log('Ã°Å¸â€œÅ¾ Contact Us from use banner');
             });
         }
 
@@ -19487,7 +19500,7 @@ START: Website Use & User Responsibilities JavaScript
         respCards.forEach((card) => {
             card.addEventListener('click', function() {
                 const title = this.querySelector('.resp-card__title')?.textContent || 'Responsibility';
-                console.log('âœ… Responsibility explored:', title);
+                console.log('Ã¢Å“â€¦ Responsibility explored:', title);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 this.style.transform = 'translateY(-4px) scale(1.01)';
@@ -19505,7 +19518,7 @@ START: Website Use & User Responsibilities JavaScript
         prohibitedCards.forEach((card) => {
             card.addEventListener('click', function() {
                 const title = this.querySelector('.prohibited-card__title')?.textContent || 'Activity';
-                console.log('ðŸš« Prohibited activity reviewed:', title);
+                console.log('Ã°Å¸Å¡Â« Prohibited activity reviewed:', title);
                 this.style.borderColor = '#dc2626';
                 this.style.background = 'rgba(220, 38, 38, 0.04)';
                 this.style.transform = 'translateY(-4px) scale(1.01)';
@@ -19523,7 +19536,7 @@ START: Website Use & User Responsibilities JavaScript
         useFlowNodes.forEach((node) => {
             node.addEventListener('click', function() {
                 const label = this.querySelector('.use-flow-node__label')?.textContent || 'Stage';
-                console.log('ðŸ”„ Use flow stage clicked:', label);
+                console.log('Ã°Å¸â€â€ž Use flow stage clicked:', label);
                 const icon = this.querySelector('.use-flow-node__icon');
                 if (icon) {
                     icon.style.background = 'linear-gradient(135deg, var(--color-purple), var(--color-lime))';
@@ -19655,7 +19668,7 @@ START: Website Use & User Responsibilities JavaScript
             tuObserver.observe(tuSection);
         }
 
-        console.log('ðŸ“„ Website Use & User Responsibilities initialized.');
+        console.log('Ã°Å¸â€œâ€ž Website Use & User Responsibilities initialized.');
     };
 
     // Initialize Terms Use
@@ -19674,7 +19687,7 @@ START: Services, Quotes & Payments JavaScript
 ================================================== */
 
     // ============================================================
-    // 108. TERMS SERVICES â€” INTERACTIONS & ANIMATIONS
+    // 108. TERMS SERVICES Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initTermsServicesPayments = () => {
         // ----- Banner Buttons -----
@@ -19684,14 +19697,14 @@ START: Services, Quotes & Payments JavaScript
         if (serviceQuote) {
             serviceQuote.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“‹ Request a Quote from services banner');
+                console.log('Ã°Å¸â€œâ€¹ Request a Quote from services banner');
             });
         }
 
         if (serviceContact) {
             serviceContact.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“ž Contact Our Team from services banner');
+                console.log('Ã°Å¸â€œÅ¾ Contact Our Team from services banner');
             });
         }
 
@@ -19701,7 +19714,7 @@ START: Services, Quotes & Payments JavaScript
         termCards.forEach((card) => {
             card.addEventListener('click', function() {
                 const title = this.querySelector('.term-card__title')?.textContent || 'Term';
-                console.log('ðŸ“œ Business term explored:', title);
+                console.log('Ã°Å¸â€œÅ“ Business term explored:', title);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 this.style.transform = 'translateY(-4px) scale(1.01)';
@@ -19719,7 +19732,7 @@ START: Services, Quotes & Payments JavaScript
         paymentCards.forEach((card) => {
             card.addEventListener('click', function() {
                 const title = this.querySelector('.payment-card__title')?.textContent || 'Consideration';
-                console.log('ðŸ’° Payment consideration explored:', title);
+                console.log('Ã°Å¸â€™Â° Payment consideration explored:', title);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 this.style.transform = 'translateY(-4px) scale(1.01)';
@@ -19737,7 +19750,7 @@ START: Services, Quotes & Payments JavaScript
         serviceSteps.forEach((step) => {
             step.addEventListener('click', function() {
                 const label = this.querySelector('.service-step__label')?.textContent || 'Step';
-                console.log('ðŸ“‹ Service process step clicked:', label);
+                console.log('Ã°Å¸â€œâ€¹ Service process step clicked:', label);
                 const number = this.querySelector('.service-step__number');
                 if (number) {
                     number.style.background = 'var(--color-lime)';
@@ -19869,7 +19882,7 @@ START: Services, Quotes & Payments JavaScript
             spObserver.observe(spSection);
         }
 
-        console.log('ðŸ“„ Services, Quotes & Payments initialized.');
+        console.log('Ã°Å¸â€œâ€ž Services, Quotes & Payments initialized.');
     };
 
     // Initialize Terms Services Payments
@@ -19888,7 +19901,7 @@ START: Intellectual Property & Content Ownership JavaScript
 ================================================== */
 
     // ============================================================
-    // 109. TERMS IP â€” INTERACTIONS & ANIMATIONS
+    // 109. TERMS IP Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initTermsIp = () => {
         // ----- Banner Buttons -----
@@ -19898,14 +19911,14 @@ START: Intellectual Property & Content Ownership JavaScript
         if (ipContact) {
             ipContact.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“ž Contact Our Team from IP banner');
+                console.log('Ã°Å¸â€œÅ¾ Contact Our Team from IP banner');
             });
         }
 
         if (ipServices) {
             ipServices.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“‹ View Services from IP banner');
+                console.log('Ã°Å¸â€œâ€¹ View Services from IP banner');
             });
         }
 
@@ -19915,7 +19928,7 @@ START: Intellectual Property & Content Ownership JavaScript
         ipCategoryCards.forEach((card) => {
             card.addEventListener('click', function() {
                 const title = this.querySelector('.ip-category-card__title')?.textContent || 'Category';
-                console.log('ðŸ”‘ IP category explored:', title);
+                console.log('Ã°Å¸â€â€˜ IP category explored:', title);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 this.style.transform = 'translateY(-4px) scale(1.01)';
@@ -19933,7 +19946,7 @@ START: Intellectual Property & Content Ownership JavaScript
         licenseCards.forEach((card) => {
             card.addEventListener('click', function() {
                 const title = this.querySelector('.license-card__title')?.textContent || 'License';
-                console.log('ðŸ“œ License consideration explored:', title);
+                console.log('Ã°Å¸â€œÅ“ License consideration explored:', title);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 this.style.transform = 'translateY(-4px) scale(1.01)';
@@ -19951,7 +19964,7 @@ START: Intellectual Property & Content Ownership JavaScript
         ipFlowNodes.forEach((node) => {
             node.addEventListener('click', function() {
                 const label = this.querySelector('.ip-flow-node__label')?.textContent || 'Stage';
-                console.log('ðŸ”„ IP flow stage clicked:', label);
+                console.log('Ã°Å¸â€â€ž IP flow stage clicked:', label);
                 const icon = this.querySelector('.ip-flow-node__icon');
                 if (icon) {
                     icon.style.background = 'linear-gradient(135deg, var(--color-purple), var(--color-lime))';
@@ -20083,7 +20096,7 @@ START: Intellectual Property & Content Ownership JavaScript
             tipObserver.observe(tipSection);
         }
 
-        console.log('ðŸ“„ Intellectual Property & Content Ownership initialized.');
+        console.log('Ã°Å¸â€œâ€ž Intellectual Property & Content Ownership initialized.');
     };
 
     // Initialize Terms IP
@@ -20102,7 +20115,7 @@ START: Warranties, Liability & Third-Party Services JavaScript
 ================================================== */
 
     // ============================================================
-    // 110. TERMS LIABILITY â€” INTERACTIONS & ANIMATIONS
+    // 110. TERMS LIABILITY Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initTermsLiability = () => {
         // ----- Banner Buttons -----
@@ -20112,14 +20125,14 @@ START: Warranties, Liability & Third-Party Services JavaScript
         if (liabilityContact) {
             liabilityContact.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“ž Contact Our Team from liability banner');
+                console.log('Ã°Å¸â€œÅ¾ Contact Our Team from liability banner');
             });
         }
 
         if (liabilityServices) {
             liabilityServices.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“‹ View Services from liability banner');
+                console.log('Ã°Å¸â€œâ€¹ View Services from liability banner');
             });
         }
 
@@ -20129,7 +20142,7 @@ START: Warranties, Liability & Third-Party Services JavaScript
         liabilityCards.forEach((card) => {
             card.addEventListener('click', function() {
                 const title = this.querySelector('.liability-card__title')?.textContent || 'Consideration';
-                console.log('âš–ï¸ Liability consideration explored:', title);
+                console.log('Ã¢Å¡â€“Ã¯Â¸Â Liability consideration explored:', title);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 this.style.transform = 'translateY(-4px) scale(1.01)';
@@ -20147,7 +20160,7 @@ START: Warranties, Liability & Third-Party Services JavaScript
         forceCards.forEach((card) => {
             card.addEventListener('click', function() {
                 const title = this.querySelector('.force-card__title')?.textContent || 'Event';
-                console.log('âš ï¸ Force majeure event reviewed:', title);
+                console.log('Ã¢Å¡Â Ã¯Â¸Â Force majeure event reviewed:', title);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 this.style.transform = 'translateY(-4px) scale(1.01)';
@@ -20165,7 +20178,7 @@ START: Warranties, Liability & Third-Party Services JavaScript
         thirdpartyNodes.forEach((node) => {
             node.addEventListener('click', function() {
                 const label = this.querySelector('.thirdparty-node__label')?.textContent || 'Stage';
-                console.log('ðŸ”— Third-party flow stage clicked:', label);
+                console.log('Ã°Å¸â€â€” Third-party flow stage clicked:', label);
                 const icon = this.querySelector('.thirdparty-node__icon');
                 if (icon) {
                     icon.style.background = 'linear-gradient(135deg, var(--color-purple), var(--color-lime))';
@@ -20186,7 +20199,7 @@ START: Warranties, Liability & Third-Party Services JavaScript
         thirdpartyTags.forEach((tag) => {
             tag.addEventListener('click', function() {
                 const label = this.textContent.trim();
-                console.log('ðŸ”Œ Third-party service explored:', label);
+                console.log('Ã°Å¸â€Å’ Third-party service explored:', label);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 this.style.transform = 'translateY(-2px) scale(1.02)';
@@ -20315,7 +20328,7 @@ START: Warranties, Liability & Third-Party Services JavaScript
             tlObserver.observe(tlSection);
         }
 
-        console.log('ðŸ“„ Warranties, Liability & Third-Party Services initialized.');
+        console.log('Ã°Å¸â€œâ€ž Warranties, Liability & Third-Party Services initialized.');
     };
 
     // Initialize Terms Liability
@@ -20334,7 +20347,7 @@ START: Termination, Governing Law, Policy Updates & Contact Information JavaScri
 ================================================== */
 
     // ============================================================
-    // 111. TERMS FINAL â€” INTERACTIONS & ANIMATIONS
+    // 111. TERMS FINAL Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initTermsFinal = () => {
         // ----- Banner Buttons -----
@@ -20344,14 +20357,14 @@ START: Termination, Governing Law, Policy Updates & Contact Information JavaScri
         if (finalContact) {
             finalContact.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“ž Contact Us from final banner');
+                console.log('Ã°Å¸â€œÅ¾ Contact Us from final banner');
             });
         }
 
         if (finalHome) {
             finalHome.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ  Return Home from final banner');
+                console.log('Ã°Å¸ÂÂ  Return Home from final banner');
             });
         }
 
@@ -20361,7 +20374,7 @@ START: Termination, Governing Law, Policy Updates & Contact Information JavaScri
         legalCards.forEach((card) => {
             card.addEventListener('click', function() {
                 const title = this.querySelector('.legal-card__title')?.textContent || 'Legal item';
-                console.log('âš–ï¸ Legal item explored:', title);
+                console.log('Ã¢Å¡â€“Ã¯Â¸Â Legal item explored:', title);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 this.style.transform = 'translateY(-4px) scale(1.01)';
@@ -20381,8 +20394,8 @@ START: Termination, Governing Law, Policy Updates & Contact Information JavaScri
                 e.preventDefault();
                 const card = this.closest('.contact-final-card');
                 const label = card?.querySelector('.contact-final-card__label')?.textContent || 'Contact';
-                console.log('ðŸ“ž Contact action:', label);
-                this.textContent = 'âœ“ Done';
+                console.log('Ã°Å¸â€œÅ¾ Contact action:', label);
+                this.textContent = 'Ã¢Å“â€œ Done';
                 this.style.background = 'var(--color-lime)';
                 this.style.color = 'var(--color-charcoal)';
                 setTimeout(() => {
@@ -20404,7 +20417,7 @@ START: Termination, Governing Law, Policy Updates & Contact Information JavaScri
         lifecycleSteps.forEach((step) => {
             step.addEventListener('click', function() {
                 const label = this.querySelector('.lifecycle-step__label')?.textContent || 'Milestone';
-                console.log('ðŸ“‹ Terms lifecycle milestone clicked:', label);
+                console.log('Ã°Å¸â€œâ€¹ Terms lifecycle milestone clicked:', label);
                 const number = this.querySelector('.lifecycle-step__number');
                 if (number) {
                     number.style.background = 'var(--color-lime)';
@@ -20426,14 +20439,14 @@ START: Termination, Governing Law, Policy Updates & Contact Information JavaScri
         if (ctaTeam) {
             ctaTeam.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“ž Contact Our Team from closing CTA');
+                console.log('Ã°Å¸â€œÅ¾ Contact Our Team from closing CTA');
             });
         }
 
         if (ctaServices) {
             ctaServices.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“‹ Explore Services from closing CTA');
+                console.log('Ã°Å¸â€œâ€¹ Explore Services from closing CTA');
             });
         }
 
@@ -20555,7 +20568,7 @@ START: Termination, Governing Law, Policy Updates & Contact Information JavaScri
             tfObserver.observe(tfSection);
         }
 
-        console.log('ðŸ“„ Terms & Conditions final section initialized.');
+        console.log('Ã°Å¸â€œâ€ž Terms & Conditions final section initialized.');
     };
 
     // Initialize Terms Final
@@ -20574,7 +20587,7 @@ START: Cookie Policy Hero Banner JavaScript
 ================================================== */
 
     // ============================================================
-    // 112. COOKIE HERO â€” INTERACTIONS & ANIMATIONS
+    // 112. COOKIE HERO Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initCookieHero = () => {
         // ----- Button Interactions -----
@@ -20584,7 +20597,7 @@ START: Cookie Policy Hero Banner JavaScript
         if (preferencesBtn) {
             preferencesBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸª Manage Cookie Preferences clicked from Cookie Hero');
+                console.log('Ã°Å¸ÂÂª Manage Cookie Preferences clicked from Cookie Hero');
                 // Future: scroll to preferences section or open modal
             });
         }
@@ -20592,7 +20605,7 @@ START: Cookie Policy Hero Banner JavaScript
         if (learnBtn) {
             learnBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“– Learn More clicked from Cookie Hero');
+                console.log('Ã°Å¸â€œâ€“ Learn More clicked from Cookie Hero');
                 // Future: scroll to cookie explanation section
             });
         }
@@ -20602,7 +20615,7 @@ START: Cookie Policy Hero Banner JavaScript
         trustBadges.forEach((badge) => {
             badge.addEventListener('click', function() {
                 const label = this.textContent.trim();
-                console.log('ðŸ·ï¸ Trust badge clicked:', label);
+                console.log('Ã°Å¸ÂÂ·Ã¯Â¸Â Trust badge clicked:', label);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 setTimeout(() => {
@@ -20709,7 +20722,7 @@ START: Cookie Policy Hero Banner JavaScript
             chObserver.observe(chSection);
         }
 
-        console.log('ðŸª Cookie Policy Hero initialized.');
+        console.log('Ã°Å¸ÂÂª Cookie Policy Hero initialized.');
     };
 
     // Initialize Cookie Hero
@@ -20728,7 +20741,7 @@ START: What Are Cookies & Why We Use Them JavaScript
 ================================================== */
 
     // ============================================================
-    // 113. COOKIE OVERVIEW â€” INTERACTIONS & ANIMATIONS
+    // 113. COOKIE OVERVIEW Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initCookieOverview = () => {
         // ----- Banner Buttons -----
@@ -20738,14 +20751,14 @@ START: What Are Cookies & Why We Use Them JavaScript
         if (manageBtn) {
             manageBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸª Manage Cookie Preferences from overview banner');
+                console.log('Ã°Å¸ÂÂª Manage Cookie Preferences from overview banner');
             });
         }
 
         if (privacyBtn) {
             privacyBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ”’ Privacy Policy from overview banner');
+                console.log('Ã°Å¸â€â€™ Privacy Policy from overview banner');
             });
         }
 
@@ -20755,7 +20768,7 @@ START: What Are Cookies & Why We Use Them JavaScript
         reasonCards.forEach((card) => {
             card.addEventListener('click', function() {
                 const title = this.querySelector('.reason-card__title')?.textContent || 'Reason';
-                console.log('ðŸª Cookie reason explored:', title);
+                console.log('Ã°Å¸ÂÂª Cookie reason explored:', title);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 this.style.transform = 'translateY(-4px) scale(1.01)';
@@ -20773,7 +20786,7 @@ START: What Are Cookies & Why We Use Them JavaScript
         flowNodes.forEach((node) => {
             node.addEventListener('click', function() {
                 const label = this.querySelector('.flow-node__label')?.textContent || 'Stage';
-                console.log('ðŸ”„ Cookie flow stage clicked:', label);
+                console.log('Ã°Å¸â€â€ž Cookie flow stage clicked:', label);
                 const icon = this.querySelector('.flow-node__icon');
                 if (icon) {
                     icon.style.background = 'linear-gradient(135deg, var(--color-purple), var(--color-lime))';
@@ -20888,7 +20901,7 @@ START: What Are Cookies & Why We Use Them JavaScript
             coObserver.observe(coSection);
         }
 
-        console.log('ðŸª Cookie Overview & What Are Cookies initialized.');
+        console.log('Ã°Å¸ÂÂª Cookie Overview & What Are Cookies initialized.');
     };
 
     // Initialize Cookie Overview
@@ -20907,7 +20920,7 @@ START: Types of Cookies We Use JavaScript
 ================================================== */
 
     // ============================================================
-    // 114. COOKIE TYPES â€” INTERACTIONS & ANIMATIONS
+    // 114. COOKIE TYPES Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initCookieTypes = () => {
         // ----- Banner Buttons -----
@@ -20917,14 +20930,14 @@ START: Types of Cookies We Use JavaScript
         if (manageBtn) {
             manageBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸª Manage Preferences from categories banner');
+                console.log('Ã°Å¸ÂÂª Manage Preferences from categories banner');
             });
         }
 
         if (privacyBtn) {
             privacyBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ”’ Privacy Policy from categories banner');
+                console.log('Ã°Å¸â€â€™ Privacy Policy from categories banner');
             });
         }
 
@@ -20934,7 +20947,7 @@ START: Types of Cookies We Use JavaScript
         categoryCards.forEach((card) => {
             card.addEventListener('click', function() {
                 const title = this.querySelector('.category-card__title')?.textContent || 'Category';
-                console.log('ðŸª Cookie category explored:', title);
+                console.log('Ã°Å¸ÂÂª Cookie category explored:', title);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 this.style.transform = 'translateY(-4px) scale(1.01)';
@@ -20952,7 +20965,7 @@ START: Types of Cookies We Use JavaScript
         catExamples.forEach((example) => {
             example.addEventListener('click', function() {
                 const label = this.textContent.trim();
-                console.log('ðŸ·ï¸ Cookie example clicked:', label);
+                console.log('Ã°Å¸ÂÂ·Ã¯Â¸Â Cookie example clicked:', label);
                 this.style.background = 'rgba(124, 58, 237, 0.08)';
                 this.style.borderColor = 'var(--color-purple)';
                 this.style.color = 'var(--color-purple)';
@@ -20970,7 +20983,7 @@ START: Types of Cookies We Use JavaScript
         lifecycleNodes.forEach((node) => {
             node.addEventListener('click', function() {
                 const label = this.querySelector('.lifecycle-node__label')?.textContent || 'Stage';
-                console.log('ðŸ”„ Lifecycle stage clicked:', label);
+                console.log('Ã°Å¸â€â€ž Lifecycle stage clicked:', label);
                 const icon = this.querySelector('.lifecycle-node__icon');
                 if (icon) {
                     icon.style.background = 'linear-gradient(135deg, var(--color-purple), var(--color-lime))';
@@ -20992,7 +21005,7 @@ START: Types of Cookies We Use JavaScript
         tableRows.forEach((row) => {
             row.addEventListener('click', function() {
                 const category = this.querySelector('.table-badge')?.textContent || 'Category';
-                console.log('ðŸ“‹ Table row clicked:', category);
+                console.log('Ã°Å¸â€œâ€¹ Table row clicked:', category);
                 this.style.background = 'rgba(192, 227, 74, 0.04)';
                 setTimeout(() => {
                     this.style.background = '';
@@ -21117,7 +21130,7 @@ START: Types of Cookies We Use JavaScript
             ctObserver.observe(ctSection);
         }
 
-        console.log('ðŸª Types of Cookies initialized.');
+        console.log('Ã°Å¸ÂÂª Types of Cookies initialized.');
     };
 
     // Initialize Cookie Types
@@ -21136,7 +21149,7 @@ START: Managing Cookie Preferences JavaScript
 ================================================== */
 
     // ============================================================
-    // 115. COOKIE PREFERENCES â€” INTERACTIONS & ANIMATIONS
+    // 115. COOKIE PREFERENCES Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initCookiePreferences = () => {
         // ----- Banner Buttons -----
@@ -21146,14 +21159,14 @@ START: Managing Cookie Preferences JavaScript
         if (manageBtn) {
             manageBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸª Manage Cookie Preferences from preferences banner');
+                console.log('Ã°Å¸ÂÂª Manage Cookie Preferences from preferences banner');
             });
         }
 
         if (privacyBtn) {
             privacyBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ”’ Privacy Policy from preferences banner');
+                console.log('Ã°Å¸â€â€™ Privacy Policy from preferences banner');
             });
         }
 
@@ -21163,7 +21176,7 @@ START: Managing Cookie Preferences JavaScript
         optionCards.forEach((card) => {
             card.addEventListener('click', function() {
                 const title = this.querySelector('.option-card__title')?.textContent || 'Option';
-                console.log('âš™ï¸ Preference option explored:', title);
+                console.log('Ã¢Å¡â„¢Ã¯Â¸Â Preference option explored:', title);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 this.style.transform = 'translateY(-4px) scale(1.01)';
@@ -21181,7 +21194,7 @@ START: Managing Cookie Preferences JavaScript
         browserCards.forEach((card) => {
             card.addEventListener('click', function() {
                 const name = this.querySelector('.browser-card__name')?.textContent || 'Browser';
-                console.log('ðŸŒ Browser support explored:', name);
+                console.log('Ã°Å¸Å’Â Browser support explored:', name);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 this.style.transform = 'translateY(-4px) scale(1.01)';
@@ -21199,7 +21212,7 @@ START: Managing Cookie Preferences JavaScript
         prefFlowNodes.forEach((node) => {
             node.addEventListener('click', function() {
                 const label = this.querySelector('.pref-flow-node__label')?.textContent || 'Stage';
-                console.log('ðŸ”„ Preference flow stage clicked:', label);
+                console.log('Ã°Å¸â€â€ž Preference flow stage clicked:', label);
                 const icon = this.querySelector('.pref-flow-node__icon');
                 if (icon) {
                     icon.style.background = 'linear-gradient(135deg, var(--color-purple), var(--color-lime))';
@@ -21331,7 +21344,7 @@ START: Managing Cookie Preferences JavaScript
             cpObserver.observe(cpSection);
         }
 
-        console.log('ðŸª Managing Cookie Preferences initialized.');
+        console.log('Ã°Å¸ÂÂª Managing Cookie Preferences initialized.');
     };
 
     // Initialize Cookie Preferences
@@ -21350,7 +21363,7 @@ START: Third-Party Cookies & Technologies JavaScript
 ================================================== */
 
     // ============================================================
-    // 116. COOKIE THIRDPARTY â€” INTERACTIONS & ANIMATIONS
+    // 116. COOKIE THIRDPARTY Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initCookieThirdparty = () => {
         // ----- Banner Buttons -----
@@ -21360,14 +21373,14 @@ START: Third-Party Cookies & Technologies JavaScript
         if (privacyBtn) {
             privacyBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ”’ Privacy Policy from third-party banner');
+                console.log('Ã°Å¸â€â€™ Privacy Policy from third-party banner');
             });
         }
 
         if (manageBtn) {
             manageBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸª Manage Preferences from third-party banner');
+                console.log('Ã°Å¸ÂÂª Manage Preferences from third-party banner');
             });
         }
 
@@ -21377,7 +21390,7 @@ START: Third-Party Cookies & Technologies JavaScript
         thirdpartyCards.forEach((card) => {
             card.addEventListener('click', function() {
                 const title = this.querySelector('.thirdparty-card__title')?.textContent || 'Category';
-                console.log('ðŸ”— Third-party category explored:', title);
+                console.log('Ã°Å¸â€â€” Third-party category explored:', title);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 this.style.transform = 'translateY(-4px) scale(1.01)';
@@ -21395,7 +21408,7 @@ START: Third-Party Cookies & Technologies JavaScript
         tpExamples.forEach((example) => {
             example.addEventListener('click', function() {
                 const label = this.textContent.trim();
-                console.log('ðŸ·ï¸ Third-party example clicked:', label);
+                console.log('Ã°Å¸ÂÂ·Ã¯Â¸Â Third-party example clicked:', label);
                 this.style.background = 'rgba(124, 58, 237, 0.08)';
                 this.style.borderColor = 'var(--color-purple)';
                 this.style.color = 'var(--color-purple)';
@@ -21413,7 +21426,7 @@ START: Third-Party Cookies & Technologies JavaScript
         transparencyCards.forEach((card) => {
             card.addEventListener('click', function() {
                 const title = this.querySelector('.transparency-card__title')?.textContent || 'Principle';
-                console.log('ðŸ‘ï¸ Transparency principle explored:', title);
+                console.log('Ã°Å¸â€˜ÂÃ¯Â¸Â Transparency principle explored:', title);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 this.style.transform = 'translateY(-4px) scale(1.01)';
@@ -21431,7 +21444,7 @@ START: Third-Party Cookies & Technologies JavaScript
         tpFlowNodes.forEach((node) => {
             node.addEventListener('click', function() {
                 const label = this.querySelector('.thirdparty-flow-node__label')?.textContent || 'Stage';
-                console.log('ðŸ”„ Third-party flow stage clicked:', label);
+                console.log('Ã°Å¸â€â€ž Third-party flow stage clicked:', label);
                 const icon = this.querySelector('.thirdparty-flow-node__icon');
                 if (icon) {
                     icon.style.background = 'linear-gradient(135deg, var(--color-purple), var(--color-lime))';
@@ -21563,7 +21576,7 @@ START: Third-Party Cookies & Technologies JavaScript
             ctObserver.observe(ctSection);
         }
 
-        console.log('ðŸ”— Third-Party Cookies & Technologies initialized.');
+        console.log('Ã°Å¸â€â€” Third-Party Cookies & Technologies initialized.');
     };
 
     // Initialize Cookie Thirdparty
@@ -21582,7 +21595,7 @@ START: Policy Updates & Your Choices JavaScript
 ================================================== */
 
     // ============================================================
-    // 117. COOKIE UPDATES â€” INTERACTIONS & ANIMATIONS
+    // 117. COOKIE UPDATES Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initCookieUpdates = () => {
         // ----- Banner Buttons -----
@@ -21592,14 +21605,14 @@ START: Policy Updates & Your Choices JavaScript
         if (updatesPrivacy) {
             updatesPrivacy.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ”’ Review Privacy Policy from updates banner');
+                console.log('Ã°Å¸â€â€™ Review Privacy Policy from updates banner');
             });
         }
 
         if (updatesManage) {
             updatesManage.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸª Manage Preferences from updates banner');
+                console.log('Ã°Å¸ÂÂª Manage Preferences from updates banner');
             });
         }
 
@@ -21609,7 +21622,7 @@ START: Policy Updates & Your Choices JavaScript
         choiceCards.forEach((card) => {
             card.addEventListener('click', function() {
                 const title = this.querySelector('.choice-card__title')?.textContent || 'Choice';
-                console.log('âš™ï¸ Choice option explored:', title);
+                console.log('Ã¢Å¡â„¢Ã¯Â¸Â Choice option explored:', title);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 this.style.transform = 'translateY(-4px) scale(1.01)';
@@ -21627,7 +21640,7 @@ START: Policy Updates & Your Choices JavaScript
         lifecycleSteps.forEach((step) => {
             step.addEventListener('click', function() {
                 const label = this.querySelector('.lifecycle-step__label')?.textContent || 'Milestone';
-                console.log('ðŸ“‹ Policy lifecycle milestone clicked:', label);
+                console.log('Ã°Å¸â€œâ€¹ Policy lifecycle milestone clicked:', label);
                 const number = this.querySelector('.lifecycle-step__number');
                 if (number) {
                     number.style.background = 'var(--color-lime)';
@@ -21649,14 +21662,14 @@ START: Policy Updates & Your Choices JavaScript
         if (ctaContact) {
             ctaContact.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“ž Contact Us from closing CTA');
+                console.log('Ã°Å¸â€œÅ¾ Contact Us from closing CTA');
             });
         }
 
         if (ctaPrivacy) {
             ctaPrivacy.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ”’ Privacy Policy from closing CTA');
+                console.log('Ã°Å¸â€â€™ Privacy Policy from closing CTA');
             });
         }
 
@@ -21761,7 +21774,7 @@ START: Policy Updates & Your Choices JavaScript
             cuObserver.observe(cuSection);
         }
 
-        console.log('ðŸ“‹ Cookie Policy Updates & Your Choices initialized.');
+        console.log('Ã°Å¸â€œâ€¹ Cookie Policy Updates & Your Choices initialized.');
     };
 
     // Initialize Cookie Updates
@@ -21781,7 +21794,7 @@ START: Global Cookie Consent Banner JavaScript
 ================================================== */
 
     // ============================================================
-    // 118. COOKIE CONSENT BANNER â€” GLOBAL COMPONENT
+    // 118. COOKIE CONSENT BANNER Ã¢â‚¬â€ GLOBAL COMPONENT
     // ============================================================
     const initCookieBanner = () => {
         // ----- TEMPORARY DISABLE FLAG -----
@@ -21847,7 +21860,7 @@ START: Global Cookie Consent Banner JavaScript
                 if (preferences) {
                     localStorage.setItem(PREFERENCES_KEY, JSON.stringify(preferences));
                 }
-                console.log('ðŸª Cookie consent saved:', state, preferences);
+                console.log('Ã°Å¸ÂÂª Cookie consent saved:', state, preferences);
             } catch (e) {
                 console.warn('Could not save consent to localStorage:', e);
             }
@@ -21855,7 +21868,7 @@ START: Global Cookie Consent Banner JavaScript
 
         // ----- Apply Consent (placeholder for future implementation) -----
         const applyConsent = (state, preferences) => {
-            console.log('ðŸª Applying cookie consent:', state, preferences);
+            console.log('Ã°Å¸ÂÂª Applying cookie consent:', state, preferences);
             // Future: Enable/disable analytics, marketing scripts here
             // For now, we just store the preference
         };
@@ -21883,7 +21896,7 @@ START: Global Cookie Consent Banner JavaScript
             saveConsent(CONSENT_STATES.ACCEPTED, preferences);
             applyConsent(CONSENT_STATES.ACCEPTED, preferences);
             hideBanner();
-            console.log('ðŸª All cookies accepted');
+            console.log('Ã°Å¸ÂÂª All cookies accepted');
         };
 
         // ----- Handle Reject Optional -----
@@ -21898,12 +21911,12 @@ START: Global Cookie Consent Banner JavaScript
             saveConsent(CONSENT_STATES.REJECTED, preferences);
             applyConsent(CONSENT_STATES.REJECTED, preferences);
             hideBanner();
-            console.log('ðŸª Optional cookies rejected');
+            console.log('Ã°Å¸ÂÂª Optional cookies rejected');
         };
 
         // ----- Handle Customize (Open Modal Placeholder) -----
         const handleCustomize = () => {
-            console.log('ðŸª Customize preferences clicked');
+            console.log('Ã°Å¸ÂÂª Customize preferences clicked');
             // Future: Open Cookie Preferences Modal
             // For now, we can show a simple alert or trigger the modal
             // This will be implemented in the next phase
@@ -21929,7 +21942,7 @@ START: Global Cookie Consent Banner JavaScript
         const checkAndShowBanner = () => {
             const consent = getStoredConsent();
             if (consent) {
-                console.log('ðŸª Consent already given:', consent);
+                console.log('Ã°Å¸ÂÂª Consent already given:', consent);
                 // Still apply any stored preferences
                 const prefs = getStoredPreferences();
                 if (prefs) {
@@ -21938,7 +21951,7 @@ START: Global Cookie Consent Banner JavaScript
                 return;
             }
 
-            console.log('ðŸª No consent found â€” showing banner');
+            console.log('Ã°Å¸ÂÂª No consent found Ã¢â‚¬â€ showing banner');
             // Small delay to allow page to render
             setTimeout(() => {
                 showBanner();
@@ -22046,7 +22059,7 @@ START: Global Cookie Consent Banner JavaScript
         // ----- Init -----
         const init = () => {
             checkAndShowBanner();
-            console.log('ðŸª Cookie Consent Banner initialized.');
+            console.log('Ã°Å¸ÂÂª Cookie Consent Banner initialized.');
         };
 
         // ----- Expose for global use (Laravel integration) -----
@@ -22062,7 +22075,7 @@ START: Global Cookie Consent Banner JavaScript
                 localStorage.removeItem(CONSENT_KEY);
                 localStorage.removeItem(PREFERENCES_KEY);
                 showBanner();
-                console.log('ðŸª Cookie consent reset');
+                console.log('Ã°Å¸ÂÂª Cookie consent reset');
             }
         };
 
@@ -22090,7 +22103,7 @@ START: Global Cookie Preferences Modal JavaScript
 ================================================== */
 
     // ============================================================
-    // 119. COOKIE PREFERENCES MODAL â€” GLOBAL COMPONENT
+    // 119. COOKIE PREFERENCES MODAL Ã¢â‚¬â€ GLOBAL COMPONENT
     // ============================================================
     const initCookieModal = () => {
         // ----- DOM References -----
@@ -22159,7 +22172,7 @@ START: Global Cookie Preferences Modal JavaScript
             try {
                 localStorage.setItem(PREFERENCES_KEY, JSON.stringify(prefs));
                 localStorage.setItem(CONSENT_KEY, consentState);
-                console.log('ðŸª Preferences saved:', prefs, consentState);
+                console.log('Ã°Å¸ÂÂª Preferences saved:', prefs, consentState);
             } catch (e) {
                 console.warn('Could not save preferences:', e);
             }
@@ -22187,11 +22200,11 @@ START: Global Cookie Preferences Modal JavaScript
 
         // ----- Apply Consent (future implementation) -----
         const applyConsent = (prefs) => {
-            console.log('ðŸª Applying cookie consent:', prefs);
+            console.log('Ã°Å¸ÂÂª Applying cookie consent:', prefs);
             // Future: Enable/disable scripts based on preferences
             // For now, just log the action
             const consentState = localStorage.getItem(CONSENT_KEY) || CONSENT_STATES.CUSTOMIZED;
-            console.log('ðŸª Consent state:', consentState);
+            console.log('Ã°Å¸ÂÂª Consent state:', consentState);
         };
 
         // ----- Open Modal -----
@@ -22224,7 +22237,7 @@ START: Global Cookie Preferences Modal JavaScript
                 }
             }, 150);
 
-            console.log('ðŸª Cookie Preferences Modal opened');
+            console.log('Ã°Å¸ÂÂª Cookie Preferences Modal opened');
         };
 
         // ----- Close Modal -----
@@ -22247,7 +22260,7 @@ START: Global Cookie Preferences Modal JavaScript
                 }
             }, 300);
 
-            console.log('ðŸª Cookie Preferences Modal closed');
+            console.log('Ã°Å¸ÂÂª Cookie Preferences Modal closed');
         };
 
         // ----- Handle Accept All -----
@@ -22275,7 +22288,7 @@ START: Global Cookie Preferences Modal JavaScript
                 }, 400);
             }
 
-            console.log('ðŸª All cookies accepted via modal');
+            console.log('Ã°Å¸ÂÂª All cookies accepted via modal');
         };
 
         // ----- Handle Save Preferences -----
@@ -22295,7 +22308,7 @@ START: Global Cookie Preferences Modal JavaScript
                 }, 400);
             }
 
-            console.log('ðŸª Preferences saved via modal');
+            console.log('Ã°Å¸ÂÂª Preferences saved via modal');
         };
 
         // ----- Handle Reject Optional -----
@@ -22322,7 +22335,7 @@ START: Global Cookie Preferences Modal JavaScript
                 }, 400);
             }
 
-            console.log('ðŸª Optional cookies rejected via modal');
+            console.log('Ã°Å¸ÂÂª Optional cookies rejected via modal');
         };
 
         // ----- Handle Reset Choices -----
@@ -22333,7 +22346,7 @@ START: Global Cookie Preferences Modal JavaScript
             savePreferences(prefs, CONSENT_STATES.CUSTOMIZED);
             applyConsent(prefs);
 
-            console.log('ðŸª Preferences reset to defaults');
+            console.log('Ã°Å¸ÂÂª Preferences reset to defaults');
             // Announce to screen readers
             announce('Cookie preferences have been reset to default settings.');
         };
@@ -22482,7 +22495,7 @@ START: Global Cookie Preferences Modal JavaScript
         // ----- Load preferences on init -----
         loadPreferences();
 
-        console.log('ðŸª Cookie Preferences Modal initialized.');
+        console.log('Ã°Å¸ÂÂª Cookie Preferences Modal initialized.');
     };
 
     // Initialize Cookie Modal
@@ -22501,7 +22514,7 @@ START: Global Full Consent Manager JavaScript
 ================================================== */
 
     // ============================================================
-    // 120. FULL CONSENT MANAGER â€” GLOBAL COOKIE CONSENT SYSTEM
+    // 120. FULL CONSENT MANAGER Ã¢â‚¬â€ GLOBAL COOKIE CONSENT SYSTEM
     // ============================================================
     const initFullConsentManager = () => {
         // ----- Constants -----
@@ -22604,7 +22617,7 @@ START: Global Full Consent Manager JavaScript
             // Dispatch events
             dispatchConsentEvent(state, prefsToSave);
 
-            console.log('ðŸª Consent saved:', { state, preferences: prefsToSave });
+            console.log('Ã°Å¸ÂÂª Consent saved:', { state, preferences: prefsToSave });
             return true;
         };
 
@@ -22639,7 +22652,7 @@ START: Global Full Consent Manager JavaScript
             // Also dispatch a generic consent update event
             document.dispatchEvent(new CustomEvent('cookieConsentUpdated', { detail: eventData }));
 
-            console.log(`ðŸª Event dispatched: ${eventName}`, eventData);
+            console.log(`Ã°Å¸ÂÂª Event dispatched: ${eventName}`, eventData);
         };
 
         // ----- Update Floating Button -----
@@ -22712,7 +22725,7 @@ START: Global Full Consent Manager JavaScript
 
             dispatchConsentEvent('reset', currentPreferences);
 
-            console.log('ðŸª Consent reset to defaults');
+            console.log('Ã°Å¸ÂÂª Consent reset to defaults');
             return true;
         };
 
@@ -22774,7 +22787,7 @@ START: Global Full Consent Manager JavaScript
             if (modal) {
                 // We need to trigger the modal open
                 // The modal's open function should be available
-                console.warn('ðŸª Cookie modal not found, trying fallback');
+                console.warn('Ã°Å¸ÂÂª Cookie modal not found, trying fallback');
                 return false;
             }
             return false;
@@ -22823,7 +22836,7 @@ START: Global Full Consent Manager JavaScript
             // Update initial state
             updateFloatingButton();
 
-            console.log('ðŸª Floating settings button initialized');
+            console.log('Ã°Å¸ÂÂª Floating settings button initialized');
         };
 
         // ----- Initialize Full Consent Manager -----
@@ -22882,7 +22895,7 @@ START: Global Full Consent Manager JavaScript
                 }
             }));
 
-            console.log('ðŸª Full Consent Manager initialized', {
+            console.log('Ã°Å¸ÂÂª Full Consent Manager initialized', {
                 consent: currentConsent,
                 preferences: currentPreferences,
                 version: CONSENT_VERSION
@@ -22924,7 +22937,7 @@ START: Global Full Consent Manager JavaScript
             connectBannerCustomize();
             listenToModalEvents();
 
-            console.log('ðŸª Full Consent System ready.');
+            console.log('Ã°Å¸ÂÂª Full Consent System ready.');
         };
 
         // ----- Run initialization -----
@@ -22964,7 +22977,7 @@ START: Global Full Consent Manager JavaScript
             }
         };
 
-        console.log('ðŸª XoHubConsent API ready for Laravel integration');
+        console.log('Ã°Å¸ÂÂª XoHubConsent API ready for Laravel integration');
     };
 
     // Initialize Full Consent Manager
@@ -22983,7 +22996,7 @@ START: Sitemap Hero Banner JavaScript
 ================================================== */
 
     // ============================================================
-    // 121. SITEMAP HERO â€” INTERACTIONS & ANIMATIONS
+    // 121. SITEMAP HERO Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initSitemapHero = () => {
         // ----- Button Interactions -----
@@ -22993,14 +23006,14 @@ START: Sitemap Hero Banner JavaScript
         if (servicesBtn) {
             servicesBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“‹ Explore Services clicked from Sitemap Hero');
+                console.log('Ã°Å¸â€œâ€¹ Explore Services clicked from Sitemap Hero');
             });
         }
 
         if (contactBtn) {
             contactBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“ž Contact Us clicked from Sitemap Hero');
+                console.log('Ã°Å¸â€œÅ¾ Contact Us clicked from Sitemap Hero');
             });
         }
 
@@ -23009,7 +23022,7 @@ START: Sitemap Hero Banner JavaScript
         navBadges.forEach((badge) => {
             badge.addEventListener('click', function() {
                 const label = this.textContent.trim();
-                console.log('ðŸ“ Navigation badge clicked:', label);
+                console.log('Ã°Å¸â€œÂ Navigation badge clicked:', label);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 setTimeout(() => {
@@ -23024,7 +23037,7 @@ START: Sitemap Hero Banner JavaScript
         treeNodes.forEach((node) => {
             node.addEventListener('click', function() {
                 const label = this.querySelector('.node-label')?.textContent || 'Page';
-                console.log('ðŸŒ Sitemap node clicked:', label);
+                console.log('Ã°Å¸Å’Â Sitemap node clicked:', label);
                 this.style.borderColor = 'var(--color-lime)';
                 this.style.background = 'rgba(192, 227, 74, 0.06)';
                 this.style.transform = 'translateY(-4px) scale(1.05)';
@@ -23133,7 +23146,7 @@ START: Sitemap Hero Banner JavaScript
             shObserver.observe(shSection);
         }
 
-        console.log('ðŸ—ºï¸ Sitemap Hero initialized.');
+        console.log('Ã°Å¸â€”ÂºÃ¯Â¸Â Sitemap Hero initialized.');
     };
 
     // Initialize Sitemap Hero
@@ -23152,7 +23165,7 @@ START: Main Website Pages JavaScript
 ================================================== */
 
     // ============================================================
-    // 122. SITEMAP PAGES â€” INTERACTIONS & ANIMATIONS
+    // 122. SITEMAP PAGES Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initSitemapPages = () => {
         // ----- Banner Buttons -----
@@ -23162,14 +23175,14 @@ START: Main Website Pages JavaScript
         if (pagesServices) {
             pagesServices.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“‹ Explore Services from pages banner');
+                console.log('Ã°Å¸â€œâ€¹ Explore Services from pages banner');
             });
         }
 
         if (pagesContact) {
             pagesContact.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“ž Contact Us from pages banner');
+                console.log('Ã°Å¸â€œÅ¾ Contact Us from pages banner');
             });
         }
 
@@ -23181,7 +23194,7 @@ START: Main Website Pages JavaScript
                 e.preventDefault();
                 const card = this.closest('.page-card');
                 const title = card?.querySelector('.page-card__title')?.textContent || 'Page';
-                console.log('ðŸ“„ Navigating to:', title);
+                console.log('Ã°Å¸â€œâ€ž Navigating to:', title);
                 // Visual feedback
                 this.style.background = 'var(--color-lime)';
                 this.style.color = 'var(--color-charcoal)';
@@ -23201,7 +23214,7 @@ START: Main Website Pages JavaScript
             link.addEventListener('click', function(e) {
                 e.preventDefault();
                 const text = this.textContent.trim();
-                console.log('ðŸ”— Quick link clicked:', text);
+                console.log('Ã°Å¸â€â€” Quick link clicked:', text);
                 this.style.color = 'var(--color-lime-dark)';
                 setTimeout(() => {
                     this.style.color = '';
@@ -23217,10 +23230,10 @@ START: Main Website Pages JavaScript
             const performSearch = () => {
                 const query = searchInput.value.trim();
                 if (query.length > 2) {
-                    console.log('ðŸ” Searching sitemap for:', query);
+                    console.log('Ã°Å¸â€Â Searching sitemap for:', query);
                     // Future: implement search functionality
                 } else {
-                    console.log('ðŸ” Please enter at least 3 characters');
+                    console.log('Ã°Å¸â€Â Please enter at least 3 characters');
                 }
             };
 
@@ -23354,7 +23367,7 @@ START: Main Website Pages JavaScript
             spObserver.observe(spSection);
         }
 
-        console.log('ðŸ—ºï¸ Main Website Pages initialized.');
+        console.log('Ã°Å¸â€”ÂºÃ¯Â¸Â Main Website Pages initialized.');
     };
 
     // Initialize Sitemap Pages
@@ -23373,7 +23386,7 @@ START: Services & Solutions JavaScript
 ================================================== */
 
     // ============================================================
-    // 123. SITEMAP SERVICES â€” CATEGORY EXPAND, INTERACTIONS & ANIMATIONS
+    // 123. SITEMAP SERVICES Ã¢â‚¬â€ CATEGORY EXPAND, INTERACTIONS & ANIMATIONS
     // ============================================================
     const initSitemapServices = () => {
         // ----- Category Toggle (Accordion) -----
@@ -23415,7 +23428,7 @@ START: Services & Solutions JavaScript
             link.addEventListener('click', function(e) {
                 e.preventDefault();
                 const text = this.textContent.trim();
-                console.log('ðŸ“‚ Service link clicked:', text);
+                console.log('Ã°Å¸â€œâ€š Service link clicked:', text);
                 this.style.color = 'var(--color-lime-dark)';
                 this.style.transform = 'translateX(6px)';
                 setTimeout(() => {
@@ -23432,7 +23445,7 @@ START: Services & Solutions JavaScript
             link.addEventListener('click', function(e) {
                 e.preventDefault();
                 const text = this.textContent.trim();
-                console.log('ðŸ” Finder link clicked:', text);
+                console.log('Ã°Å¸â€Â Finder link clicked:', text);
                 this.style.color = 'var(--color-lime-dark)';
                 this.style.transform = 'translateX(4px)';
                 setTimeout(() => {
@@ -23449,14 +23462,14 @@ START: Services & Solutions JavaScript
         if (servicesAll) {
             servicesAll.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“‹ View All Services from services banner');
+                console.log('Ã°Å¸â€œâ€¹ View All Services from services banner');
             });
         }
 
         if (servicesQuote) {
             servicesQuote.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“„ Request a Quote from services banner');
+                console.log('Ã°Å¸â€œâ€ž Request a Quote from services banner');
             });
         }
 
@@ -23577,7 +23590,7 @@ START: Services & Solutions JavaScript
             ssObserver.observe(ssSection);
         }
 
-        console.log('ðŸ—ºï¸ Services & Solutions initialized.');
+        console.log('Ã°Å¸â€”ÂºÃ¯Â¸Â Services & Solutions initialized.');
     };
 
     // Initialize Sitemap Services
@@ -23596,7 +23609,7 @@ START: Resources & Legal Pages JavaScript
 ================================================== */
 
     // ============================================================
-    // 124. SITEMAP RESOURCES â€” CATEGORY EXPAND, INTERACTIONS & ANIMATIONS
+    // 124. SITEMAP RESOURCES Ã¢â‚¬â€ CATEGORY EXPAND, INTERACTIONS & ANIMATIONS
     // ============================================================
     const initSitemapResources = () => {
         // ----- Category Toggle (Accordion) -----
@@ -23637,7 +23650,7 @@ START: Resources & Legal Pages JavaScript
             link.addEventListener('click', function(e) {
                 e.preventDefault();
                 const text = this.textContent.trim();
-                console.log('ðŸ“š Resource link clicked:', text);
+                console.log('Ã°Å¸â€œÅ¡ Resource link clicked:', text);
                 this.style.color = 'var(--color-lime-dark)';
                 this.style.transform = 'translateX(6px)';
                 setTimeout(() => {
@@ -23654,7 +23667,7 @@ START: Resources & Legal Pages JavaScript
             link.addEventListener('click', function(e) {
                 e.preventDefault();
                 const text = this.textContent.trim();
-                console.log('ðŸ“– Resource Center link clicked:', text);
+                console.log('Ã°Å¸â€œâ€“ Resource Center link clicked:', text);
                 this.style.color = 'var(--color-lime-dark)';
                 this.style.transform = 'translateX(4px)';
                 setTimeout(() => {
@@ -23671,14 +23684,14 @@ START: Resources & Legal Pages JavaScript
         if (resDocs) {
             resDocs.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“‹ Browse Documentation from resources banner');
+                console.log('Ã°Å¸â€œâ€¹ Browse Documentation from resources banner');
             });
         }
 
         if (resBlog) {
             resBlog.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“„ Read Our Blog from resources banner');
+                console.log('Ã°Å¸â€œâ€ž Read Our Blog from resources banner');
             });
         }
 
@@ -23690,9 +23703,9 @@ START: Resources & Legal Pages JavaScript
             const performResourceSearch = () => {
                 const query = resSearchInput.value.trim();
                 if (query.length > 2) {
-                    console.log('ðŸ” Searching resources for:', query);
+                    console.log('Ã°Å¸â€Â Searching resources for:', query);
                 } else {
-                    console.log('ðŸ” Please enter at least 3 characters');
+                    console.log('Ã°Å¸â€Â Please enter at least 3 characters');
                 }
             };
 
@@ -23826,7 +23839,7 @@ START: Resources & Legal Pages JavaScript
             srObserver.observe(srSection);
         }
 
-        console.log('ðŸ—ºï¸ Resources & Legal Pages initialized.');
+        console.log('Ã°Å¸â€”ÂºÃ¯Â¸Â Resources & Legal Pages initialized.');
     };
 
     // Initialize Sitemap Resources
@@ -23845,7 +23858,7 @@ START: Contact, Support & Social Links JavaScript
 ================================================== */
 
     // ============================================================
-    // 125. SITEMAP CONTACT â€” CATEGORY EXPAND, INTERACTIONS & ANIMATIONS
+    // 125. SITEMAP CONTACT Ã¢â‚¬â€ CATEGORY EXPAND, INTERACTIONS & ANIMATIONS
     // ============================================================
     const initSitemapContact = () => {
         // ----- Category Toggle (Accordion) -----
@@ -23886,7 +23899,7 @@ START: Contact, Support & Social Links JavaScript
             link.addEventListener('click', function(e) {
                 e.preventDefault();
                 const text = this.textContent.trim();
-                console.log('ðŸ“ž Contact link clicked:', text);
+                console.log('Ã°Å¸â€œÅ¾ Contact link clicked:', text);
                 this.style.color = 'var(--color-lime-dark)';
                 this.style.transform = 'translateX(6px)';
                 setTimeout(() => {
@@ -23904,7 +23917,7 @@ START: Contact, Support & Social Links JavaScript
                 e.preventDefault();
                 const card = this.closest('.social-card');
                 const name = card?.querySelector('.social-card__name')?.textContent || 'Social';
-                console.log('ðŸŒ Social link clicked:', name);
+                console.log('Ã°Å¸Å’Â Social link clicked:', name);
                 this.style.background = 'var(--color-lime)';
                 this.style.color = 'var(--color-charcoal)';
                 this.style.transform = 'translateX(4px) scale(1.1)';
@@ -23938,14 +23951,14 @@ START: Contact, Support & Social Links JavaScript
         if (ctForm) {
             ctForm.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“‹ Contact Us from contact banner');
+                console.log('Ã°Å¸â€œâ€¹ Contact Us from contact banner');
             });
         }
 
         if (ctQuote) {
             ctQuote.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“„ Request a Quote from contact banner');
+                console.log('Ã°Å¸â€œâ€ž Request a Quote from contact banner');
             });
         }
 
@@ -24066,7 +24079,7 @@ START: Contact, Support & Social Links JavaScript
             ctObserver.observe(ctSection);
         }
 
-        console.log('ðŸ—ºï¸ Contact, Support & Social Links initialized.');
+        console.log('Ã°Å¸â€”ÂºÃ¯Â¸Â Contact, Support & Social Links initialized.');
     };
 
     // Initialize Sitemap Contact
@@ -24085,7 +24098,7 @@ START: Final CTA & Navigation Summary JavaScript
 ================================================== */
 
     // ============================================================
-    // 126. SITEMAP FINAL â€” INTERACTIONS & ANIMATIONS
+    // 126. SITEMAP FINAL Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initSitemapFinal = () => {
         // ----- Highlight Card Link Click Tracking -----
@@ -24096,7 +24109,7 @@ START: Final CTA & Navigation Summary JavaScript
                 e.preventDefault();
                 const card = this.closest('.highlight-card');
                 const title = card?.querySelector('.highlight-card__title')?.textContent || 'Highlight';
-                console.log('â­ Highlight clicked:', title);
+                console.log('Ã¢Â­Â Highlight clicked:', title);
                 this.style.background = 'var(--color-lime)';
                 this.style.color = 'var(--color-charcoal)';
                 this.style.transform = 'translateX(4px) scale(1.1)';
@@ -24115,14 +24128,14 @@ START: Final CTA & Navigation Summary JavaScript
         if (finalServices) {
             finalServices.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“‹ Explore Services from final banner');
+                console.log('Ã°Å¸â€œâ€¹ Explore Services from final banner');
             });
         }
 
         if (finalContact) {
             finalContact.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“ž Contact Our Team from final banner');
+                console.log('Ã°Å¸â€œÅ¾ Contact Our Team from final banner');
             });
         }
 
@@ -24133,14 +24146,14 @@ START: Final CTA & Navigation Summary JavaScript
         if (ctaGetStarted) {
             ctaGetStarted.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸš€ Get Started from final CTA');
+                console.log('Ã°Å¸Å¡â‚¬ Get Started from final CTA');
             });
         }
 
         if (ctaViewServices) {
             ctaViewServices.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“‹ View Services from final CTA');
+                console.log('Ã°Å¸â€œâ€¹ View Services from final CTA');
             });
         }
 
@@ -24261,7 +24274,7 @@ START: Final CTA & Navigation Summary JavaScript
             fnObserver.observe(fnSection);
         }
 
-        console.log('ðŸ—ºï¸ Final CTA & Navigation Summary initialized.');
+        console.log('Ã°Å¸â€”ÂºÃ¯Â¸Â Final CTA & Navigation Summary initialized.');
     };
 
     // Initialize Sitemap Final
@@ -24280,7 +24293,7 @@ START: 404 Hero Section JavaScript
 ================================================== */
 
     // ============================================================
-    // 127. 404 HERO â€” INTERACTIONS & ANIMATIONS
+    // 127. 404 HERO Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initErrorHero = () => {
         // ----- CTA Buttons -----
@@ -24290,7 +24303,7 @@ START: 404 Hero Section JavaScript
         if (errorHomeBtn) {
             errorHomeBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ  Returning to Homepage from 404');
+                console.log('Ã°Å¸ÂÂ  Returning to Homepage from 404');
                 // Visual feedback
                 this.style.transform = 'scale(0.98)';
                 setTimeout(() => {
@@ -24302,7 +24315,7 @@ START: 404 Hero Section JavaScript
         if (errorServicesBtn) {
             errorServicesBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“‹ Exploring Services from 404');
+                console.log('Ã°Å¸â€œâ€¹ Exploring Services from 404');
                 this.style.transform = 'scale(0.98)';
                 setTimeout(() => {
                     this.style.transform = '';
@@ -24317,7 +24330,7 @@ START: 404 Hero Section JavaScript
             chip.addEventListener('click', function(e) {
                 e.preventDefault();
                 const text = this.textContent.trim();
-                console.log('ðŸ”— Quick action clicked:', text);
+                console.log('Ã°Å¸â€â€” Quick action clicked:', text);
                 // Visual feedback
                 this.style.transform = 'scale(0.95)';
                 this.style.background = 'rgba(192, 227, 74, 0.15)';
@@ -24393,7 +24406,7 @@ START: 404 Hero Section JavaScript
             ehObserver.observe(ehSection);
         }
 
-        console.log('ðŸ—ºï¸ 404 Hero Section initialized.');
+        console.log('Ã°Å¸â€”ÂºÃ¯Â¸Â 404 Hero Section initialized.');
     };
 
     // Initialize 404 Hero
@@ -24413,7 +24426,7 @@ START: Smart Navigation & Quick Links JavaScript
 ================================================== */
 
     // ============================================================
-    // 128. ERROR NAV â€” INTERACTIONS & ANIMATIONS
+    // 128. ERROR NAV Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initErrorNav = () => {
         // ----- Recovery Banner Buttons -----
@@ -24423,7 +24436,7 @@ START: Smart Navigation & Quick Links JavaScript
         if (recoveryHome) {
             recoveryHome.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ  Returning to Homepage from recovery banner');
+                console.log('Ã°Å¸ÂÂ  Returning to Homepage from recovery banner');
                 this.style.transform = 'scale(0.98)';
                 setTimeout(() => {
                     this.style.transform = '';
@@ -24434,7 +24447,7 @@ START: Smart Navigation & Quick Links JavaScript
         if (recoveryServices) {
             recoveryServices.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“‹ Browsing Services from recovery banner');
+                console.log('Ã°Å¸â€œâ€¹ Browsing Services from recovery banner');
                 this.style.transform = 'scale(0.98)';
                 setTimeout(() => {
                     this.style.transform = '';
@@ -24450,7 +24463,7 @@ START: Smart Navigation & Quick Links JavaScript
                 e.preventDefault();
                 const card = this.closest('.quick-link-card');
                 const title = card?.querySelector('.quick-link-card__title')?.textContent || 'Page';
-                console.log('ðŸ”— Quick link clicked:', title);
+                console.log('Ã°Å¸â€â€” Quick link clicked:', title);
                 this.style.background = 'var(--color-lime)';
                 this.style.color = 'var(--color-charcoal)';
                 this.style.transform = 'translateX(4px) scale(1.1)';
@@ -24469,7 +24482,7 @@ START: Smart Navigation & Quick Links JavaScript
             link.addEventListener('click', function(e) {
                 e.preventDefault();
                 const text = this.textContent.trim();
-                console.log('ðŸ“ Destination link clicked:', text);
+                console.log('Ã°Å¸â€œÂ Destination link clicked:', text);
                 this.style.color = 'var(--color-lime-dark)';
                 setTimeout(() => {
                     this.style.color = '';
@@ -24485,9 +24498,9 @@ START: Smart Navigation & Quick Links JavaScript
             const performDestSearch = () => {
                 const query = searchInput.value.trim();
                 if (query.length > 2) {
-                    console.log('ðŸ” Searching from 404 page for:', query);
+                    console.log('Ã°Å¸â€Â Searching from 404 page for:', query);
                 } else {
-                    console.log('ðŸ” Please enter at least 3 characters');
+                    console.log('Ã°Å¸â€Â Please enter at least 3 characters');
                 }
             };
 
@@ -24616,7 +24629,7 @@ START: Smart Navigation & Quick Links JavaScript
             enObserver.observe(enSection);
         }
 
-        console.log('ðŸ—ºï¸ Smart Navigation & Quick Links initialized.');
+        console.log('Ã°Å¸â€”ÂºÃ¯Â¸Â Smart Navigation & Quick Links initialized.');
     };
 
     // Initialize Error Nav
@@ -24635,7 +24648,7 @@ START: Popular Services & Resources JavaScript
 ================================================== */
 
     // ============================================================
-    // 129. ERROR POPULAR â€” INTERACTIONS & ANIMATIONS
+    // 129. ERROR POPULAR Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initErrorPopular = () => {
         // ----- Popular Banner Buttons -----
@@ -24645,7 +24658,7 @@ START: Popular Services & Resources JavaScript
         if (popularServices) {
             popularServices.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“‹ View All Services from popular banner');
+                console.log('Ã°Å¸â€œâ€¹ View All Services from popular banner');
                 this.style.transform = 'scale(0.98)';
                 setTimeout(() => {
                     this.style.transform = '';
@@ -24656,7 +24669,7 @@ START: Popular Services & Resources JavaScript
         if (popularBlog) {
             popularBlog.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“„ Read Blog from popular banner');
+                console.log('Ã°Å¸â€œâ€ž Read Blog from popular banner');
                 this.style.transform = 'scale(0.98)';
                 setTimeout(() => {
                     this.style.transform = '';
@@ -24672,7 +24685,7 @@ START: Popular Services & Resources JavaScript
                 e.preventDefault();
                 const card = this.closest('.popular-service-card');
                 const title = card?.querySelector('.popular-service-card__title')?.textContent || 'Service';
-                console.log('â­ Popular service clicked:', title);
+                console.log('Ã¢Â­Â Popular service clicked:', title);
                 this.style.background = 'var(--color-lime)';
                 this.style.color = 'var(--color-charcoal)';
                 this.style.transform = 'translateX(4px) scale(1.1)';
@@ -24692,7 +24705,7 @@ START: Popular Services & Resources JavaScript
                 e.preventDefault();
                 const card = this.closest('.popular-resource-card');
                 const title = card?.querySelector('.popular-resource-card__title')?.textContent || 'Resource';
-                console.log('ðŸ“š Popular resource clicked:', title);
+                console.log('Ã°Å¸â€œÅ¡ Popular resource clicked:', title);
                 this.style.background = 'var(--color-lime)';
                 this.style.color = 'var(--color-charcoal)';
                 this.style.transform = 'translateX(4px) scale(1.1)';
@@ -24711,7 +24724,7 @@ START: Popular Services & Resources JavaScript
         if (recommendExplore) {
             recommendExplore.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸŒ Explore Website from recommendation banner');
+                console.log('Ã°Å¸Å’Â Explore Website from recommendation banner');
                 this.style.transform = 'scale(0.98)';
                 setTimeout(() => {
                     this.style.transform = '';
@@ -24722,7 +24735,7 @@ START: Popular Services & Resources JavaScript
         if (recommendContact) {
             recommendContact.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“ž Contact Team from recommendation banner');
+                console.log('Ã°Å¸â€œÅ¾ Contact Team from recommendation banner');
                 this.style.transform = 'scale(0.98)';
                 setTimeout(() => {
                     this.style.transform = '';
@@ -24869,7 +24882,7 @@ START: Popular Services & Resources JavaScript
             epObserver.observe(epSection);
         }
 
-        console.log('ðŸ—ºï¸ Popular Services & Resources initialized.');
+        console.log('Ã°Å¸â€”ÂºÃ¯Â¸Â Popular Services & Resources initialized.');
     };
 
     // Initialize Error Popular
@@ -24888,7 +24901,7 @@ START: Search & Contact Assistance JavaScript
 ================================================== */
 
     // ============================================================
-    // 130. ERROR ASSIST â€” SEARCH, CHIPS, CONTACT & ANIMATIONS
+    // 130. ERROR ASSIST Ã¢â‚¬â€ SEARCH, CHIPS, CONTACT & ANIMATIONS
     // ============================================================
     const initErrorAssist = () => {
         // ----- Search Banner Buttons -----
@@ -24898,7 +24911,7 @@ START: Search & Contact Assistance JavaScript
         if (assistSearch) {
             assistSearch.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ” Search Website from assist banner');
+                console.log('Ã°Å¸â€Â Search Website from assist banner');
                 // Focus the search input
                 const searchInput = document.querySelector('.smart-search__input');
                 if (searchInput) {
@@ -24914,7 +24927,7 @@ START: Search & Contact Assistance JavaScript
         if (assistContact) {
             assistContact.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“ž Contact Us from assist banner');
+                console.log('Ã°Å¸â€œÅ¾ Contact Us from assist banner');
                 this.style.transform = 'scale(0.98)';
                 setTimeout(() => {
                     this.style.transform = '';
@@ -24929,7 +24942,7 @@ START: Search & Contact Assistance JavaScript
         const performSmartSearch = () => {
             const query = searchInput?.value.trim();
             if (query && query.length > 0) {
-                console.log('ðŸ” Smart search query:', query);
+                console.log('Ã°Å¸â€Â Smart search query:', query);
                 // Visual feedback
                 if (searchBtn) {
                     searchBtn.textContent = 'Searching...';
@@ -24940,7 +24953,7 @@ START: Search & Contact Assistance JavaScript
                     }, 800);
                 }
             } else {
-                console.log('ðŸ” Please enter a search term');
+                console.log('Ã°Å¸â€Â Please enter a search term');
                 if (searchInput) {
                     searchInput.style.borderColor = '#ef4444';
                     setTimeout(() => {
@@ -24973,7 +24986,7 @@ START: Search & Contact Assistance JavaScript
                 if (searchInput) {
                     searchInput.value = term;
                     searchInput.focus();
-                    console.log('ðŸ” Suggestion clicked:', term);
+                    console.log('Ã°Å¸â€Â Suggestion clicked:', term);
                     // Trigger search
                     performSmartSearch();
                 }
@@ -24987,7 +25000,7 @@ START: Search & Contact Assistance JavaScript
             chip.addEventListener('click', function(e) {
                 e.preventDefault();
                 const term = this.getAttribute('data-term') || this.textContent.trim();
-                console.log('ðŸ” Suggested search clicked:', term);
+                console.log('Ã°Å¸â€Â Suggested search clicked:', term);
                 if (searchInput) {
                     searchInput.value = term;
                     searchInput.focus();
@@ -25009,7 +25022,7 @@ START: Search & Contact Assistance JavaScript
         recentItems.forEach((item) => {
             item.addEventListener('click', function() {
                 const text = this.textContent.trim();
-                console.log('ðŸ” Recent search clicked:', text);
+                console.log('Ã°Å¸â€Â Recent search clicked:', text);
                 if (searchInput) {
                     searchInput.value = text;
                     searchInput.focus();
@@ -25026,7 +25039,7 @@ START: Search & Contact Assistance JavaScript
                 e.preventDefault();
                 const card = this.closest('.assist-card');
                 const title = card?.querySelector('.assist-card__title')?.textContent || 'Contact method';
-                console.log('ðŸ“ž Assist card clicked:', title);
+                console.log('Ã°Å¸â€œÅ¾ Assist card clicked:', title);
                 this.style.background = 'var(--color-lime)';
                 this.style.color = 'var(--color-charcoal)';
                 this.style.transform = 'translateX(4px) scale(1.1)';
@@ -25150,7 +25163,7 @@ START: Search & Contact Assistance JavaScript
             eaObserver.observe(eaSection);
         }
 
-        console.log('ðŸ—ºï¸ Search & Contact Assistance initialized.');
+        console.log('Ã°Å¸â€”ÂºÃ¯Â¸Â Search & Contact Assistance initialized.');
     };
 
     // Initialize Error Assist
@@ -25169,7 +25182,7 @@ START: Final CTA & Recovery Section JavaScript
 ================================================== */
 
     // ============================================================
-    // 131. ERROR FINAL â€” INTERACTIONS & ANIMATIONS
+    // 131. ERROR FINAL Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initErrorFinal = () => {
         // ----- Recovery Summary Buttons -----
@@ -25179,7 +25192,7 @@ START: Final CTA & Recovery Section JavaScript
         if (finalHome) {
             finalHome.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ  Returning to Homepage from final section');
+                console.log('Ã°Å¸ÂÂ  Returning to Homepage from final section');
                 this.style.transform = 'scale(0.98)';
                 setTimeout(() => {
                     this.style.transform = '';
@@ -25190,7 +25203,7 @@ START: Final CTA & Recovery Section JavaScript
         if (finalServices) {
             finalServices.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“‹ Exploring Services from final section');
+                console.log('Ã°Å¸â€œâ€¹ Exploring Services from final section');
                 this.style.transform = 'scale(0.98)';
                 setTimeout(() => {
                     this.style.transform = '';
@@ -25206,7 +25219,7 @@ START: Final CTA & Recovery Section JavaScript
                 e.preventDefault();
                 const card = this.closest('.recovery-card');
                 const title = card?.querySelector('.recovery-card__title')?.textContent || 'Destination';
-                console.log('ðŸ” Recovery card clicked:', title);
+                console.log('Ã°Å¸â€Â Recovery card clicked:', title);
                 this.style.background = 'var(--color-lime)';
                 this.style.color = 'var(--color-charcoal)';
                 this.style.transform = 'translateX(4px) scale(1.1)';
@@ -25225,7 +25238,7 @@ START: Final CTA & Recovery Section JavaScript
         if (ctaProject) {
             ctaProject.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸš€ Start Your Project from final CTA');
+                console.log('Ã°Å¸Å¡â‚¬ Start Your Project from final CTA');
                 this.style.transform = 'scale(0.98)';
                 setTimeout(() => {
                     this.style.transform = '';
@@ -25236,7 +25249,7 @@ START: Final CTA & Recovery Section JavaScript
         if (ctaTeam) {
             ctaTeam.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“ž Contact Team from final CTA');
+                console.log('Ã°Å¸â€œÅ¾ Contact Team from final CTA');
                 this.style.transform = 'scale(0.98)';
                 setTimeout(() => {
                     this.style.transform = '';
@@ -25356,7 +25369,7 @@ START: Final CTA & Recovery Section JavaScript
             ftObserver.observe(ftSection);
         }
 
-        console.log('ðŸ—ºï¸ Final CTA & Recovery Section initialized.');
+        console.log('Ã°Å¸â€”ÂºÃ¯Â¸Â Final CTA & Recovery Section initialized.');
     };
 
     // Initialize Error Final
@@ -25375,7 +25388,7 @@ START: Super Admin Sign Up Hero & Registration JavaScript
 ================================================== */
 
     // ============================================================
-    // 132. SUPER ADMIN SIGN UP â€” INTERACTIONS & VALIDATION
+    // 132. SUPER ADMIN SIGN UP Ã¢â‚¬â€ INTERACTIONS & VALIDATION
     // ============================================================
     const initSuperAdminSignup = () => {
         const form = document.getElementById('superAdminSignupForm');
@@ -25605,7 +25618,7 @@ START: Super Admin Sign Up Hero & Registration JavaScript
                     submitBtn.innerHTML = originalHTML;
                     submitBtn.style.background = '';
                     submitBtn.style.color = '';
-                    console.log('âœ… Super Admin account would be created here.');
+                    console.log('Ã¢Å“â€¦ Super Admin account would be created here.');
                     // In production: form.submit();
                 }, 1800);
             }, 1200);
@@ -25636,7 +25649,7 @@ START: Super Admin Sign Up Hero & Registration JavaScript
             }
         });
 
-        console.log('âœ… Super Admin Sign Up page initialized.');
+        console.log('Ã¢Å“â€¦ Super Admin Sign Up page initialized.');
     };
 
     // Initialize
@@ -25655,7 +25668,7 @@ START: Super Admin Sign In Hero & Login Form JavaScript
 ================================================== */
 
     // ============================================================
-    // 133. SUPER ADMIN SIGN IN â€” INTERACTIONS & VALIDATION
+    // 133. SUPER ADMIN SIGN IN Ã¢â‚¬â€ INTERACTIONS & VALIDATION
     // ============================================================
     const initSuperAdminSignin = () => {
         const form = document.getElementById('superAdminSigninForm');
@@ -25742,7 +25755,7 @@ START: Super Admin Sign In Hero & Login Form JavaScript
                     submitBtn.innerHTML = originalHTML;
                     submitBtn.style.background = '';
                     submitBtn.style.color = '';
-                    console.log('âœ… Super Admin authenticated.');
+                    console.log('Ã¢Å“â€¦ Super Admin authenticated.');
                     // In production: form.submit();
                 }, 1800);
             }, 1200);
@@ -25777,7 +25790,7 @@ START: Super Admin Sign In Hero & Login Form JavaScript
         if (forgotLink) {
             forgotLink.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ”‘ Forgot password link clicked - redirect to reset page.');
+                console.log('Ã°Å¸â€â€˜ Forgot password link clicked - redirect to reset page.');
                 alert('Password reset functionality will be available in the next phase.');
             });
         }
@@ -25787,12 +25800,12 @@ START: Super Admin Sign In Hero & Login Form JavaScript
         if (signupLink) {
             signupLink.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“ Create Account link clicked.');
+                console.log('Ã°Å¸â€œÂ Create Account link clicked.');
                 alert('Redirect to Sign Up page.');
             });
         }
 
-        console.log('âœ… Super Admin Sign In page initialized.');
+        console.log('Ã¢Å“â€¦ Super Admin Sign In page initialized.');
     };
 
     // Initialize
@@ -25811,7 +25824,7 @@ START: Hero & Brand Story JavaScript
 ================================================== */
 
     // ============================================================
-    // 134. BRAND HERO & STORY â€” INTERACTIONS & ANIMATIONS
+    // 134. BRAND HERO & STORY Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initBrandHero = () => {
         // ----- Hero Buttons -----
@@ -25821,7 +25834,7 @@ START: Hero & Brand Story JavaScript
         if (servicesBtn) {
             servicesBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“‹ Explore Services from Brand page');
+                console.log('Ã°Å¸â€œâ€¹ Explore Services from Brand page');
                 this.style.transform = 'scale(0.98)';
                 setTimeout(() => {
                     this.style.transform = '';
@@ -25832,7 +25845,7 @@ START: Hero & Brand Story JavaScript
         if (contactBtn) {
             contactBtn.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“ž Contact Us from Brand page');
+                console.log('Ã°Å¸â€œÅ¾ Contact Us from Brand page');
                 this.style.transform = 'scale(0.98)';
                 setTimeout(() => {
                     this.style.transform = '';
@@ -25947,7 +25960,7 @@ START: Hero & Brand Story JavaScript
             observer.observe(heroSection);
         }
 
-        console.log('âœ… Brand Hero & Story page initialized.');
+        console.log('Ã¢Å“â€¦ Brand Hero & Story page initialized.');
     };
 
     // Initialize
@@ -25966,7 +25979,7 @@ START: Logo Meaning & Symbolism JavaScript
 ================================================== */
 
     // ============================================================
-    // 135. BRAND SYMBOLISM â€” HOTSPOTS, CARDS & TIMELINE
+    // 135. BRAND SYMBOLISM Ã¢â‚¬â€ HOTSPOTS, CARDS & TIMELINE
     // ============================================================
     const initBrandSymbolism = () => {
         // ---- Hotspot Interactions ----
@@ -26173,7 +26186,7 @@ START: Logo Meaning & Symbolism JavaScript
             symObserver.observe(symSection);
         }
 
-        console.log('âœ… Brand Symbolism section initialized.');
+        console.log('Ã¢Å“â€¦ Brand Symbolism section initialized.');
     };
 
     // Initialize
@@ -26192,7 +26205,7 @@ START: Brand Colors, Typography & Design Language JavaScript
 ================================================== */
 
     // ============================================================
-    // 136. BRAND IDENTITY â€” INTERACTIONS & ANIMATIONS
+    // 136. BRAND IDENTITY Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initBrandIdentity = () => {
         // ---- Color Card Hover Effects ----
@@ -26341,7 +26354,7 @@ START: Brand Colors, Typography & Design Language JavaScript
             idObserver.observe(idSection);
         }
 
-        console.log('âœ… Brand Identity section initialized.');
+        console.log('Ã¢Å“â€¦ Brand Identity section initialized.');
     };
 
     // Initialize
@@ -26360,7 +26373,7 @@ START: Mission, Vision & Core Values JavaScript
 ================================================== */
 
     // ============================================================
-    // 137. BRAND PURPOSE â€” INTERACTIONS & ANIMATIONS
+    // 137. BRAND PURPOSE Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initBrandPurpose = () => {
         // ----- Mission & Vision Card Hover ----
@@ -26409,7 +26422,7 @@ START: Mission, Vision & Core Values JavaScript
         if (commitServices) {
             commitServices.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“‹ Explore Services from commitment banner');
+                console.log('Ã°Å¸â€œâ€¹ Explore Services from commitment banner');
                 this.style.transform = 'scale(0.98)';
                 setTimeout(() => {
                     this.style.transform = '';
@@ -26420,7 +26433,7 @@ START: Mission, Vision & Core Values JavaScript
         if (commitProject) {
             commitProject.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸš€ Start Your Project from commitment banner');
+                console.log('Ã°Å¸Å¡â‚¬ Start Your Project from commitment banner');
                 this.style.transform = 'scale(0.98)';
                 setTimeout(() => {
                     this.style.transform = '';
@@ -26539,7 +26552,7 @@ START: Mission, Vision & Core Values JavaScript
             puObserver.observe(puSection);
         }
 
-        console.log('âœ… Brand Purpose section initialized.');
+        console.log('Ã¢Å“â€¦ Brand Purpose section initialized.');
     };
 
     // Initialize
@@ -26554,11 +26567,11 @@ END: Mission, Vision & Core Values JavaScript
 ================================================== */
 
 /* ==================================================
-START: Final CTA â€“ Join Our Journey JavaScript
+START: Final CTA Ã¢â‚¬â€œ Join Our Journey JavaScript
 ================================================== */
 
     // ============================================================
-    // 138. BRAND FINAL â€” INTERACTIONS & ANIMATIONS
+    // 138. BRAND FINAL Ã¢â‚¬â€ INTERACTIONS & ANIMATIONS
     // ============================================================
     const initBrandFinal = () => {
         // ----- Legacy Banner Buttons -----
@@ -26568,7 +26581,7 @@ START: Final CTA â€“ Join Our Journey JavaScript
         if (legacyServices) {
             legacyServices.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“‹ Explore Services from legacy banner');
+                console.log('Ã°Å¸â€œâ€¹ Explore Services from legacy banner');
                 this.style.transform = 'scale(0.98)';
                 setTimeout(() => {
                     this.style.transform = '';
@@ -26579,7 +26592,7 @@ START: Final CTA â€“ Join Our Journey JavaScript
         if (legacyContact) {
             legacyContact.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“ž Contact Team from legacy banner');
+                console.log('Ã°Å¸â€œÅ¾ Contact Team from legacy banner');
                 this.style.transform = 'scale(0.98)';
                 setTimeout(() => {
                     this.style.transform = '';
@@ -26594,7 +26607,7 @@ START: Final CTA â€“ Join Our Journey JavaScript
         if (ctaProject) {
             ctaProject.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸš€ Start Your Project from final CTA');
+                console.log('Ã°Å¸Å¡â‚¬ Start Your Project from final CTA');
                 this.style.transform = 'scale(0.98)';
                 setTimeout(() => {
                     this.style.transform = '';
@@ -26605,7 +26618,7 @@ START: Final CTA â€“ Join Our Journey JavaScript
         if (ctaPortfolio) {
             ctaPortfolio.addEventListener('click', function(e) {
                 e.preventDefault();
-                console.log('ðŸ“‚ View Portfolio from final CTA');
+                console.log('Ã°Å¸â€œâ€š View Portfolio from final CTA');
                 this.style.transform = 'scale(0.98)';
                 setTimeout(() => {
                     this.style.transform = '';
@@ -26744,7 +26757,7 @@ START: Final CTA â€“ Join Our Journey JavaScript
             fnObserver.observe(fnSection);
         }
 
-        console.log('âœ… Brand Final CTA section initialized.');
+        console.log('Ã¢Å“â€¦ Brand Final CTA section initialized.');
     };
 
     // Initialize
@@ -26755,7 +26768,7 @@ START: Final CTA â€“ Join Our Journey JavaScript
     }
 
 /* ==================================================
-END: Final CTA â€“ Join Our Journey JavaScript
+END: Final CTA Ã¢â‚¬â€œ Join Our Journey JavaScript
 ================================================== */
 
 })();
@@ -26834,7 +26847,7 @@ END: Final CTA â€“ Join Our Journey JavaScript
             this.updateSlider(false);
             this.startAutoplay();
 
-            console.log('âœ… Auto Testimonial Slider initialized with', this.totalSlides, 'testimonials');
+            console.log('Ã¢Å“â€¦ Auto Testimonial Slider initialized with', this.totalSlides, 'testimonials');
         },
 
         /**
