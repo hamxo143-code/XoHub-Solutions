@@ -291,7 +291,7 @@ section.wd2-hero {
 .wd2-visual__side {
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
+    align-items: center;
     gap: 12px;
     padding: 16px 0;
     border-right: 1px solid rgba(26, 26, 46, 0.05);
