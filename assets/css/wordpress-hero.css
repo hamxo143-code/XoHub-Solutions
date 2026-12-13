@@ -1292,78 +1292,110 @@ section.wp2-process {
 }
 
 /* ---------- Responsive ---------- */
-@media (max-width: 1024px) {
+/*
+   Tablet and below: single-column VERTICAL timeline.
+   Geometry: each step card is a 2-column grid (marker column + content).
+   The connector is a 2px vertical ::before line whose left offset equals
+   card padding-left + half the marker column width, so it passes exactly
+   through every numbered marker's center. bottom:-<gap> bridges the row
+   gap between steps so the line is continuous; the first and last steps
+   clip the line to the marker extent.
+   Desktop (>=1024px) keeps the horizontal 6-column timeline untouched.
+*/
+/* ============================================================
+   VERTICAL TIMELINE â€” tablet + mobile (<= 1023px)
+   Each step card is a 2-column grid: [marker | content].
+   The HTML has 4 direct children per .wp2-step:
+     1. div.wp2-step__marker  -> col 1, spans all 3 content rows
+     2. span.wp2-step__icon   -> col 2, row 1
+     3. h3.wp2-step__title    -> col 2, row 2
+     4. p.wp2-step__desc      -> col 2, row 3
+   Without explicit grid-column assignments the grid auto-places
+   them in a 2-col auto-flow, putting the h3 title into the 40px
+   marker column and squashing every word onto its own line.
+   ============================================================ */
+@media (max-width: 1023px) {
     section.wp2-process {
         padding: 72px 0 80px;
     }
     .wp2-process__header {
         margin-bottom: 40px;
     }
-    /* tablet: two rows of three, connector trims on row edges */
-    .wp2-process__timeline {
-        grid-template-columns: repeat(3, 1fr);
-        gap: 16px;
-    }
-    .wp2-step::before {
-        right: -16px;          /* bridge the 16px tablet gap */
-    }
-    .wp2-process__timeline .wp2-step:nth-child(3n)::before   { right: 50%; }
-    .wp2-process__timeline .wp2-step:nth-child(3n+1)::before { left: 50%; }
-}
-
-@media (max-width: 860px) {
     .wp2-process__subtitle {
         font-size: 0.95rem;
     }
-}
-
-@media (max-width: 640px) {
-    section.wp2-process {
-        padding: 60px 0 68px;
-    }
-    .wp2-process__header {
-        margin-bottom: 32px;
-    }
-    /* mobile: vertical process */
     .wp2-process__timeline {
         grid-template-columns: 1fr;
         gap: 14px;
     }
     .wp2-step {
-        text-align: left;
-        padding: 18px 18px 16px 18px;
         display: grid;
-        grid-template-columns: 40px 1fr;
+        grid-template-columns: 44px 1fr;
+        grid-template-rows: auto auto auto;
         column-gap: 16px;
         align-items: start;
+        text-align: left;
+        padding: 18px;
+        box-sizing: border-box;
     }
-    /* switch connector to a vertical line through the marker column
-       (card padding 18px + half marker column 20px => center at 38px) */
-    .wp2-step::before {
-        left: 37px;
-        right: auto;
-        top: 0;
-        bottom: 0;
-        width: 2px;
-        height: auto;
-        background: linear-gradient(180deg, rgba(124, 80, 204, 0.22), rgba(129, 199, 82, 0.28));
-    }
-    .wp2-process__timeline .wp2-step:first-child::before { top: 36px; }
-    .wp2-process__timeline .wp2-step:last-child::before  { bottom: auto; height: 36px; }
-    /* marker sits in column one; icon hidden to keep the step compact */
+    /* marker: col 1, spans the three content rows */
     .wp2-step__marker {
+        grid-column: 1;
+        grid-row: 1 / 4;
         margin: 0;
-        flex-shrink: 0;
+        align-self: start;
         justify-self: center;
     }
-    .wp2-step__icon {
-        display: none;
+    /* content column children â€” explicit placement */
+    .wp2-step__icon  { grid-column: 2; grid-row: 1; margin: 0 0 8px; justify-self: start; }
+    .wp2-step__title { grid-column: 2; grid-row: 2; margin: 0 0 6px; }
+    .wp2-step__desc  { grid-column: 2; grid-row: 3; margin: 0; }
+    /* vertical connector: axis = padding(18) + half-col(22) = 40 => left:39px */
+    .wp2-step::before {
+        left: 39px;
+        right: auto;
+        top: 0;
+        bottom: -14px;
+        width: 2px;
+        height: auto;
+        background: linear-gradient(180deg, rgba(124,80,204,0.22), rgba(129,199,82,0.28));
     }
-    .wp2-step__title {
-        margin-top: 2px;
-    }
+    .wp2-process__timeline .wp2-step:first-child::before { top: 38px; }
+    .wp2-process__timeline .wp2-step:last-child::before  { bottom: auto; height: 56px; }
 }
 
+/* mobile: tighter column, hide icon, smaller type */
+@media (max-width: 640px) {
+    section.wp2-process { padding: 60px 0 68px; }
+    .wp2-process__header { margin-bottom: 32px; }
+    .wp2-process__timeline { gap: 12px; }
+    .wp2-step {
+        grid-template-columns: 40px 1fr;
+        column-gap: 14px;
+        padding: 16px;
+    }
+    /* axis = 16 + 20 = 36 => left:35px */
+    .wp2-step::before { left: 35px; bottom: -12px; }
+    .wp2-process__timeline .wp2-step:first-child::before { top: 36px; }
+    .wp2-process__timeline .wp2-step:last-child::before  { height: 52px; }
+    .wp2-step__icon  { display: none; }
+    .wp2-step__title { font-size: 0.92rem; }
+    .wp2-step__desc  { font-size: 0.8rem; }
+}
+
+/* small phones 320-380px */
+@media (max-width: 380px) {
+    .wp2-step {
+        grid-template-columns: 36px 1fr;
+        column-gap: 12px;
+        padding: 14px;
+    }
+    .wp2-step__marker { width: 36px; height: 36px; font-size: 0.66rem; }
+    /* axis = 14 + 18 = 32 => left:31px */
+    .wp2-step::before { left: 31px; }
+    .wp2-process__timeline .wp2-step:first-child::before { top: 32px; }
+    .wp2-process__timeline .wp2-step:last-child::before  { height: 48px; }
+}
 /* ============================================================
    WORDPRESS SOLUTIONS - PORTFOLIO (Phase 6)
    Section shell only: no verified WordPress project materials
