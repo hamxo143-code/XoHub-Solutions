@@ -1,0 +1,1660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Integration Services | AI Chatbots, LLM & Automation | XoHub Solutions</title>
+    <meta name="description" content="Integrate AI into your business with custom AI APIs, intelligent chatbots, workflow automation, RAG solutions, and connected business applications." />
+    <link rel="canonical" href="https://xohubsolutions.com/ai-integration.html" />
+    <meta property="og:title" content="AI Integration Services | XoHub Solutions" />
+    <meta property="og:description" content="Custom AI integration services including intelligent chatbots, business automation, RAG solutions, and AI-powered applications." />
+    <meta property="og:url" content="https://xohubsolutions.com/ai-integration.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://xohubsolutions.com/assets/public/images/XoHub_Solutions_Logo.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="AI Integration Services | XoHub Solutions" />
+    <meta name="twitter:description" content="Integrate AI into your business with custom chatbots, workflow automation, and intelligent applications." />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="XoHub Solutions" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="icon" type="image/png" href="assets/public/images/XO_FavIcon_02_Circular.png" />
+    <link rel="apple-touch-icon" href="assets/public/images/XO_FavIcon_02_Circular.png" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css?v=4" />
+    <link rel="stylesheet" href="assets/css/ai-integration-page.css?v=1" />
+
+    <!-- ===================== JSON-LD: Organization ===================== -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "@id": "https://xohubsolutions.com/#organization",
+      "name": "XoHub Solutions",
+      "url": "https://xohubsolutions.com",
+      "logo": "https://xohubsolutions.com/assets/public/images/XoHub_Solutions_Logo.png",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "availableLanguage": "English"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/xohubsolutions",
+        "https://www.instagram.com/xohubsolutions/",
+        "https://www.facebook.com/XoHubSolutions/",
+        "https://www.tiktok.com/@xohubsolutions",
+        "https://github.com/hamxo143-code/XoHub-Solutions"
+      ]
+    }
+    </script>
+
+    <!-- ===================== JSON-LD: Service ===================== -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "@id": "https://xohubsolutions.com/ai-integration.html#service",
+      "name": "AI Integration Services",
+      "description": "XoHub Solutions provides professional AI integration services including custom AI APIs, intelligent chatbots, business workflow automation, RAG solutions, AI-powered applications, and CRM integrations using OpenAI, Google Gemini, Anthropic Claude, and open-source models.",
+      "provider": {
+        "@type": "Organization",
+        "@id": "https://xohubsolutions.com/#organization"
+      },
+      "serviceType": "AI Integration",
+      "areaServed": "Worldwide",
+      "url": "https://xohubsolutions.com/ai-integration.html"
+    }
+    </script>
+
+    <!-- ===================== JSON-LD: BreadcrumbList ===================== -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://xohubsolutions.com/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://xohubsolutions.com/services.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI Integration",
+          "item": "https://xohubsolutions.com/ai-integration.html"
+        }
+      ]
+    }
+    </script>
+</head>
+
+<body>
+    <!-- ============================================================
+    MAIN HEADER — Sticky, contains Top Bar + Navigation
+    ============================================================ -->
+    <header id="XoHubSolutions-MainHeader" class="XoHubSolutions-MainHeader" role="banner" aria-label="Site header">
+        <!-- ================== TOP ANNOUNCEMENT BAR ================== -->
+        <div id="XoHubSolutions-TopBar" class="XoHubSolutions-TopBar" role="complementary" aria-label="Announcement bar">
+            <div class="container XoHubSolutions-TopBarInner">
+                <div class="XoHubSolutions-TopBarLeft">
+                    <span class="XoHubSolutions-TopBarIcon" aria-hidden="true"><i class="fas fa-rocket"></i></span>
+                    <p class="XoHubSolutions-TopBarText"><i class="fas fa-hammer"></i> Building something amazing</p>
+                </div>
+                <div class="XoHubSolutions-TopBarRight">
+                    <nav class="XoHubSolutions-TopBarNav" aria-label="Quick links">
+                        <a href="careers.html" class="XoHubSolutions-TopBarLink">Careers</a>
+                        <a href="blog.html" class="XoHubSolutions-TopBarLink">Blog</a>
+                        <a href="contact.html" class="XoHubSolutions-TopBarLink">Contact Us</a>
+                    </nav>
+                    <div class="XoHubSolutions-TopBarSocials">
+                        <a href="https://www.linkedin.com/in/xohubsolutions" aria-label="LinkedIn" class="XoHubSolutions-SocialIcon" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.instagram.com/xohubsolutions/" aria-label="Instagram" class="XoHubSolutions-SocialIcon" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/XoHubSolutions/" aria-label="Facebook" class="XoHubSolutions-SocialIcon" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.tiktok.com/@xohubsolutions" aria-label="TikTok" class="XoHubSolutions-SocialIcon" target="_blank" rel="noopener noreferrer"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://github.com/hamxo143-code/XoHub-Solutions" aria-label="GitHub" class="XoHubSolutions-SocialIcon" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- ================== MAIN NAVIGATION ================== -->
+        <nav id="XoHubSolutions-MainNav" class="XoHubSolutions-MainNav" role="navigation" aria-label="Primary navigation" data-scroll="false">
+            <div class="container XoHubSolutions-MainNavInner">
+                <div class="XoHubSolutions-Logo">
+                    <a href="index.html" aria-label="XoHub Solutions — Home">
+                        <img src="assets/public/images/XoHub_Solutions_Logo.png" alt="XoHub Solutions Logo" class="XoHubSolutions-LogoImage" width="180" height="180" loading="lazy" />
+                    </a>
+                </div>
+                <ul class="XoHubSolutions-NavLinks" id="XoHubSolutions-NavLinks" role="menubar">
+                    <li role="none"><a href="index.html" role="menuitem" class="XoHubSolutions-NavLink">Home</a></li>
+                    <li role="none" class="XoHubSolutions-Dropdown">
+                        <a href="#" role="menuitem" class="XoHubSolutions-NavLink XoHubSolutions-DropdownToggle" aria-haspopup="true" aria-expanded="false">
+                            Company <i class="fas fa-chevron-down XoHubSolutions-DropdownIcon" aria-hidden="true"></i>
+                        </a>
+                        <ul class="XoHubSolutions-DropdownMenu" role="menu" aria-label="Company">
+                            <li role="none"><a href="about.html" role="menuitem" class="XoHubSolutions-DropdownLink">About Us</a></li>
+                            <li role="none"><a href="our-brand.html" role="menuitem" class="XoHubSolutions-DropdownLink">Our Brand</a></li>
+                            <li role="none"><a href="careers.html" role="menuitem" class="XoHubSolutions-DropdownLink">Careers</a></li>
+                        </ul>
+                    </li>
+                    <li role="none" class="XoHubSolutions-Dropdown XoHubSolutions-MegaDropdown">
+                        <a href="services.html" role="menuitem" class="XoHubSolutions-NavLink XoHubSolutions-DropdownToggle active" aria-haspopup="true" aria-expanded="false">
+                            Services <i class="fas fa-chevron-down XoHubSolutions-DropdownIcon" aria-hidden="true"></i>
+                        </a>
+                        <div class="XoHubSolutions-MegaMenu" role="menu" aria-label="Services">
+                            <div class="XoHubSolutions-MegaMenuInner">
+                                <div class="XoHubSolutions-MegaMenuColumn">
+                                    <div class="XoHubSolutions-MegaMenuCategory">
+                                        <div class="XoHubSolutions-MegaCategoryIcon"><i class="fas fa-code"></i></div>
+                                        <h3 class="XoHubSolutions-MegaCategoryTitle">Websites &amp; Apps</h3>
+                                        <p class="XoHubSolutions-MegaCategoryDesc">Web, e-commerce &amp; app solutions</p>
+                                    </div>
+                                    <ul class="XoHubSolutions-MegaMenuLinks">
+                                        <li><a href="web-development.html" class="XoHubSolutions-MegaLink">Custom Websites</a></li>
+                                        <li class="XoHubSolutions-HideMenuItem"><a href="services.html" class="XoHubSolutions-MegaLink">Laravel Development</a></li>
+                                        <li><a href="wordpress-solutions.html" class="XoHubSolutions-MegaLink">WordPress Solutions</a></li>
+                                        <li><a href="shopify-development.html" class="XoHubSolutions-MegaLink">Shopify Development</a></li>
+                                        <li><a href="ecommerce-solutions.html" class="XoHubSolutions-MegaLink">E-Commerce Solutions</a></li>
+                                        <li><a href="app-development.html" class="XoHubSolutions-MegaLink">Mobile Apps</a></li>
+                                        <li><a href="desktop-app-development.html" class="XoHubSolutions-MegaLink">Desktop Apps</a></li>
+                                    </ul>
+                                </div>
+                                <div class="XoHubSolutions-MegaMenuColumn">
+                                    <div class="XoHubSolutions-MegaMenuCategory">
+                                        <div class="XoHubSolutions-MegaCategoryIcon"><i class="fas fa-bullhorn"></i></div>
+                                        <h3 class="XoHubSolutions-MegaCategoryTitle">Digital Marketing</h3>
+                                        <p class="XoHubSolutions-MegaCategoryDesc">Drive growth with digital strategies</p>
+                                    </div>
+                                    <ul class="XoHubSolutions-MegaMenuLinks">
+                                        <li><a href="seo-aeo-geo.html" class="XoHubSolutions-MegaLink">SEO, AEO &amp; GEO</a></li>
+                                        <li><a href="social-media-marketing.html" class="XoHubSolutions-MegaLink">Social Media Marketing</a></li>
+                                        <li><a href="paid-advertising.html" class="XoHubSolutions-MegaLink">Paid Advertising</a></li>
+                                        <li class="XoHubSolutions-HideMenuItem"><a href="services.html" class="XoHubSolutions-MegaLink">Content Strategy</a></li>
+                                        <li class="XoHubSolutions-HideMenuItem"><a href="services.html" class="XoHubSolutions-MegaLink">Branding &amp; Design</a></li>
+                                    </ul>
+                                </div>
+                                <div class="XoHubSolutions-MegaMenuColumn">
+                                    <div class="XoHubSolutions-MegaMenuCategory">
+                                        <div class="XoHubSolutions-MegaCategoryIcon"><i class="fas fa-robot"></i></div>
+                                        <h3 class="XoHubSolutions-MegaCategoryTitle">Automation &amp; AI</h3>
+                                        <p class="XoHubSolutions-MegaCategoryDesc">Intelligent business automation</p>
+                                    </div>
+                                    <ul class="XoHubSolutions-MegaMenuLinks">
+                                        <li><a href="ai-integration.html" class="XoHubSolutions-MegaLink active">AI Integration <span class="XoHubSolutions-StatusLabel XoHubSolutions-StatusLabel-Popular">POPULAR</span></a></li>
+                                        <li><a href="services.html" class="XoHubSolutions-MegaLink">Chatbot Development</a></li>
+                                        <li><a href="services.html" class="XoHubSolutions-MegaLink">Business Automation <span class="XoHubSolutions-StatusLabel XoHubSolutions-StatusLabel-New">NEW</span></a></li>
+                                        <li><a href="services.html" class="XoHubSolutions-MegaLink">Make.com Solutions</a></li>
+                                        <li><a href="services.html" class="XoHubSolutions-MegaLink">Zapier &amp; n8n</a></li>
+                                    </ul>
+                                </div>
+                                <div class="XoHubSolutions-MegaMenuColumn">
+                                    <div class="XoHubSolutions-MegaMenuCategory">
+                                        <div class="XoHubSolutions-MegaCategoryIcon"><i class="fas fa-cloud"></i></div>
+                                        <h3 class="XoHubSolutions-MegaCategoryTitle">Cloud &amp; Infrastructure</h3>
+                                        <p class="XoHubSolutions-MegaCategoryDesc">Scalable cloud solutions</p>
+                                    </div>
+                                    <ul class="XoHubSolutions-MegaMenuLinks">
+                                        <li class="XoHubSolutions-HideMenuItem"><a href="services.html" class="XoHubSolutions-MegaLink">AWS Solutions</a></li>
+                                        <li class="XoHubSolutions-HideMenuItem"><a href="services.html" class="XoHubSolutions-MegaLink">Microsoft Azure</a></li>
+                                        <li class="XoHubSolutions-HideMenuItem"><a href="services.html" class="XoHubSolutions-MegaLink">Google Cloud</a></li>
+                                        <li><a href="services.html" class="XoHubSolutions-MegaLink">Hostinger Hosting</a></li>
+                                        <li class="XoHubSolutions-HideMenuItem"><a href="services.html" class="XoHubSolutions-MegaLink">DevOps &amp; Security</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li role="none"><a href="portfolio.html" role="menuitem" class="XoHubSolutions-NavLink">Portfolio</a></li>
+                    <li role="none" class="XoHubSolutions-Dropdown XoHubSolutions-MegaDropdown">
+                        <a href="#" role="menuitem" class="XoHubSolutions-NavLink XoHubSolutions-DropdownToggle" aria-haspopup="true" aria-expanded="false">
+                            Resources <i class="fas fa-chevron-down XoHubSolutions-DropdownIcon" aria-hidden="true"></i>
+                        </a>
+                        <div class="XoHubSolutions-MegaMenu" role="menu" aria-label="Resources">
+                            <div class="XoHubSolutions-MegaMenuInner">
+                                <div class="XoHubSolutions-MegaMenuColumn">
+                                    <div class="XoHubSolutions-MegaMenuCategory">
+                                        <div class="XoHubSolutions-MegaCategoryIcon"><i class="fas fa-newspaper"></i></div>
+                                        <h3 class="XoHubSolutions-MegaCategoryTitle">Knowledge</h3>
+                                        <p class="XoHubSolutions-MegaCategoryDesc">Insights, guides and updates</p>
+                                    </div>
+                                    <ul class="XoHubSolutions-MegaMenuLinks">
+                                        <li><a href="blog.html" class="XoHubSolutions-MegaLink">Blog</a></li>
+                                        <li><a href="Case_Studies.html" class="XoHubSolutions-MegaLink">Case Studies</a></li>
+                                        <li><a href="documentation.html" class="XoHubSolutions-MegaLink">Documentation</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li role="none"><a href="contact.html" role="menuitem" class="XoHubSolutions-NavLink">Contact</a></li>
+                </ul>
+                <div class="XoHubSolutions-NavActions">
+                    <button class="XoHubSolutions-Hamburger" id="XoHubSolutions-Hamburger" aria-label="Open main menu" aria-expanded="false" aria-controls="XoHubSolutions-MobileMenu">
+                        <span class="XoHubSolutions-HamburgerLine"></span>
+                        <span class="XoHubSolutions-HamburgerLine"></span>
+                        <span class="XoHubSolutions-HamburgerLine"></span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ================== MOBILE MENU (OVERLAY) ================== -->
+    <div class="mobile-overlay" id="mobile-overlay" aria-hidden="true"></div>
+    <div class="mobile-menu" id="XoHubSolutions-MobileMenu" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+        <div class="mobile-menu__header">
+            <img src="assets/public/images/XoHub_Solutions_Logo.png" alt="XoHub Solutions" class="mobile-menu__logo-img">
+            <button class="mobile-menu__close" id="mobile-close" aria-label="Close main menu">
+                <i class="fas fa-times" aria-hidden="true"></i>
+            </button>
+        </div>
+        <nav class="mobile-menu__nav" aria-label="Mobile navigation">
+            <ul class="mobile-menu__list">
+                <li><a href="index.html" class="mobile-menu__link">Home</a></li>
+                <li>
+                    <button class="mobile-menu__link mobile-dropdown-toggle" aria-expanded="false">
+                        Company <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                    </button>
+                    <ul class="mobile-dropdown">
+                        <li><a href="about.html" class="mobile-sub-link">About Us</a></li>
+                        <li><a href="our-brand.html" class="mobile-sub-link">Our Brand</a></li>
+                        <li><a href="careers.html" class="mobile-sub-link">Careers</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <button class="mobile-menu__link mobile-dropdown-toggle" aria-expanded="false">
+                        Services <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                    </button>
+                    <ul class="mobile-dropdown mobile-mega-dropdown">
+                        <li class="mobile-mega-category">
+                            <span class="mobile-mega-category-title"><i class="fas fa-code"></i> Websites &amp; Apps</span>
+                            <ul class="mobile-mega-links">
+                                <li><a href="web-development.html" class="mobile-sub-link">Custom Websites</a></li>
+                                <li class="XoHubSolutions-HideMenuItem"><a href="services.html" class="mobile-sub-link">Laravel Development</a></li>
+                                <li><a href="wordpress-solutions.html" class="mobile-sub-link">WordPress Solutions</a></li>
+                                <li><a href="shopify-development.html" class="mobile-sub-link">Shopify Development</a></li>
+                                <li><a href="ecommerce-solutions.html" class="mobile-sub-link">E-Commerce Solutions</a></li>
+                                <li><a href="app-development.html" class="mobile-sub-link">Mobile Apps</a></li>
+                                <li><a href="desktop-app-development.html" class="mobile-sub-link">Desktop Apps</a></li>
+                            </ul>
+                        </li>
+                        <li class="mobile-mega-category">
+                            <span class="mobile-mega-category-title"><i class="fas fa-bullhorn"></i> Digital Marketing</span>
+                            <ul class="mobile-mega-links">
+                                <li><a href="seo-aeo-geo.html" class="mobile-sub-link">SEO, AEO &amp; GEO</a></li>
+                                <li><a href="social-media-marketing.html" class="mobile-sub-link">Social Media Marketing</a></li>
+                                <li><a href="paid-advertising.html" class="mobile-sub-link">Paid Advertising</a></li>
+                            </ul>
+                        </li>
+                        <li class="mobile-mega-category">
+                            <span class="mobile-mega-category-title"><i class="fas fa-robot"></i> Automation &amp; AI</span>
+                            <ul class="mobile-mega-links">
+                                <li><a href="ai-integration.html" class="mobile-sub-link">AI Integration</a></li>
+                                <li><a href="services.html" class="mobile-sub-link">Chatbot Development</a></li>
+                                <li><a href="services.html" class="mobile-sub-link">Business Automation</a></li>
+                                <li><a href="services.html" class="mobile-sub-link">Make.com Solutions</a></li>
+                                <li><a href="services.html" class="mobile-sub-link">Zapier &amp; n8n</a></li>
+                            </ul>
+                        </li>
+                        <li class="mobile-mega-category">
+                            <span class="mobile-mega-category-title"><i class="fas fa-cloud"></i> Cloud &amp; Infrastructure</span>
+                            <ul class="mobile-mega-links">
+                                <li><a href="services.html" class="mobile-sub-link">Hostinger Hosting</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li><a href="portfolio.html" class="mobile-menu__link">Portfolio</a></li>
+                <li>
+                    <button class="mobile-menu__link mobile-dropdown-toggle" aria-expanded="false">
+                        Resources <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                    </button>
+                    <ul class="mobile-dropdown">
+                        <li><a href="blog.html" class="mobile-sub-link">Blog</a></li>
+                        <li><a href="Case_Studies.html" class="mobile-sub-link">Case Studies</a></li>
+                        <li><a href="documentation.html" class="mobile-sub-link">Documentation</a></li>
+                    </ul>
+                </li>
+                <li><a href="contact.html" class="mobile-menu__link">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="mobile-menu__footer">
+            <div class="mobile-socials">
+                <a href="https://www.linkedin.com/in/xohubsolutions" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://www.instagram.com/xohubsolutions/" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.facebook.com/XoHubSolutions/" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.tiktok.com/@xohubsolutions" aria-label="TikTok" target="_blank" rel="noopener noreferrer"><i class="fab fa-tiktok"></i></a>
+                <a href="https://github.com/hamxo143-code/XoHub-Solutions" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </div>
+    <!-- ================ END MOBILE MENU ================ -->
+
+    <main id="main-content">
+
+        <!-- ============================================================
+        SECTION 1: HERO
+        ============================================================ -->
+        <section id="ai-hero" class="ai-hero" aria-label="AI Integration Services — XoHub Solutions">
+            <div class="container ai-hero__inner">
+                <div class="ai-hero__content">
+                    <!-- Breadcrumb -->
+                    <nav aria-label="Breadcrumb">
+                        <ol class="ai-breadcrumb" itemscope itemtype="https://schema.org/BreadcrumbList">
+                            <li class="ai-breadcrumb__item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                                <a href="index.html" itemprop="item"><span itemprop="name">Home</span></a>
+                                <meta itemprop="position" content="1" />
+                            </li>
+                            <li class="ai-breadcrumb__sep" aria-hidden="true"><i class="fas fa-chevron-right"></i></li>
+                            <li class="ai-breadcrumb__item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                                <a href="services.html" itemprop="item"><span itemprop="name">Services</span></a>
+                                <meta itemprop="position" content="2" />
+                            </li>
+                            <li class="ai-breadcrumb__sep" aria-hidden="true"><i class="fas fa-chevron-right"></i></li>
+                            <li class="ai-breadcrumb__item ai-breadcrumb__item--current" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                                <span itemprop="name">AI Integration</span>
+                                <meta itemprop="position" content="3" />
+                            </li>
+                        </ol>
+                    </nav>
+
+                    <span class="ai-eyebrow ai-hero__eyebrow">AI Integration Services</span>
+                    <h1 class="ai-hero__title">Connect Your Business with the <span class="ai-hero__highlight">Power of AI</span></h1>
+                    <p class="ai-hero__subtitle">Integrate intelligent AI capabilities into your existing systems, applications, and business workflows. We help businesses use AI to improve operations, automate repetitive tasks, and build smarter digital experiences.</p>
+                    <div class="ai-hero__actions">
+                        <a href="https://wa.me/923477300226?text=Hello%20XoHub%20Solutions%2C%20I%27m%20interested%20in%20AI%20integration%20services." class="ai-btn ai-btn--primary" target="_blank" rel="noopener noreferrer">
+                            Discuss Your AI Project <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                        <a href="services.html" class="ai-btn ai-btn--secondary">
+                            <i class="fas fa-th-large" aria-hidden="true"></i> Explore Our Services
+                        </a>
+                    </div>
+                    <ul class="ai-hero__chips" aria-label="Service highlights">
+                        <li class="ai-hero__chip"><i class="fas fa-robot" aria-hidden="true"></i> AI Chatbots</li>
+                        <li class="ai-hero__chip ai-hero__chip--purple"><i class="fas fa-cogs" aria-hidden="true"></i> Workflow Automation</li>
+                        <li class="ai-hero__chip"><i class="fas fa-database" aria-hidden="true"></i> RAG Solutions</li>
+                        <li class="ai-hero__chip ai-hero__chip--purple"><i class="fas fa-plug" aria-hidden="true"></i> API Integration</li>
+                    </ul>
+                </div>
+
+                <!-- Hero Visual: AI Architecture Diagram -->
+                <div class="ai-hero__visual" aria-hidden="true">
+                    <div class="ai-hero__badge"><i class="fas fa-brain"></i> Intelligent Systems</div>
+                    <div class="ai-architecture">
+                        <div class="ai-arch-node ai-arch-node--center">
+                            <div class="ai-arch-node__icon"><i class="fas fa-brain"></i></div>
+                            <div class="ai-arch-node__label">AI Engine</div>
+                        </div>
+                        <div class="ai-arch-node ai-arch-node--top-left">
+                            <div class="ai-arch-node__icon"><i class="fas fa-database"></i></div>
+                            <div class="ai-arch-node__label">Database</div>
+                        </div>
+                        <div class="ai-arch-node ai-arch-node--top-right">
+                            <div class="ai-arch-node__icon"><i class="fas fa-network-wired"></i></div>
+                            <div class="ai-arch-node__label">APIs</div>
+                        </div>
+                        <div class="ai-arch-node ai-arch-node--bottom-left">
+                            <div class="ai-arch-node__icon"><i class="fas fa-users"></i></div>
+                            <div class="ai-arch-node__label">CRM</div>
+                        </div>
+                        <div class="ai-arch-node ai-arch-node--bottom-right">
+                            <div class="ai-arch-node__icon"><i class="fas fa-globe"></i></div>
+                            <div class="ai-arch-node__label">Website</div>
+                        </div>
+                        <svg class="ai-arch-connections" viewBox="0 0 400 400">
+                            <line x1="200" y1="200" x2="100" y2="100" class="ai-arch-line" />
+                            <line x1="200" y1="200" x2="300" y2="100" class="ai-arch-line" />
+                            <line x1="200" y1="200" x2="100" y2="300" class="ai-arch-line" />
+                            <line x1="200" y1="200" x2="300" y2="300" class="ai-arch-line" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+        SECTION 2: INTRODUCTION
+        ============================================================ -->
+        <section id="ai-intro" class="ai-intro" aria-label="AI That Works With Your Business">
+            <div class="container">
+                <div class="ai-section-header">
+                    <span class="ai-eyebrow">Why AI Integration</span>
+                    <h2 class="ai-section-title">AI That Works With Your Business</h2>
+                    <p class="ai-section-subtitle">AI integration connects advanced language models and machine learning capabilities with your existing business systems. Instead of replacing your current technology, we build AI features into the tools and workflows you already use.</p>
+                </div>
+                <div class="ai-intro-grid">
+                    <div class="ai-intro-card">
+                        <div class="ai-intro-card__icon"><i class="fas fa-plug"></i></div>
+                        <h3 class="ai-intro-card__title">Work With Existing Apps</h3>
+                        <p class="ai-intro-card__desc">Integrate AI into your website, CRM, e-commerce store, or custom applications without rebuilding them.</p>
+                    </div>
+                    <div class="ai-intro-card">
+                        <div class="ai-intro-card__icon"><i class="fas fa-cogs"></i></div>
+                        <h3 class="ai-intro-card__title">Automate Repetitive Processes</h3>
+                        <p class="ai-intro-card__desc">Use AI to handle tasks like data entry, document processing, inquiry classification, and report generation.</p>
+                    </div>
+                    <div class="ai-intro-card">
+                        <div class="ai-intro-card__icon"><i class="fas fa-comments"></i></div>
+                        <h3 class="ai-intro-card__title">Improve Customer Interactions</h3>
+                        <p class="ai-intro-card__desc">Build chatbots and assistants that answer questions, guide users, and provide instant support.</p>
+                    </div>
+                    <div class="ai-intro-card">
+                        <div class="ai-intro-card__icon"><i class="fas fa-database"></i></div>
+                        <h3 class="ai-intro-card__title">Connect CRM & Business Systems</h3>
+                        <p class="ai-intro-card__desc">Let AI read from and write to your databases, CRM, and business tools to automate workflows.</p>
+                    </div>
+                    <div class="ai-intro-card">
+                        <div class="ai-intro-card__icon"><i class="fas fa-globe"></i></div>
+                        <h3 class="ai-intro-card__title">Add AI to Your Website</h3>
+                        <p class="ai-intro-card__desc">Embed intelligent search, recommendations, support widgets, or conversational interfaces directly on your site.</p>
+                    </div>
+                    <div class="ai-intro-card">
+                        <div class="ai-intro-card__icon"><i class="fas fa-book"></i></div>
+                        <h3 class="ai-intro-card__title">Access Business Knowledge</h3>
+                        <p class="ai-intro-card__desc">Turn documents, knowledge bases, and internal data into AI-accessible information systems.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+        SECTION 3: AI INTEGRATION SERVICES
+        ============================================================ -->
+        <section id="ai-services" class="ai-services" aria-label="AI Integration Services">
+            <div class="container">
+                <div class="ai-section-header">
+                    <span class="ai-eyebrow">What We Build</span>
+                    <h2 class="ai-section-title">AI Integration Services</h2>
+                    <p class="ai-section-subtitle">We build AI solutions that connect with your existing business systems, automate workflows, and add intelligent capabilities to your applications.</p>
+                </div>
+                <div class="ai-services-grid">
+                    <article class="ai-service-card">
+                        <div class="ai-service-card__icon"><i class="fas fa-network-wired"></i></div>
+                        <h3 class="ai-service-card__title">AI API Integration</h3>
+                        <p class="ai-service-card__desc">Connect your applications with OpenAI, Google Gemini, Anthropic Claude, or other AI providers. We handle authentication, rate limiting, error handling, and response processing.</p>
+                    </article>
+                    <article class="ai-service-card">
+                        <div class="ai-service-card__icon"><i class="fas fa-robot"></i></div>
+                        <h3 class="ai-service-card__title">AI Chatbots & Assistants</h3>
+                        <p class="ai-service-card__desc">Build intelligent chatbots for customer support, sales qualification, appointment booking, or internal knowledge access. Integrated with your website, CRM, or business systems.</p>
+                    </article>
+                    <article class="ai-service-card">
+                        <div class="ai-service-card__icon"><i class="fas fa-project-diagram"></i></div>
+                        <h3 class="ai-service-card__title">Business Workflow Automation</h3>
+                        <p class="ai-service-card__desc">Automate processes by connecting AI with your existing workflows. AI can classify inquiries, extract information, route tasks, update records, and trigger actions.</p>
+                    </article>
+                    <article class="ai-service-card">
+                        <div class="ai-service-card__icon"><i class="fas fa-window-restore"></i></div>
+                        <h3 class="ai-service-card__title">AI-Powered Applications</h3>
+                        <p class="ai-service-card__desc">Build custom applications that use AI for text generation, content analysis, data extraction, recommendations, or intelligent search.</p>
+                    </article>
+                    <article class="ai-service-card">
+                        <div class="ai-service-card__icon"><i class="fas fa-search"></i></div>
+                        <h3 class="ai-service-card__title">Retrieval-Augmented Generation (RAG)</h3>
+                        <p class="ai-service-card__desc">Build AI systems that retrieve relevant information from your documents, databases, or knowledge bases before generating responses, ensuring accurate and context-aware answers.</p>
+                    </article>
+                    <article class="ai-service-card">
+                        <div class="ai-service-card__icon"><i class="fas fa-file-alt"></i></div>
+                        <h3 class="ai-service-card__title">AI Document Processing</h3>
+                        <p class="ai-service-card__desc">Extract structured data from invoices, contracts, forms, and documents. Automate document classification, summarization, and information retrieval.</p>
+                    </article>
+                    <article class="ai-service-card">
+                        <div class="ai-service-card__icon"><i class="fas fa-users-cog"></i></div>
+                        <h3 class="ai-service-card__title">CRM & Business System Integration</h3>
+                        <p class="ai-service-card__desc">Connect AI with your CRM, ERP, or business management systems. Automate lead qualification, data enrichment, follow-ups, and reporting.</p>
+                    </article>
+                    <article class="ai-service-card">
+                        <div class="ai-service-card__icon"><i class="fas fa-tools"></i></div>
+                        <h3 class="ai-service-card__title">Custom AI Solutions</h3>
+                        <p class="ai-service-card__desc">Build custom AI integrations tailored to your specific business requirements, workflows, and technical environment.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+        SECTION 4: AI MODELS & TECHNOLOGIES
+        ============================================================ -->
+        <section id="ai-models" class="ai-models" aria-label="AI Models & Technologies">
+            <div class="container">
+                <div class="ai-section-header">
+                    <span class="ai-eyebrow">Technology Stack</span>
+                    <h2 class="ai-section-title">Integrate the Right AI Technology</h2>
+                    <p class="ai-section-subtitle">We work with leading AI providers and can integrate the models that best fit your use case, budget, and technical requirements.</p>
+                </div>
+                <div class="ai-models-content">
+                    <div class="ai-models-providers">
+                        <h3>AI Providers We Integrate</h3>
+                        <div class="ai-provider-grid">
+                            <div class="ai-provider-card">
+                                <div class="ai-provider-card__icon"><i class="fas fa-brain"></i></div>
+                                <h4 class="ai-provider-card__name">OpenAI</h4>
+                                <p class="ai-provider-card__models">GPT-4o, GPT-4, GPT-3.5-Turbo</p>
+                            </div>
+                            <div class="ai-provider-card">
+                                <div class="ai-provider-card__icon"><i class="fab fa-google"></i></div>
+                                <h4 class="ai-provider-card__name">Google Gemini</h4>
+                                <p class="ai-provider-card__models">Gemini Pro, Gemini Flash</p>
+                            </div>
+                            <div class="ai-provider-card">
+                                <div class="ai-provider-card__icon"><i class="fas fa-robot"></i></div>
+                                <h4 class="ai-provider-card__name">Anthropic Claude</h4>
+                                <p class="ai-provider-card__models">Claude 3.5 Sonnet, Claude 3 Opus</p>
+                            </div>
+                            <div class="ai-provider-card">
+                                <div class="ai-provider-card__icon"><i class="fas fa-code-branch"></i></div>
+                                <h4 class="ai-provider-card__name">Open-Source Models</h4>
+                                <p class="ai-provider-card__models">LLaMA, Mistral, and others</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="ai-capabilities">
+                        <h3>Integration Capabilities</h3>
+                        <div class="ai-capabilities-grid">
+                            <div class="ai-capability">
+                                <i class="fas fa-plug"></i>
+                                <span>REST API Integration</span>
+                            </div>
+                            <div class="ai-capability">
+                                <i class="fas fa-server"></i>
+                                <span>Backend Integration</span>
+                            </div>
+                            <div class="ai-capability">
+                                <i class="fas fa-webhook"></i>
+                                <span>Webhooks & Events</span>
+                            </div>
+                            <div class="ai-capability">
+                                <i class="fas fa-wrench"></i>
+                                <span>Function Calling</span>
+                            </div>
+                            <div class="ai-capability">
+                                <i class="fas fa-file-code"></i>
+                                <span>Structured Outputs</span>
+                            </div>
+                            <div class="ai-capability">
+                                <i class="fas fa-stream"></i>
+                                <span>Streaming Responses</span>
+                            </div>
+                            <div class="ai-capability">
+                                <i class="fas fa-route"></i>
+                                <span>Model Routing</span>
+                            </div>
+                            <div class="ai-capability">
+                                <i class="fas fa-tachometer-alt"></i>
+                                <span>Rate Limiting</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+        SECTION 5: AI CHATBOTS & INTELLIGENT ASSISTANTS
+        ============================================================ -->
+        <section id="ai-chatbots" class="ai-chatbots" aria-label="AI Chatbots & Intelligent Assistants">
+            <div class="container">
+                <div class="ai-section-header">
+                    <span class="ai-eyebrow">Intelligent Automation</span>
+                    <h2 class="ai-section-title">Make Your Business Applications More Intelligent</h2>
+                    <p class="ai-section-subtitle">AI chatbots and assistants can handle customer inquiries, qualify leads, provide support, and automate conversations — integrated directly into your website, app, or communication channels.</p>
+                </div>
+                <div class="ai-chatbot-features">
+                    <div class="ai-chatbot-feature">
+                        <div class="ai-chatbot-feature__icon"><i class="fas fa-headset"></i></div>
+                        <h3>Website Support Chat</h3>
+                        <p>Answer common questions, guide users to resources, and provide instant help on your website.</p>
+                    </div>
+                    <div class="ai-chatbot-feature">
+                        <div class="ai-chatbot-feature__icon"><i class="fas fa-user-check"></i></div>
+                        <h3>Lead Qualification</h3>
+                        <p>Collect visitor information, understand requirements, and determine sales readiness.</p>
+                    </div>
+                    <div class="ai-chatbot-feature">
+                        <div class="ai-chatbot-feature__icon"><i class="fas fa-question-circle"></i></div>
+                        <h3>FAQ Automation</h3>
+                        <p>Provide instant answers to frequently asked questions using natural language understanding.</p>
+                    </div>
+                    <div class="ai-chatbot-feature">
+                        <div class="ai-chatbot-feature__icon"><i class="fas fa-database"></i></div>
+                        <h3>Knowledge Retrieval</h3>
+                        <p>Search internal documentation, product information, or company knowledge bases to answer questions.</p>
+                    </div>
+                    <div class="ai-chatbot-feature">
+                        <div class="ai-chatbot-feature__icon"><i class="fas fa-tasks"></i></div>
+                        <h3>Service Workflows</h3>
+                        <p>Guide users through multi-step processes like onboarding, troubleshooting, or form completion.</p>
+                    </div>
+                    <div class="ai-chatbot-feature">
+                        <div class="ai-chatbot-feature__icon"><i class="fas fa-calendar"></i></div>
+                        <h3>Appointment Handling</h3>
+                        <p>Check availability, book appointments, send confirmations, and manage scheduling.</p>
+                    </div>
+                    <div class="ai-chatbot-feature">
+                        <div class="ai-chatbot-feature__icon"><i class="fas fa-users-cog"></i></div>
+                        <h3>CRM Integration</h3>
+                        <p>Log conversations, create records, update contacts, and sync data with your CRM automatically.</p>
+                    </div>
+                    <div class="ai-chatbot-feature">
+                        <div class="ai-chatbot-feature__icon"><i class="fas fa-user-tie"></i></div>
+                        <h3>Human Escalation</h3>
+                        <p>Route complex inquiries to human agents when needed, with full conversation context.</p>
+                    </div>
+                </div>
+                <div class="ai-chatbot-note">
+                    <i class="fas fa-info-circle"></i>
+                    <p>All chatbots include conversation logging, analytics, controlled access, and clear boundaries for when to escalate to human support.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+        SECTION 6: AI WORKFLOW AUTOMATION
+        ============================================================ -->
+        <section id="ai-workflows" class="ai-workflows" aria-label="AI Workflow Automation">
+            <div class="container">
+                <div class="ai-section-header">
+                    <span class="ai-eyebrow">Process Automation</span>
+                    <h2 class="ai-section-title">Connect AI With Your Business Workflows</h2>
+                    <p class="ai-section-subtitle">AI can analyze, route, and act on data automatically within your existing business processes. We build integrations that connect AI with your workflows using automation platforms and custom APIs.</p>
+                </div>
+                <div class="ai-workflow-examples">
+                    <h3>Common Workflow Automations</h3>
+                    <div class="ai-workflow-grid">
+                        <div class="ai-workflow-card">
+                            <i class="fas fa-filter"></i>
+                            <span>Classify incoming inquiries and route to the right department</span>
+                        </div>
+                        <div class="ai-workflow-card">
+                            <i class="fas fa-file-alt"></i>
+                            <span>Summarize customer conversations and log to CRM</span>
+                        </div>
+                        <div class="ai-workflow-card">
+                            <i class="fas fa-search"></i>
+                            <span>Extract information from documents and populate databases</span>
+                        </div>
+                        <div class="ai-workflow-card">
+                            <i class="fas fa-route"></i>
+                            <span>Analyze support tickets and route to appropriate technician</span>
+                        </div>
+                        <div class="ai-workflow-card">
+                            <i class="fas fa-sync"></i>
+                            <span>Update CRM records based on email or chat interactions</span>
+                        </div>
+                        <div class="ai-workflow-card">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>Generate weekly summaries and reports from business data</span>
+                        </div>
+                        <div class="ai-workflow-card">
+                            <i class="fas fa-bell"></i>
+                            <span>Trigger notifications based on AI analysis of incoming data</span>
+                        </div>
+                        <div class="ai-workflow-card">
+                            <i class="fas fa-envelope"></i>
+                            <span>Draft personalized email responses for review</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="ai-workflow-tools">
+                    <h3>Workflow Automation Tools</h3>
+                    <p>We build AI workflows using industry-standard automation platforms and custom APIs:</p>
+                    <div class="ai-tool-badges">
+                        <span class="ai-tool-badge"><i class="fas fa-cogs"></i> Make (Integromat)</span>
+                        <span class="ai-tool-badge"><i class="fas fa-network-wired"></i> n8n</span>
+                        <span class="ai-tool-badge"><i class="fas fa-bolt"></i> Zapier</span>
+                        <span class="ai-tool-badge"><i class="fas fa-webhook"></i> Webhooks</span>
+                        <span class="ai-tool-badge"><i class="fas fa-code"></i> Custom APIs</span>
+                    </div>
+                </div>
+                <div class="ai-workflow-diagram">
+                    <div class="ai-workflow-step">
+                        <div class="ai-workflow-step__icon"><i class="fas fa-play"></i></div>
+                        <div class="ai-workflow-step__label">Trigger</div>
+                    </div>
+                    <div class="ai-workflow-arrow"><i class="fas fa-arrow-right"></i></div>
+                    <div class="ai-workflow-step">
+                        <div class="ai-workflow-step__icon"><i class="fas fa-database"></i></div>
+                        <div class="ai-workflow-step__label">Data Processing</div>
+                    </div>
+                    <div class="ai-workflow-arrow"><i class="fas fa-arrow-right"></i></div>
+                    <div class="ai-workflow-step ai-workflow-step--highlight">
+                        <div class="ai-workflow-step__icon"><i class="fas fa-brain"></i></div>
+                        <div class="ai-workflow-step__label">AI Analysis</div>
+                    </div>
+                    <div class="ai-workflow-arrow"><i class="fas fa-arrow-right"></i></div>
+                    <div class="ai-workflow-step">
+                        <div class="ai-workflow-step__icon"><i class="fas fa-cogs"></i></div>
+                        <div class="ai-workflow-step__label">Business Action</div>
+                    </div>
+                    <div class="ai-workflow-arrow"><i class="fas fa-arrow-right"></i></div>
+                    <div class="ai-workflow-step">
+                        <div class="ai-workflow-step__icon"><i class="fas fa-check"></i></div>
+                        <div class="ai-workflow-step__label">Result</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+        SECTION 7: RAG & KNOWLEDGE INTEGRATION
+        ============================================================ -->
+        <section id="ai-rag" class="ai-rag" aria-label="RAG & Knowledge Integration">
+            <div class="container">
+                <div class="ai-section-header">
+                    <span class="ai-eyebrow">Knowledge Systems</span>
+                    <h2 class="ai-section-title">Turn Business Knowledge Into Useful AI Experiences</h2>
+                    <p class="ai-section-subtitle">Retrieval-Augmented Generation (RAG) lets AI access your business documents, knowledge bases, and internal data to provide accurate, relevant answers grounded in your actual information.</p>
+                </div>
+                <div class="ai-rag-explanation">
+                    <div class="ai-rag-what">
+                        <h3>What is RAG?</h3>
+                        <p>Instead of relying only on the AI model's training data, RAG systems search your business documents and databases to find relevant information, then use that information to generate accurate, contextual responses. This ensures the AI provides answers based on your actual business knowledge, not generic information.</p>
+                    </div>
+                    <div class="ai-rag-sources">
+                        <h3>Knowledge Sources We Can Integrate</h3>
+                        <div class="ai-rag-source-grid">
+                            <div class="ai-rag-source">
+                                <i class="fas fa-file-word"></i>
+                                <span>Business Documents</span>
+                            </div>
+                            <div class="ai-rag-source">
+                                <i class="fas fa-file-pdf"></i>
+                                <span>PDFs & Manuals</span>
+                            </div>
+                            <div class="ai-rag-source">
+                                <i class="fas fa-book"></i>
+                                <span>Knowledge Bases</span>
+                            </div>
+                            <div class="ai-rag-source">
+                                <i class="fas fa-box"></i>
+                                <span>Product Information</span>
+                            </div>
+                            <div class="ai-rag-source">
+                                <i class="fas fa-globe"></i>
+                                <span>Website Content</span>
+                            </div>
+                            <div class="ai-rag-source">
+                                <i class="fas fa-database"></i>
+                                <span>Databases</span>
+                            </div>
+                            <div class="ai-rag-source">
+                                <i class="fas fa-search"></i>
+                                <span>Vector Search</span>
+                            </div>
+                            <div class="ai-rag-source">
+                                <i class="fas fa-folder"></i>
+                                <span>File Systems</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="ai-rag-considerations">
+                    <h3>Important RAG Considerations</h3>
+                    <div class="ai-rag-consideration-grid">
+                        <div class="ai-rag-consideration">
+                            <i class="fas fa-lock"></i>
+                            <strong>Permissions & Access</strong>
+                            <p>AI respects document permissions and only retrieves information users are authorized to access.</p>
+                        </div>
+                        <div class="ai-rag-consideration">
+                            <i class="fas fa-sync"></i>
+                            <strong>Source Updates</strong>
+                            <p>When your documents change, the AI's knowledge updates accordingly — no retraining needed.</p>
+                        </div>
+                        <div class="ai-rag-consideration">
+                            <i class="fas fa-bullseye"></i>
+                            <strong>Retrieval Quality</strong>
+                            <p>Proper indexing and search strategies ensure the AI retrieves the most relevant information.</p>
+                        </div>
+                        <div class="ai-rag-consideration">
+                            <i class="fas fa-check-double"></i>
+                            <strong>Source Verification</strong>
+                            <p>AI can cite which documents or sections it used to generate each answer for transparency.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+        SECTION 8: INTEGRATE AI INTO EXISTING SYSTEMS
+        ============================================================ -->
+        <section id="ai-systems" class="ai-systems" aria-label="Integrate AI Into Existing Systems">
+            <div class="container">
+                <div class="ai-section-header">
+                    <span class="ai-eyebrow">Platform Integration</span>
+                    <h2 class="ai-section-title">AI That Fits Into Your Existing Technology</h2>
+                    <p class="ai-section-subtitle">We integrate AI capabilities into the platforms and systems you're already using, without requiring you to rebuild your entire technology stack.</p>
+                </div>
+                <div class="ai-systems-grid">
+                    <div class="ai-system-card">
+                        <div class="ai-system-card__icon"><i class="fab fa-wordpress"></i></div>
+                        <h3 class="ai-system-card__title">WordPress</h3>
+                        <p class="ai-system-card__desc">Add AI chatbots, content generation, smart search, or automated workflows to WordPress sites using plugins or custom development.</p>
+                    </div>
+                    <div class="ai-system-card">
+                        <div class="ai-system-card__icon"><i class="fab fa-shopify"></i></div>
+                        <h3 class="ai-system-card__title">Shopify</h3>
+                        <p class="ai-system-card__desc">Integrate AI for product recommendations, customer support, inventory management, or automated marketing.</p>
+                    </div>
+                    <div class="ai-system-card">
+                        <div class="ai-system-card__icon"><i class="fas fa-shopping-cart"></i></div>
+                        <h3 class="ai-system-card__title">WooCommerce</h3>
+                        <p class="ai-system-card__desc">Build AI-powered features for WooCommerce stores including chatbots, product search, and customer assistance.</p>
+                    </div>
+                    <div class="ai-system-card">
+                        <div class="ai-system-card__icon"><i class="fas fa-code"></i></div>
+                        <h3 class="ai-system-card__title">Custom Websites</h3>
+                        <p class="ai-system-card__desc">Integrate AI into custom-built websites and web applications using REST APIs, JavaScript, or backend integration.</p>
+                    </div>
+                    <div class="ai-system-card">
+                        <div class="ai-system-card__icon"><i class="fas fa-window-restore"></i></div>
+                        <h3 class="ai-system-card__title">Web Applications</h3>
+                        <p class="ai-system-card__desc">Add AI capabilities to SaaS platforms, internal tools, or customer-facing applications.</p>
+                    </div>
+                    <div class="ai-system-card">
+                        <div class="ai-system-card__icon"><i class="fas fa-users-cog"></i></div>
+                        <h3 class="ai-system-card__title">CRM Systems</h3>
+                        <p class="ai-system-card__desc">Connect AI with Salesforce, HubSpot, or custom CRM systems for lead scoring, data enrichment, and automation.</p>
+                    </div>
+                    <div class="ai-system-card">
+                        <div class="ai-system-card__icon"><i class="fas fa-network-wired"></i></div>
+                        <h3 class="ai-system-card__title">Business APIs</h3>
+                        <p class="ai-system-card__desc">Integrate AI into existing APIs, microservices, or backend systems for data processing and automation.</p>
+                    </div>
+                    <div class="ai-system-card">
+                        <div class="ai-system-card__icon"><i class="fas fa-database"></i></div>
+                        <h3 class="ai-system-card__title">Databases & Internal Systems</h3>
+                        <p class="ai-system-card__desc">Build AI features that read from and write to your databases, ERP, or internal business systems.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+        SECTION 9: INDUSTRY APPLICATIONS
+        ============================================================ -->
+        <section id="ai-industries" class="ai-industries" aria-label="Industry Applications">
+            <div class="container">
+                <div class="ai-section-header">
+                    <span class="ai-eyebrow">Use Cases</span>
+                    <h2 class="ai-section-title">AI Applications Across Industries</h2>
+                    <p class="ai-section-subtitle">AI integration delivers value across different industries by automating tasks, improving customer experiences, and streamlining operations.</p>
+                </div>
+                <div class="ai-industry-grid">
+                    <article class="ai-industry-card">
+                        <div class="ai-industry-card__icon"><i class="fas fa-shopping-bag"></i></div>
+                        <h3 class="ai-industry-card__title">E-Commerce</h3>
+                        <p class="ai-industry-card__desc">Product recommendations, customer support chatbots, order tracking automation, inventory management, and personalized shopping assistance.</p>
+                    </article>
+                    <article class="ai-industry-card">
+                        <div class="ai-industry-card__icon"><i class="fas fa-heartbeat"></i></div>
+                        <h3 class="ai-industry-card__title">Healthcare Administration</h3>
+                        <p class="ai-industry-card__desc">Appointment scheduling, patient inquiry handling, document processing, insurance verification, and administrative workflow automation.</p>
+                    </article>
+                    <article class="ai-industry-card">
+                        <div class="ai-industry-card__icon"><i class="fas fa-graduation-cap"></i></div>
+                        <h3 class="ai-industry-card__title">Education</h3>
+                        <p class="ai-industry-card__desc">Student support assistants, course information access, enrollment automation, FAQ handling, and administrative task management.</p>
+                    </article>
+                    <article class="ai-industry-card">
+                        <div class="ai-industry-card__icon"><i class="fas fa-briefcase"></i></div>
+                        <h3 class="ai-industry-card__title">Professional Services</h3>
+                        <p class="ai-industry-card__desc">Client inquiry handling, document analysis, proposal generation, meeting summarization, and knowledge management systems.</p>
+                    </article>
+                    <article class="ai-industry-card">
+                        <div class="ai-industry-card__icon"><i class="fas fa-home"></i></div>
+                        <h3 class="ai-industry-card__title">Real Estate</h3>
+                        <p class="ai-industry-card__desc">Property search assistance, lead qualification, appointment scheduling, document processing, and customer inquiry automation.</p>
+                    </article>
+                    <article class="ai-industry-card">
+                        <div class="ai-industry-card__icon"><i class="fas fa-headset"></i></div>
+                        <h3 class="ai-industry-card__title">Customer Support</h3>
+                        <p class="ai-industry-card__desc">24/7 support chatbots, ticket classification, response drafting, knowledge base search, and escalation management.</p>
+                    </article>
+                    <article class="ai-industry-card">
+                        <div class="ai-industry-card__icon"><i class="fas fa-building"></i></div>
+                        <h3 class="ai-industry-card__title">Small & Medium Business</h3>
+                        <p class="ai-industry-card__desc">Lead capture, customer service automation, appointment booking, email management, and routine administrative tasks.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+        SECTION 10: SECURITY, PRIVACY & RESPONSIBLE AI
+        ============================================================ -->
+        <section id="ai-security" class="ai-security" aria-label="Security, Privacy & Responsible AI">
+            <div class="container">
+                <div class="ai-section-header">
+                    <span class="ai-eyebrow">Security & Privacy</span>
+                    <h2 class="ai-section-title">Built With Security and Control in Mind</h2>
+                    <p class="ai-section-subtitle">AI integrations require careful attention to security, data privacy, and responsible implementation. We build systems with proper safeguards, access controls, and monitoring.</p>
+                </div>
+                <div class="ai-security-grid">
+                    <div class="ai-security-item">
+                        <i class="fas fa-lock"></i>
+                        <strong>Secure API Communication</strong>
+                        <p>All AI API requests use HTTPS encryption and secure authentication protocols.</p>
+                    </div>
+                    <div class="ai-security-item">
+                        <i class="fas fa-server"></i>
+                        <strong>Server-Side API Calls</strong>
+                        <p>API credentials are stored and used server-side, never exposed to client browsers.</p>
+                    </div>
+                    <div class="ai-security-item">
+                        <i class="fas fa-key"></i>
+                        <strong>Environment Secrets</strong>
+                        <p>API keys and credentials are managed as environment variables or in secure vaults.</p>
+                    </div>
+                    <div class="ai-security-item">
+                        <i class="fas fa-user-shield"></i>
+                        <strong>Authentication & Authorization</strong>
+                        <p>AI features respect user authentication and enforce proper authorization rules.</p>
+                    </div>
+                    <div class="ai-security-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <strong>Access Control</strong>
+                        <p>Implement role-based access to control who can use AI features and access data.</p>
+                    </div>
+                    <div class="ai-security-item">
+                        <i class="fas fa-database"></i>
+                        <strong>Data Minimization</strong>
+                        <p>Send only necessary data to AI providers; avoid transmitting sensitive personal information.</p>
+                    </div>
+                    <div class="ai-security-item">
+                        <i class="fas fa-clipboard-list"></i>
+                        <strong>Logging & Monitoring</strong>
+                        <p>Track AI usage, errors, and conversations for auditing and improvement.</p>
+                    </div>
+                    <div class="ai-security-item">
+                        <i class="fas fa-tachometer-alt"></i>
+                        <strong>Rate Limiting</strong>
+                        <p>Prevent abuse and control costs with request rate limits and usage quotas.</p>
+                    </div>
+                    <div class="ai-security-item">
+                        <i class="fas fa-user-check"></i>
+                        <strong>Human Review Options</strong>
+                        <p>Build workflows that allow human review before AI-generated actions are executed.</p>
+                    </div>
+                    <div class="ai-security-item">
+                        <i class="fas fa-vial"></i>
+                        <strong>Testing & Validation</strong>
+                        <p>Test AI responses, edge cases, and error handling before deploying to production.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+        SECTION 11: HOW WE WORK
+        ============================================================ -->
+        <section id="ai-process" class="ai-process" aria-label="How We Work">
+            <div class="container">
+                <div class="ai-section-header">
+                    <span class="ai-eyebrow">Our Process</span>
+                    <h2 class="ai-section-title">How We Work</h2>
+                    <p class="ai-section-subtitle">We follow a structured approach to deliver AI integrations that work reliably, integrate smoothly, and deliver real business value.</p>
+                </div>
+                <div class="ai-process-steps">
+                    <article class="ai-process-step">
+                        <div class="ai-process-step__number">01</div>
+                        <div class="ai-process-step__content">
+                            <h3 class="ai-process-step__title">Discovery & Requirements</h3>
+                            <p class="ai-process-step__desc">Understand your business needs, existing systems, workflows, and goals. Identify where AI can deliver the most value and define clear success criteria.</p>
+                        </div>
+                    </article>
+                    <article class="ai-process-step">
+                        <div class="ai-process-step__number">02</div>
+                        <div class="ai-process-step__content">
+                            <h3 class="ai-process-step__title">Solution Architecture</h3>
+                            <p class="ai-process-step__desc">Design the technical architecture including AI model selection, integration approach, data flow, security measures, and system dependencies.</p>
+                        </div>
+                    </article>
+                    <article class="ai-process-step">
+                        <div class="ai-process-step__number">03</div>
+                        <div class="ai-process-step__content">
+                            <h3 class="ai-process-step__title">Development</h3>
+                            <p class="ai-process-step__desc">Build the AI integration including API connections, prompt engineering, function calling, error handling, logging, and user interface components.</p>
+                        </div>
+                    </article>
+                    <article class="ai-process-step">
+                        <div class="ai-process-step__number">04</div>
+                        <div class="ai-process-step__content">
+                            <h3 class="ai-process-step__title">Integration</h3>
+                            <p class="ai-process-step__desc">Connect the AI features with your existing systems, databases, CRM, or business workflows. Ensure proper data flow and system compatibility.</p>
+                        </div>
+                    </article>
+                    <article class="ai-process-step">
+                        <div class="ai-process-step__number">05</div>
+                        <div class="ai-process-step__content">
+                            <h3 class="ai-process-step__title">Testing & Optimization</h3>
+                            <p class="ai-process-step__desc">Test AI responses, edge cases, error handling, and performance. Refine prompts, optimize response quality, and validate security measures.</p>
+                        </div>
+                    </article>
+                    <article class="ai-process-step">
+                        <div class="ai-process-step__number">06</div>
+                        <div class="ai-process-step__content">
+                            <h3 class="ai-process-step__title">Deployment & Support</h3>
+                            <p class="ai-process-step__desc">Deploy to production with proper monitoring, documentation, and training. Provide ongoing support, updates, and optimization as needed.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+        SECTION 12: TECHNOLOGY STACK
+        ============================================================ -->
+        <section id="ai-tech-stack" class="ai-tech-stack" aria-label="Technology Stack">
+            <div class="container">
+                <div class="ai-section-header">
+                    <span class="ai-eyebrow">Technologies We Use</span>
+                    <h2 class="ai-section-title">Technology Stack</h2>
+                    <p class="ai-section-subtitle">We use proven technologies and frameworks to build reliable, scalable AI integrations.</p>
+                </div>
+                <div class="ai-tech-categories">
+                    <div class="ai-tech-category">
+                        <h3><i class="fas fa-code"></i> Backend & APIs</h3>
+                        <div class="ai-tech-items">
+                            <span class="ai-tech-badge">Python</span>
+                            <span class="ai-tech-badge">FastAPI</span>
+                            <span class="ai-tech-badge">Node.js</span>
+                            <span class="ai-tech-badge">Express</span>
+                            <span class="ai-tech-badge">REST APIs</span>
+                        </div>
+                    </div>
+                    <div class="ai-tech-category">
+                        <h3><i class="fas fa-database"></i> Databases & Storage</h3>
+                        <div class="ai-tech-items">
+                            <span class="ai-tech-badge">PostgreSQL</span>
+                            <span class="ai-tech-badge">MySQL</span>
+                            <span class="ai-tech-badge">Redis</span>
+                            <span class="ai-tech-badge">Vector Databases</span>
+                            <span class="ai-tech-badge">MongoDB</span>
+                        </div>
+                    </div>
+                    <div class="ai-tech-category">
+                        <h3><i class="fas fa-brain"></i> AI & ML</h3>
+                        <div class="ai-tech-items">
+                            <span class="ai-tech-badge">OpenAI API</span>
+                            <span class="ai-tech-badge">Google Gemini</span>
+                            <span class="ai-tech-badge">Anthropic Claude</span>
+                            <span class="ai-tech-badge">LangChain</span>
+                            <span class="ai-tech-badge">Vector Embeddings</span>
+                        </div>
+                    </div>
+                    <div class="ai-tech-category">
+                        <h3><i class="fas fa-project-diagram"></i> Automation & Integration</h3>
+                        <div class="ai-tech-items">
+                            <span class="ai-tech-badge">Make</span>
+                            <span class="ai-tech-badge">n8n</span>
+                            <span class="ai-tech-badge">Zapier</span>
+                            <span class="ai-tech-badge">Webhooks</span>
+                            <span class="ai-tech-badge">Custom APIs</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+        SECTION 13: PORTFOLIO / PRACTICAL EXAMPLES
+        ============================================================ -->
+        <section id="ai-examples" class="ai-examples" aria-label="What We Can Build With AI">
+            <div class="container">
+                <div class="ai-section-header">
+                    <span class="ai-eyebrow">Capabilities</span>
+                    <h2 class="ai-section-title">What We Can Build With AI</h2>
+                    <p class="ai-section-subtitle">These are examples of AI integrations we can build for your business. Each solution is customized based on your specific requirements, systems, and workflows.</p>
+                </div>
+                <div class="ai-examples-grid">
+                    <article class="ai-example-card">
+                        <div class="ai-example-card__header">
+                            <div class="ai-example-card__icon"><i class="fas fa-comments"></i></div>
+                            <h3 class="ai-example-card__title">AI-Powered Website Assistant</h3>
+                        </div>
+                        <p class="ai-example-card__desc">An intelligent chatbot integrated into a business website that answers visitor questions, provides product information, qualifies leads, and escalates to human support when needed.</p>
+                        <div class="ai-example-card__features">
+                            <span><i class="fas fa-check"></i> Natural language Q&A</span>
+                            <span><i class="fas fa-check"></i> Knowledge base integration</span>
+                            <span><i class="fas fa-check"></i> Lead capture</span>
+                            <span><i class="fas fa-check"></i> Human handoff</span>
+                        </div>
+                    </article>
+                    <article class="ai-example-card">
+                        <div class="ai-example-card__header">
+                            <div class="ai-example-card__icon"><i class="fas fa-users-cog"></i></div>
+                            <h3 class="ai-example-card__title">CRM-Connected Lead Qualification</h3>
+                        </div>
+                        <p class="ai-example-card__desc">An AI system that analyzes incoming inquiries, qualifies leads based on business criteria, enriches contact information, and automatically updates the CRM with structured data.</p>
+                        <div class="ai-example-card__features">
+                            <span><i class="fas fa-check"></i> Inquiry analysis</span>
+                            <span><i class="fas fa-check"></i> Lead scoring</span>
+                            <span><i class="fas fa-check"></i> CRM automation</span>
+                            <span><i class="fas fa-check"></i> Data enrichment</span>
+                        </div>
+                    </article>
+                    <article class="ai-example-card">
+                        <div class="ai-example-card__header">
+                            <div class="ai-example-card__icon"><i class="fas fa-file-invoice"></i></div>
+                            <h3 class="ai-example-card__title">Document Extraction System</h3>
+                        </div>
+                        <p class="ai-example-card__desc">An automated system that processes incoming documents (invoices, contracts, forms), extracts structured data using AI, validates information, and populates business databases.</p>
+                        <div class="ai-example-card__features">
+                            <span><i class="fas fa-check"></i> Document parsing</span>
+                            <span><i class="fas fa-check"></i> Data extraction</span>
+                            <span><i class="fas fa-check"></i> Database integration</span>
+                            <span><i class="fas fa-check"></i> Error handling</span>
+                        </div>
+                    </article>
+                    <article class="ai-example-card">
+                        <div class="ai-example-card__header">
+                            <div class="ai-example-card__icon"><i class="fas fa-search"></i></div>
+                            <h3 class="ai-example-card__title">Internal Knowledge Assistant</h3>
+                        </div>
+                        <p class="ai-example-card__desc">A RAG-powered AI assistant that lets employees search company documentation, policies, procedures, and internal knowledge bases using natural language queries.</p>
+                        <div class="ai-example-card__features">
+                            <span><i class="fas fa-check"></i> Document search</span>
+                            <span><i class="fas fa-check"></i> RAG implementation</span>
+                            <span><i class="fas fa-check"></i> Source citations</span>
+                            <span><i class="fas fa-check"></i> Access control</span>
+                        </div>
+                    </article>
+                    <article class="ai-example-card">
+                        <div class="ai-example-card__header">
+                            <div class="ai-example-card__icon"><i class="fas fa-headset"></i></div>
+                            <h3 class="ai-example-card__title">AI Customer Service Workflow</h3>
+                        </div>
+                        <p class="ai-example-card__desc">An automated workflow that receives customer inquiries, classifies them by type and urgency, drafts appropriate responses, routes to the right department, and logs everything to the CRM.</p>
+                        <div class="ai-example-card__features">
+                            <span><i class="fas fa-check"></i> Ticket classification</span>
+                            <span><i class="fas fa-check"></i> Response drafting</span>
+                            <span><i class="fas fa-check"></i> Routing logic</span>
+                            <span><i class="fas fa-check"></i> CRM logging</span>
+                        </div>
+                    </article>
+                    <article class="ai-example-card">
+                        <div class="ai-example-card__header">
+                            <div class="ai-example-card__icon"><i class="fas fa-filter"></i></div>
+                            <h3 class="ai-example-card__title">Automated Inquiry Classification</h3>
+                        </div>
+                        <p class="ai-example-card__desc">An AI system that analyzes incoming emails or form submissions, categorizes them by topic and intent, extracts key information, and routes them to the appropriate team or workflow.</p>
+                        <div class="ai-example-card__features">
+                            <span><i class="fas fa-check"></i> Content analysis</span>
+                            <span><i class="fas fa-check"></i> Auto-categorization</span>
+                            <span><i class="fas fa-check"></i> Information extraction</span>
+                            <span><i class="fas fa-check"></i> Smart routing</span>
+                        </div>
+                    </article>
+                </div>
+                <div class="ai-examples-note">
+                    <i class="fas fa-info-circle"></i>
+                    <p><strong>Note:</strong> These are capability examples, not client case studies. Each solution is customized to fit your specific business requirements, existing systems, and workflows.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+        SECTION 14: ENGAGEMENT APPROACH
+        ============================================================ -->
+        <section id="ai-engagement" class="ai-engagement" aria-label="Engagement Approach">
+            <div class="container">
+                <div class="ai-section-header">
+                    <span class="ai-eyebrow">Project Approach</span>
+                    <h2 class="ai-section-title">An AI Solution Built Around Your Requirements</h2>
+                    <p class="ai-section-subtitle">AI integration projects vary significantly based on complexity, existing systems, and business requirements. We provide custom quotes after understanding your specific needs.</p>
+                </div>
+                <div class="ai-engagement-content">
+                    <div class="ai-engagement-factors">
+                        <h3>Factors That Influence Scope & Investment</h3>
+                        <div class="ai-engagement-factors-grid">
+                            <div class="ai-engagement-factor">
+                                <i class="fas fa-plug"></i>
+                                <strong>Existing Systems</strong>
+                                <p>What platforms and systems the AI needs to integrate with and their complexity.</p>
+                            </div>
+                            <div class="ai-engagement-factor">
+                                <i class="fas fa-cogs"></i>
+                                <strong>Solution Complexity</strong>
+                                <p>Simple chatbot vs. multi-system workflow automation with RAG and CRM integration.</p>
+                            </div>
+                            <div class="ai-engagement-factor">
+                                <i class="fas fa-database"></i>
+                                <strong>Data Sources</strong>
+                                <p>Number and type of knowledge sources, databases, or APIs that need to be connected.</p>
+                            </div>
+                            <div class="ai-engagement-factor">
+                                <i class="fas fa-brain"></i>
+                                <strong>AI Model Selection</strong>
+                                <p>Choice of AI provider, model capabilities, and expected usage volume affects costs.</p>
+                            </div>
+                            <div class="ai-engagement-factor">
+                                <i class="fas fa-shield-alt"></i>
+                                <strong>Security Requirements</strong>
+                                <p>Industry regulations, data privacy needs, and compliance requirements.</p>
+                            </div>
+                            <div class="ai-engagement-factor">
+                                <i class="fas fa-wrench"></i>
+                                <strong>Ongoing Maintenance</strong>
+                                <p>Whether you need ongoing monitoring, optimization, updates, and support.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="ai-engagement-cta">
+                        <div class="ai-engagement-cta__content">
+                            <h3>Let's Discuss Your AI Project</h3>
+                            <p>Share your requirements and existing systems with us. We'll analyze your needs, propose a solution architecture, and provide a detailed, transparent quote tailored to your project.</p>
+                        </div>
+                        <a href="contact.html" class="ai-btn ai-btn--primary ai-btn--large">
+                            Start the Conversation <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+        SECTION 15: FAQ
+        ============================================================ -->
+        <section id="ai-faq" class="ai-faq" aria-label="Frequently Asked Questions">
+            <div class="container">
+                <div class="ai-section-header">
+                    <span class="ai-eyebrow">FAQ</span>
+                    <h2 class="ai-section-title">Frequently Asked Questions</h2>
+                    <p class="ai-section-subtitle">Answers to common questions about AI integration services, implementation, and what to expect.</p>
+                </div>
+                <div class="ai-faq-list">
+                    <!-- FAQ 1 -->
+                    <article class="ai-faq-item">
+                        <button class="ai-faq-question" aria-expanded="false" aria-controls="faq-answer-1">
+                            <span class="ai-faq-question__text">What is AI integration?</span>
+                            <span class="ai-faq-question__icon" aria-hidden="true"><i class="fas fa-chevron-down"></i></span>
+                        </button>
+                        <div class="ai-faq-answer" id="faq-answer-1">
+                            <p>AI integration is the process of connecting AI capabilities (like language models from OpenAI, Google, or Anthropic) with your existing business systems, websites, applications, or workflows. Instead of building entirely new systems, we add intelligent features to what you already have—like chatbots that answer customer questions, workflows that classify and route inquiries automatically, or systems that extract information from documents and populate your databases.</p>
+                        </div>
+                    </article>
+                    <!-- FAQ 2 -->
+                    <article class="ai-faq-item">
+                        <button class="ai-faq-question" aria-expanded="false" aria-controls="faq-answer-2">
+                            <span class="ai-faq-question__text">Can you integrate AI into my existing website?</span>
+                            <span class="ai-faq-question__icon" aria-hidden="true"><i class="fas fa-chevron-down"></i></span>
+                        </button>
+                        <div class="ai-faq-answer" id="faq-answer-2">
+                            <p>Yes. We can add AI features to existing websites regardless of platform—WordPress, Shopify, custom-built sites, or web applications. Common integrations include chatbots, intelligent search, content recommendations, or automated customer support. The integration method depends on your platform and technical requirements, but it typically doesn't require rebuilding your entire website.</p>
+                        </div>
+                    </article>
+                    <!-- FAQ 3 -->
+                    <article class="ai-faq-item">
+                        <button class="ai-faq-question" aria-expanded="false" aria-controls="faq-answer-3">
+                            <span class="ai-faq-question__text">Can you connect AI with my CRM?</span>
+                            <span class="ai-faq-question__icon" aria-hidden="true"><i class="fas fa-chevron-down"></i></span>
+                        </button>
+                        <div class="ai-faq-answer" id="faq-answer-3">
+                            <p>Yes. We can integrate AI with popular CRM systems like Salesforce, HubSpot, Zoho, or custom CRM platforms. AI can automatically log conversations, qualify leads, enrich contact data, update records, trigger follow-ups, or generate summaries—reducing manual data entry and improving workflow efficiency. The integration connects through APIs or automation platforms like Make or Zapier.</p>
+                        </div>
+                    </article>
+                    <!-- FAQ 4 -->
+                    <article class="ai-faq-item">
+                        <button class="ai-faq-question" aria-expanded="false" aria-controls="faq-answer-4">
+                            <span class="ai-faq-question__text">Which AI models can you integrate?</span>
+                            <span class="ai-faq-question__icon" aria-hidden="true"><i class="fas fa-chevron-down"></i></span>
+                        </button>
+                        <div class="ai-faq-answer" id="faq-answer-4">
+                            <p>We work with leading AI providers including OpenAI (GPT-4, GPT-3.5), Google Gemini (Gemini Pro, Gemini Flash), Anthropic Claude (Claude 3.5 Sonnet, Claude 3 Opus), and open-source models like LLaMA or Mistral. The choice depends on your use case, budget, performance requirements, and data privacy considerations. We help you select the right model for your specific needs.</p>
+                        </div>
+                    </article>
+                    <!-- FAQ 5 -->
+                    <article class="ai-faq-item">
+                        <button class="ai-faq-question" aria-expanded="false" aria-controls="faq-answer-5">
+                            <span class="ai-faq-question__text">Can you build a custom AI chatbot for my business?</span>
+                            <span class="ai-faq-question__icon" aria-hidden="true"><i class="fas fa-chevron-down"></i></span>
+                        </button>
+                        <div class="ai-faq-answer" id="faq-answer-5">
+                            <p>Yes. We build custom AI chatbots tailored to your business requirements. This includes defining the chatbot's knowledge base, designing conversation flows, integrating with your databases or CRM, implementing human escalation rules, and embedding the chatbot into your website or application. The chatbot can handle customer support, lead qualification, appointment booking, FAQ responses, or internal knowledge access.</p>
+                        </div>
+                    </article>
+                    <!-- FAQ 6 -->
+                    <article class="ai-faq-item">
+                        <button class="ai-faq-question" aria-expanded="false" aria-controls="faq-answer-6">
+                            <span class="ai-faq-question__text">What is Retrieval-Augmented Generation (RAG)?</span>
+                            <span class="ai-faq-question__icon" aria-hidden="true"><i class="fas fa-chevron-down"></i></span>
+                        </button>
+                        <div class="ai-faq-answer" id="faq-answer-6">
+                            <p>RAG is a technique that improves AI accuracy by retrieving relevant information from your business documents, knowledge bases, or databases before generating a response. Instead of relying only on the AI model's training data, RAG systems search your actual business information and use that context to provide accurate, up-to-date answers. This is especially useful for customer support, internal knowledge systems, or any application where the AI needs access to specific company information.</p>
+                        </div>
+                    </article>
+                    <!-- FAQ 7 -->
+                    <article class="ai-faq-item">
+                        <button class="ai-faq-question" aria-expanded="false" aria-controls="faq-answer-7">
+                            <span class="ai-faq-question__text">Can AI work with our internal documents and data?</span>
+                            <span class="ai-faq-question__icon" aria-hidden="true"><i class="fas fa-chevron-down"></i></span>
+                        </button>
+                        <div class="ai-faq-answer" id="faq-answer-7">
+                            <p>Yes. We can build AI systems that access and use your internal documents, PDFs, knowledge bases, databases, or other business information. Using RAG techniques, the AI can search through your documents, retrieve relevant information, and generate responses based on your actual business knowledge. We implement proper access controls so the AI respects document permissions and only retrieves information users are authorized to access.</p>
+                        </div>
+                    </article>
+                    <!-- FAQ 8 -->
+                    <article class="ai-faq-item">
+                        <button class="ai-faq-question" aria-expanded="false" aria-controls="faq-answer-8">
+                            <span class="ai-faq-question__text">Can you automate business workflows using AI?</span>
+                            <span class="ai-faq-question__icon" aria-hidden="true"><i class="fas fa-chevron-down"></i></span>
+                        </button>
+                        <div class="ai-faq-answer" id="faq-answer-8">
+                            <p>Yes. We build AI-powered workflow automations that can classify incoming inquiries, extract information from documents, route tasks to the right people, update databases, generate reports, draft responses, and trigger actions in your business systems. These automations are built using platforms like Make, n8n, or Zapier, or through custom API development, and they connect AI capabilities with your existing tools and processes.</p>
+                        </div>
+                    </article>
+                    <!-- FAQ 9 -->
+                    <article class="ai-faq-item">
+                        <button class="ai-faq-question" aria-expanded="false" aria-controls="faq-answer-9">
+                            <span class="ai-faq-question__text">How do you protect API keys and business data?</span>
+                            <span class="ai-faq-question__icon" aria-hidden="true"><i class="fas fa-chevron-down"></i></span>
+                        </button>
+                        <div class="ai-faq-answer" id="faq-answer-9">
+                            <p>Security is a core consideration in every AI integration. API keys and credentials are stored as environment variables or in secure vaults, never exposed in client-side code. All API communication uses HTTPS encryption. We implement server-side API calls, role-based access controls, rate limiting, and proper authentication. We follow data minimization principles—sending only necessary information to AI providers—and implement logging and monitoring for auditing and security review.</p>
+                        </div>
+                    </article>
+                    <!-- FAQ 10 -->
+                    <article class="ai-faq-item">
+                        <button class="ai-faq-question" aria-expanded="false" aria-controls="faq-answer-10">
+                            <span class="ai-faq-question__text">Can you integrate AI into WordPress or Shopify?</span>
+                            <span class="ai-faq-question__icon" aria-hidden="true"><i class="fas fa-chevron-down"></i></span>
+                        </button>
+                        <div class="ai-faq-answer" id="faq-answer-10">
+                            <p>Yes. We can integrate AI features into both WordPress and Shopify stores. For WordPress, this might include AI chatbots, content generation tools, smart search, or automated workflows—implemented through plugins or custom development. For Shopify, we can build AI-powered product recommendations, customer support chatbots, inventory management automation, or personalized marketing. The integration method depends on your specific requirements and technical environment.</p>
+                        </div>
+                    </article>
+                    <!-- FAQ 11 -->
+                    <article class="ai-faq-item">
+                        <button class="ai-faq-question" aria-expanded="false" aria-controls="faq-answer-11">
+                            <span class="ai-faq-question__text">Can you work with our existing software and systems?</span>
+                            <span class="ai-faq-question__icon" aria-hidden="true"><i class="fas fa-chevron-down"></i></span>
+                        </button>
+                        <div class="ai-faq-answer" id="faq-answer-11">
+                            <p>Yes. AI integration is designed to work with your existing technology stack. We connect AI capabilities with your current CRM, ERP, databases, websites, applications, or business tools. The integration typically happens through APIs, webhooks, automation platforms, or custom backend development. During discovery, we analyze your current systems and design an integration approach that fits your technical environment and doesn't require replacing what you already have.</p>
+                        </div>
+                    </article>
+                    <!-- FAQ 12 -->
+                    <article class="ai-faq-item">
+                        <button class="ai-faq-question" aria-expanded="false" aria-controls="faq-answer-12">
+                            <span class="ai-faq-question__text">Do you provide ongoing AI integration support?</span>
+                            <span class="ai-faq-question__icon" aria-hidden="true"><i class="fas fa-chevron-down"></i></span>
+                        </button>
+                        <div class="ai-faq-answer" id="faq-answer-12">
+                            <p>Yes. We offer ongoing support and maintenance for AI integrations including monitoring, optimization, updates, troubleshooting, and improvements. AI systems benefit from continuous refinement as you gather real-world usage data. Support can include prompt optimization, adding new features, adjusting workflows, updating knowledge bases, monitoring API usage and costs, and ensuring the system continues to meet your evolving business needs.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+        SECTION 16: FINAL CTA
+        ============================================================ -->
+        <section id="ai-final-cta" class="ai-final-cta" aria-label="Ready to Bring AI Into Your Business?">
+            <div class="container">
+                <div class="ai-final-cta__content">
+                    <span class="ai-eyebrow">Get Started</span>
+                    <h2 class="ai-final-cta__title">Ready to Bring AI Into Your Business?</h2>
+                    <p class="ai-final-cta__desc">Let's identify where AI can make a meaningful difference in your business and build an integration that works with your existing systems.</p>
+                    <div class="ai-final-cta__actions">
+                        <a href="contact.html" class="ai-btn ai-btn--primary ai-btn--large">
+                            Start Your AI Project <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://wa.me/923477300226?text=Hello%20XoHub%20Solutions%2C%20I%27m%20interested%20in%20your%20AI%20integration%20services." class="ai-btn ai-btn--secondary ai-btn--large" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-whatsapp" aria-hidden="true"></i> Contact XOHUB Solutions
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============================================================
+    FOOTER
+    ============================================================ -->
+    <footer class="footer" role="contentinfo" aria-label="Site footer">
+        <div class="footer__wave">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z" opacity=".25" class="footer__wave-path"></path>
+                <path d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z" opacity=".5" class="footer__wave-path"></path>
+                <path d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z" class="footer__wave-path"></path>
+            </svg>
+        </div>
+
+        <div class="container footer__inner">
+            <!-- ====== TOP FOOTER ====== -->
+            <div class="footer__top">
+                <!-- Column 1: Brand Area -->
+                <div class="footer__column footer__column--brand">
+                    <a href="index.html" class="footer__logo" aria-label="XoHub Solutions Home">
+                        <img src="assets/public/images/XoHub_Solutions_Logo.jpeg" alt="XoHub Solutions Logo" class="footer__logo-image" width="150" height="150" loading="lazy" />
+                    </a>
+                    <p class="footer__description">
+                        XoHub Solutions is a modern software company specializing in scalable web applications, enterprise software, AI-powered solutions, cloud technologies, and digital transformation.
+                    </p>
+                </div>
+
+                <!-- Column 2: Company -->
+                <div class="footer__column">
+                    <h4 class="footer__column-title">Company</h4>
+                    <ul class="footer__links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="about.html">Our Team</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Services -->
+                <div class="footer__column">
+                    <h4 class="footer__column-title">Services</h4>
+                    <ul class="footer__links">
+                        <li><a href="services.html">Web Development</a></li>
+                        <li><a href="services.html">Custom Software</a></li>
+                        <li><a href="services.html">UI/UX Design</a></li>
+                        <li><a href="ecommerce-solutions.html">E-Commerce Solutions</a></li>
+                        <li><a href="services.html">Cloud Solutions</a></li>
+                        <li><a href="ai-integration.html">AI Integration</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Products -->
+                <div class="footer__column XoHubSolutions-HideMenuItem">
+                    <h4 class="footer__column-title">Products</h4>
+                    <ul class="footer__links">
+                        <li><a href="services.html">Business Management System</a></li>
+                        <li><a href="services.html">CRM Platform</a></li>
+                        <li><a href="services.html">HR Management</a></li>
+                        <li><a href="services.html">E-Commerce Platform</a></li>
+                        <li><a href="services.html">AI Business Assistant</a></li>
+                        <li><a href="services.html">Custom Enterprise Software</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 5: Resources -->
+                <div class="footer__column">
+                    <h4 class="footer__column-title">Resources</h4>
+                    <ul class="footer__links">
+                        <li class="XoHubSolutions-HideMenuItem"><a href="Case_Studies.html">Case Studies</a></li>
+                        <li class="XoHubSolutions-HideMenuItem"><a href="documentation.html">Documentation</a></li>
+                        <li class="XoHubSolutions-HideMenuItem"><a href="contact.html">FAQs</a></li>
+                        <li class="XoHubSolutions-HideMenuItem"><a href="contact.html">Support Center</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms-conditions.html">Terms &amp; Conditions</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 6: Contact & Social -->
+                <div class="footer__column footer__column--contact">
+                    <h4 class="footer__column-title">Contact</h4>
+                    <ul class="footer__contact-list">
+                        <li>
+                            <span class="contact-icon"><i class="fas fa-map-marker-alt" aria-hidden="true"></i></span>
+                            <span>Rabbani Heights, Nasir Bagh Road, Peshawar, Pakistan</span>
+                        </li>
+                        <li>
+                            <span class="contact-icon"><i class="fas fa-envelope" aria-hidden="true"></i></span>
+                            <a href="mailto:info@xohubsolutions.com">info@xohubsolutions.com</a>
+                        </li>
+                        <li>
+                            <span class="contact-icon"><i class="fas fa-phone" aria-hidden="true"></i></span>
+                            <a href="tel:+923477300226">+92 347 7300226</a>
+                        </li>
+                        <li>
+                            <span class="contact-icon"><i class="fas fa-clock" aria-hidden="true"></i></span>
+                            <span>Mon &ndash; Fri, 9:00 AM &ndash; 6:00 PM</span>
+                        </li>
+                    </ul>
+                    <!-- Social Icons -->
+                    <div class="footer__social">
+                        <a href="https://www.facebook.com/xohubsolutions" aria-label="Facebook" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/xohubsolutions" aria-label="Instagram" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/in/xohubsolutions" aria-label="LinkedIn" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.youtube.com/c/XohubSolutions" aria-label="YouTube" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ====== NEWSLETTER & TRUST BADGES ====== -->
+            <div class="footer__newsletter">
+                <div class="newsletter__content">
+                    <div class="newsletter__header">
+                        <span class="newsletter__icon"><i class="fas fa-envelope" aria-hidden="true"></i></span>
+                        <div>
+                            <h4 class="newsletter__title">Stay Updated</h4>
+                            <p class="newsletter__description">
+                                Subscribe to receive the latest technology insights, product updates, development tips, and company news.
+                            </p>
+                        </div>
+                    </div>
+                    <form class="newsletter__form" id="newsletter-form" novalidate>
+                        <div class="newsletter__input-group">
+                            <input type="email" class="newsletter__input" id="newsletter-email" placeholder="Enter your email address" aria-label="Email address for newsletter" required />
+                            <button type="submit" class="newsletter__button">
+                                Subscribe
+                                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                        <div class="newsletter__error" id="newsletter-error" role="alert" aria-live="polite"></div>
+                        <div class="newsletter__success" id="newsletter-success" role="alert" aria-live="polite">
+                            Thank you for subscribing!
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Trust Badges -->
+                <div class="footer__trust-badges">
+                    <div class="trust-badge">
+                        <span class="trust-badge__icon"><i class="fas fa-shield-alt" aria-hidden="true"></i></span>
+                        <span class="trust-badge__text">Secure Integration</span>
+                    </div>
+                    <div class="trust-badge">
+                        <span class="trust-badge__icon"><i class="fas fa-cogs" aria-hidden="true"></i></span>
+                        <span class="trust-badge__text">Custom Solutions</span>
+                    </div>
+                    <div class="trust-badge">
+                        <span class="trust-badge__icon"><i class="fas fa-code" aria-hidden="true"></i></span>
+                        <span class="trust-badge__text">Expert Development</span>
+                    </div>
+                    <div class="trust-badge">
+                        <span class="trust-badge__icon"><i class="fas fa-headset" aria-hidden="true"></i></span>
+                        <span class="trust-badge__text">Ongoing Support</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ====== BOTTOM FOOTER ====== -->
+        <div class="footer__bottom">
+            <div class="container footer__bottom-inner">
+                <div class="footer__copyright">
+                    <p>&copy; 2026 XoHub Solutions. All Rights Reserved.</p>
+                </div>
+                <div class="footer__credit">
+                    <p>Designed &amp; Developed with <span class="credit-heart"><i class="fas fa-heart"></i></span> by XoHub Solutions</p>
+                </div>
+                <div class="footer__bottom-links">
+                    <a href="privacy-policy.html">Privacy</a>
+                    <span class="footer__bottom-divider">|</span>
+                    <a href="terms-conditions.html">Terms</a>
+                    <span class="footer__bottom-divider">|</span>
+                    <a href="cookie-policy.html">Cookies</a>
+                    <span class="footer__bottom-divider">|</span>
+                    <a href="sitemap.html">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ====== WHATSAPP FLOATING BUTTON ====== -->
+    <a href="https://wa.me/923477300226?text=Hello%20XoHub%20Solutions%2C%20I%27m%20interested%20in%20your%20AI%20integration%20services." target="_blank" rel="noopener noreferrer" id="whatsapp-float" class="whatsapp-float" aria-label="Contact XoHub Solutions on WhatsApp">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+        <span class="whatsapp-tooltip">Chat with us on WhatsApp</span>
+    </a>
+
+    <!-- ====== BACK TO TOP BUTTON ====== -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <!-- ============================================================
+    JAVASCRIPT
+    ============================================================ -->
+    <script src="assets/js/counter-fix.js" defer></script>
+    <script src="assets/js/main.js" defer></script>
+
+    <!-- FAQ Accordion Functionality -->
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const faqItems = document.querySelectorAll('.ai-faq-item');
+
+        faqItems.forEach(item => {
+            const question = item.querySelector('.ai-faq-question');
+            const answer = item.querySelector('.ai-faq-answer');
+            const icon = question.querySelector('.ai-faq-question__icon');
+
+            question.addEventListener('click', () => {
+                const isExpanded = question.getAttribute('aria-expanded') === 'true';
+
+                // Close all other FAQ items
+                faqItems.forEach(otherItem => {
+                    if (otherItem !== item) {
+                        const otherQuestion = otherItem.querySelector('.ai-faq-question');
+                        const otherAnswer = otherItem.querySelector('.ai-faq-answer');
+                        otherQuestion.setAttribute('aria-expanded', 'false');
+                        otherAnswer.style.maxHeight = null;
+                        otherAnswer.style.opacity = '0';
+                    }
+                });
+
+                // Toggle current item
+                if (isExpanded) {
+                    question.setAttribute('aria-expanded', 'false');
+                    answer.style.maxHeight = null;
+                    answer.style.opacity = '0';
+                } else {
+                    question.setAttribute('aria-expanded', 'true');
+                    answer.style.maxHeight = answer.scrollHeight + 'px';
+                    answer.style.opacity = '1';
+                }
+            });
+        });
+    });
+    </script>
+
+</body>
+</html>
