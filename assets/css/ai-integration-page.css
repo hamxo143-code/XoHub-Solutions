@@ -10,8 +10,8 @@ Prefix: ai-
 */
 
 :root {
-    --ai-green: #6EDC5F;
-    --ai-purple: #7A4DFF;
+    --ai-green: #81c752;
+    --ai-purple: #7c50cc;
     --ai-dark: #0B1020;
     --ai-dark-light: #1a2332;
     --ai-gray: #64748b;
@@ -29,7 +29,7 @@ Prefix: ai-
     display: flex;
     align-items: center;
     background: linear-gradient(135deg, var(--ai-dark) 0%, #1a1a2e 50%, var(--ai-dark-light) 100%);
-    padding: 120px 0 80px;
+    padding: 160px 0 80px;
     overflow: hidden;
 }
 
@@ -122,7 +122,7 @@ Prefix: ai-
 
 /* Title */
 .ai-hero__title {
-    font-size: 56px;
+    font-size: 50px;
     font-weight: 700;
     line-height: 1.1;
     color: var(--ai-white);
