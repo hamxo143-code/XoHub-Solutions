@@ -1,0 +1,1952 @@
+/* ===================================
+   Business Automation Page Styles
+   Prefix: ba-
+   =================================== */
+
+/* Hero Section */
+.ba-hero {
+    padding: 100px 0;
+    background: linear-gradient(135deg, #0B1020 0%, #1a1f3a 100%);
+    color: #ffffff;
+    position: relative;
+    overflow: hidden;
+}
+
+.ba-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        radial-gradient(circle at 20% 50%, rgba(129, 199, 82, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 50%, rgba(124, 80, 204, 0.1) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+.ba-hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.ba-hero-text {
+    max-width: 600px;
+}
+
+.ba-eyebrow {
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #81c752;
+    margin-bottom: 20px;
+    padding: 8px 16px;
+    background: rgba(129, 199, 82, 0.1);
+    border-radius: 20px;
+}
+
+.ba-hero-title {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 24px;
+    color: #ffffff;
+}
+
+.ba-hero-description {
+    font-size: 18px;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 32px;
+}
+
+.ba-hero-cta {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+/* Workflow Diagram */
+.ba-workflow-diagram {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.ba-workflow-node {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+}
+
+.ba-workflow-node:hover {
+    background: rgba(255, 255, 255, 0.12);
+    border-color: #81c752;
+    transform: translateX(5px);
+}
+
+.ba-node-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.ba-node-trigger .ba-node-icon {
+    background: linear-gradient(135deg, #81c752, #6ba843);
+    color: #ffffff;
+}
+
+.ba-node-process .ba-node-icon {
+    background: linear-gradient(135deg, #7c50cc, #6540a8);
+    color: #ffffff;
+}
+
+.ba-node-condition .ba-node-icon {
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    color: #ffffff;
+}
+
+.ba-node-automation .ba-node-icon {
+    background: linear-gradient(135deg, #f59e0b, #d97706);
+    color: #ffffff;
+}
+
+.ba-node-apps .ba-node-icon {
+    background: linear-gradient(135deg, #10b981, #059669);
+    color: #ffffff;
+}
+
+.ba-node-result .ba-node-icon {
+    background: linear-gradient(135deg, #81c752, #6ba843);
+    color: #ffffff;
+}
+
+.ba-node-label {
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.ba-workflow-arrow {
+    text-align: center;
+    color: #81c752;
+    font-size: 24px;
+    opacity: 0.6;
+}
+
+/* Introduction Section */
+.ba-introduction {
+    padding: 100px 0;
+    background: #ffffff;
+}
+
+.ba-intro-content h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #0B1020;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.ba-intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+}
+
+.ba-intro-text {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #4a5568;
+}
+
+.ba-intro-text p {
+    margin-bottom: 20px;
+}
+
+.ba-benefit-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+.ba-benefit-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+    color: #2d3748;
+    padding: 12px 16px;
+    background: #f7fafc;
+    border-radius: 8px;
+    border-left: 3px solid #81c752;
+}
+
+.ba-benefit-list i {
+    color: #81c752;
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+/* Services Section */
+.ba-services {
+    padding: 100px 0;
+    background: linear-gradient(to bottom, #f7fafc, #ffffff);
+}
+
+.ba-services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 60px;
+}
+
+.ba-service-card {
+    padding: 40px 30px;
+    background: #ffffff;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.ba-service-card:hover {
+    border-color: #81c752;
+    box-shadow: 0 10px 30px rgba(129, 199, 82, 0.15);
+    transform: translateY(-5px);
+}
+
+.ba-service-icon {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #81c752, #6ba843);
+    color: #ffffff;
+    border-radius: 12px;
+    font-size: 28px;
+    margin-bottom: 24px;
+}
+
+.ba-service-card h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0B1020;
+    margin-bottom: 16px;
+}
+
+.ba-service-card p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #4a5568;
+}
+
+/* Platforms Section */
+.ba-platforms {
+    padding: 100px 0;
+    background: #ffffff;
+}
+
+.ba-platforms-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 60px;
+}
+
+.ba-platform-card {
+    padding: 40px 30px;
+    background: #f7fafc;
+    border-radius: 16px;
+    border: 2px solid #e2e8f0;
+    transition: all 0.3s ease;
+}
+
+.ba-platform-card:hover {
+    border-color: #7c50cc;
+    box-shadow: 0 10px 30px rgba(124, 80, 204, 0.15);
+    transform: translateY(-5px);
+}
+
+.ba-platform-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.ba-platform-icon {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #7c50cc, #6540a8);
+    color: #ffffff;
+    border-radius: 10px;
+    font-size: 24px;
+}
+
+.ba-platform-card h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0B1020;
+}
+
+.ba-platform-description {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #4a5568;
+    margin-bottom: 24px;
+}
+
+.ba-platform-features {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.ba-platform-features li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+    color: #2d3748;
+    margin-bottom: 12px;
+}
+
+.ba-platform-features i {
+    color: #81c752;
+    font-size: 14px;
+}
+
+.ba-platform-selection {
+    margin-top: 60px;
+    padding: 40px;
+    background: linear-gradient(135deg, #81c752, #6ba843);
+    border-radius: 16px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.ba-platform-selection h3 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    color: #ffffff;
+}
+
+.ba-platform-selection p {
+    font-size: 17px;
+    line-height: 1.7;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Workflow Automation Section */
+.ba-workflow-automation {
+    padding: 100px 0;
+    background: linear-gradient(to bottom, #f7fafc, #ffffff);
+}
+
+.ba-workflow-example {
+    margin-top: 60px;
+}
+
+.ba-workflow-visual {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 60px 40px;
+    background: linear-gradient(135deg, #0B1020, #1a1f3a);
+    border-radius: 20px;
+    overflow-x: auto;
+}
+
+.ba-workflow-step {
+    min-width: 180px;
+    text-align: center;
+    position: relative;
+}
+
+.ba-step-number {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #81c752;
+    color: #ffffff;
+    border-radius: 50%;
+    font-weight: 700;
+    font-size: 14px;
+    margin: 0 auto 16px;
+}
+
+.ba-step-icon {
+    width: 70px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.1);
+    color: #81c752;
+    border-radius: 12px;
+    font-size: 28px;
+    margin: 0 auto 16px;
+    border: 2px solid rgba(129, 199, 82, 0.3);
+}
+
+.ba-workflow-step h4 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+.ba-workflow-step p {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 1.5;
+}
+
+.ba-workflow-connector {
+    color: #81c752;
+    font-size: 32px;
+    flex-shrink: 0;
+    opacity: 0.6;
+}
+
+.ba-workflow-capabilities {
+    margin-top: 60px;
+}
+
+.ba-capability-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.ba-capability-item {
+    text-align: center;
+    padding: 30px 20px;
+    background: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+.ba-capability-item i {
+    font-size: 36px;
+    color: #7c50cc;
+    margin-bottom: 16px;
+}
+
+.ba-capability-item h4 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0B1020;
+    margin-bottom: 12px;
+}
+
+.ba-capability-item p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #4a5568;
+}
+
+/* CRM Automation Section */
+.ba-crm-automation {
+    padding: 100px 0;
+    background: #ffffff;
+}
+
+.ba-crm-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+}
+
+.ba-crm-text h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #0B1020;
+    margin-bottom: 24px;
+}
+
+.ba-crm-text > p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #4a5568;
+    margin-bottom: 40px;
+}
+
+.ba-crm-integrations {
+    margin-bottom: 40px;
+}
+
+.ba-crm-integrations h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0B1020;
+    margin-bottom: 20px;
+}
+
+.ba-integration-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.ba-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    background: #f7fafc;
+    color: #2d3748;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    border: 1px solid #e2e8f0;
+}
+
+.ba-tag i {
+    color: #81c752;
+    font-size: 12px;
+}
+
+.ba-crm-features h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0B1020;
+    margin-bottom: 20px;
+}
+
+.ba-feature-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.ba-feature-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #4a5568;
+    margin-bottom: 16px;
+}
+
+.ba-feature-list i {
+    color: #81c752;
+    font-size: 18px;
+    margin-top: 4px;
+    flex-shrink: 0;
+}
+
+.ba-feature-list strong {
+    color: #2d3748;
+}
+
+.ba-crm-visual {
+    position: sticky;
+    top: 100px;
+}
+
+.ba-crm-flow-card {
+    padding: 40px;
+    background: linear-gradient(135deg, #7c50cc, #6540a8);
+    border-radius: 20px;
+    color: #ffffff;
+}
+
+.ba-flow-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+.ba-flow-header i {
+    font-size: 36px;
+}
+
+.ba-flow-header h4 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.ba-flow-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.ba-flow-item {
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    border-left: 4px solid #81c752;
+}
+
+.ba-flow-label {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #81c752;
+    margin-bottom: 8px;
+}
+
+.ba-flow-item p {
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.95);
+    margin: 0;
+}
+
+/* Marketing Automation Section */
+.ba-marketing-automation {
+    padding: 100px 0;
+    background: linear-gradient(to bottom, #f7fafc, #ffffff);
+}
+
+.ba-marketing-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 60px;
+}
+
+.ba-marketing-card {
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    transition: all 0.3s ease;
+}
+
+.ba-marketing-card:hover {
+    border-color: #7c50cc;
+    box-shadow: 0 10px 30px rgba(124, 80, 204, 0.15);
+    transform: translateY(-5px);
+}
+
+.ba-marketing-icon {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #7c50cc, #6540a8);
+    color: #ffffff;
+    border-radius: 10px;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.ba-marketing-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0B1020;
+    margin-bottom: 12px;
+}
+
+.ba-marketing-card p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #4a5568;
+}
+
+/* E-commerce Automation Section */
+.ba-ecommerce-automation {
+    padding: 100px 0;
+    background: #ffffff;
+}
+
+.ba-ecommerce-integrations {
+    margin-bottom: 60px;
+}
+
+.ba-ecommerce-integrations h3 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #0B1020;
+    margin-bottom: 32px;
+    text-align: center;
+}
+
+.ba-integration-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+}
+
+.ba-integration-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 24px;
+    background: #f7fafc;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    transition: all 0.3s ease;
+}
+
+.ba-integration-item:hover {
+    border-color: #81c752;
+    transform: translateY(-3px);
+}
+
+.ba-integration-item i {
+    font-size: 36px;
+    color: #7c50cc;
+}
+
+.ba-integration-item span {
+    font-size: 14px;
+    font-weight: 600;
+    color: #2d3748;
+    text-align: center;
+}
+
+.ba-ecommerce-features h3 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #0B1020;
+    margin-bottom: 32px;
+    text-align: center;
+}
+
+.ba-feature-columns {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.ba-feature-column {
+    padding: 30px;
+    background: #f7fafc;
+    border-radius: 12px;
+    border-left: 4px solid #81c752;
+}
+
+.ba-feature-column h4 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 20px;
+    font-weight: 700;
+    color: #0B1020;
+    margin-bottom: 20px;
+}
+
+.ba-feature-column h4 i {
+    color: #7c50cc;
+    font-size: 24px;
+}
+
+.ba-feature-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.ba-feature-column ul li {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #4a5568;
+    margin-bottom: 10px;
+    padding-left: 20px;
+    position: relative;
+}
+
+.ba-feature-column ul li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: #81c752;
+    font-weight: 700;
+}
+
+/* AI Automation Section */
+.ba-ai-automation {
+    padding: 100px 0;
+    background: linear-gradient(135deg, #0B1020, #1a1f3a);
+    color: #ffffff;
+}
+
+.ba-ai-automation .section-header h2 {
+    color: #ffffff;
+}
+
+.ba-ai-automation .section-header p {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.ba-ai-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 60px;
+}
+
+.ba-ai-card {
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+}
+
+.ba-ai-card:hover {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: #81c752;
+    transform: translateY(-5px);
+}
+
+.ba-ai-icon {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #81c752, #6ba843);
+    color: #ffffff;
+    border-radius: 10px;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.ba-ai-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 12px;
+}
+
+.ba-ai-card p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.ba-ai-technologies {
+    margin-top: 60px;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: center;
+}
+
+.ba-ai-technologies h3 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 24px;
+}
+
+.ba-tech-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+.ba-tech-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 20px;
+    background: rgba(129, 199, 82, 0.2);
+    color: #ffffff;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    border: 1px solid rgba(129, 199, 82, 0.3);
+}
+
+.ba-tech-tag i {
+    color: #81c752;
+}
+
+.ba-ai-note {
+    font-size: 14px;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.7);
+    font-style: italic;
+}
+
+/* API Integrations Section */
+.ba-api-integrations {
+    padding: 100px 0;
+    background: #ffffff;
+}
+
+.ba-api-capabilities {
+    margin-bottom: 60px;
+}
+
+.ba-api-capabilities h3 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #0B1020;
+    margin-bottom: 32px;
+    text-align: center;
+}
+
+.ba-capability-grid-two {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.ba-capability-card {
+    padding: 30px;
+    background: #f7fafc;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    transition: all 0.3s ease;
+}
+
+.ba-capability-card:hover {
+    border-color: #7c50cc;
+    box-shadow: 0 8px 24px rgba(124, 80, 204, 0.15);
+    transform: translateY(-3px);
+}
+
+.ba-capability-card i {
+    font-size: 32px;
+    color: #7c50cc;
+    margin-bottom: 16px;
+}
+
+.ba-capability-card h4 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0B1020;
+    margin-bottom: 12px;
+}
+
+.ba-capability-card p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #4a5568;
+}
+
+.ba-api-platforms h3 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #0B1020;
+    margin-bottom: 32px;
+    text-align: center;
+}
+
+.ba-platform-tags {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+}
+
+.ba-platform-tag {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 20px;
+    background: #ffffff;
+    border-radius: 10px;
+    border: 2px solid #e2e8f0;
+    font-size: 15px;
+    font-weight: 600;
+    color: #2d3748;
+    transition: all 0.3s ease;
+}
+
+.ba-platform-tag:hover {
+    border-color: #81c752;
+    transform: translateY(-2px);
+}
+
+.ba-platform-tag i {
+    font-size: 24px;
+    color: #7c50cc;
+}
+
+/* Industries Section */
+.ba-industries {
+    padding: 100px 0;
+    background: linear-gradient(to bottom, #f7fafc, #ffffff);
+}
+
+.ba-industries-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 60px;
+}
+
+.ba-industry-card {
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    transition: all 0.3s ease;
+}
+
+.ba-industry-card:hover {
+    border-color: #81c752;
+    box-shadow: 0 10px 30px rgba(129, 199, 82, 0.15);
+    transform: translateY(-5px);
+}
+
+.ba-industry-icon {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #81c752, #6ba843);
+    color: #ffffff;
+    border-radius: 10px;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.ba-industry-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0B1020;
+    margin-bottom: 12px;
+}
+
+.ba-industry-card p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #4a5568;
+}
+
+/* Security Section */
+.ba-security {
+    padding: 100px 0;
+    background: #ffffff;
+}
+
+.ba-security-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+    margin-top: 60px;
+}
+
+.ba-security-section h3 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 22px;
+    font-weight: 700;
+    color: #0B1020;
+    margin-bottom: 24px;
+}
+
+.ba-security-section h3 i {
+    color: #81c752;
+    font-size: 28px;
+}
+
+.ba-security-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.ba-security-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 15px;
+    line-height: 1.7;
+    color: #4a5568;
+    margin-bottom: 14px;
+}
+
+.ba-security-list i {
+    color: #81c752;
+    font-size: 16px;
+    margin-top: 4px;
+    flex-shrink: 0;
+}
+
+/* Process Section */
+.ba-process {
+    padding: 100px 0;
+    background: linear-gradient(to bottom, #f7fafc, #ffffff);
+}
+
+.ba-process-steps {
+    margin-top: 60px;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.ba-process-step {
+    display: flex;
+    gap: 32px;
+    margin-bottom: 50px;
+    position: relative;
+}
+
+.ba-process-step::before {
+    content: '';
+    position: absolute;
+    left: 24px;
+    top: 60px;
+    bottom: -50px;
+    width: 2px;
+    background: linear-gradient(to bottom, #81c752, transparent);
+}
+
+.ba-process-step:last-child::before {
+    display: none;
+}
+
+.ba-process-number {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #81c752, #6ba843);
+    color: #ffffff;
+    border-radius: 12px;
+    font-size: 20px;
+    font-weight: 700;
+    flex-shrink: 0;
+    position: relative;
+    z-index: 1;
+}
+
+.ba-process-content {
+    flex: 1;
+}
+
+.ba-process-content h3 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #0B1020;
+    margin-bottom: 12px;
+}
+
+.ba-process-content p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #4a5568;
+}
+
+/* Technology Section */
+.ba-technology {
+    padding: 100px 0;
+    background: #ffffff;
+}
+
+.ba-tech-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    margin-top: 60px;
+}
+
+.ba-tech-category h3 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 22px;
+    font-weight: 700;
+    color: #0B1020;
+    margin-bottom: 24px;
+}
+
+.ba-tech-category h3 i {
+    color: #7c50cc;
+    font-size: 28px;
+}
+
+.ba-tech-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.ba-tech-item {
+    padding: 10px 16px;
+    background: #f7fafc;
+    color: #2d3748;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    border: 1px solid #e2e8f0;
+    transition: all 0.3s ease;
+}
+
+.ba-tech-item:hover {
+    border-color: #7c50cc;
+    background: #ffffff;
+}
+
+/* Examples Section */
+.ba-examples {
+    padding: 100px 0;
+    background: linear-gradient(to bottom, #f7fafc, #ffffff);
+}
+
+.ba-examples-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+    margin-top: 60px;
+}
+
+.ba-example-card {
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    transition: all 0.3s ease;
+}
+
+.ba-example-card:hover {
+    border-color: #7c50cc;
+    box-shadow: 0 10px 30px rgba(124, 80, 204, 0.15);
+    transform: translateY(-5px);
+}
+
+.ba-example-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.ba-example-header i {
+    font-size: 32px;
+    color: #7c50cc;
+}
+
+.ba-example-header h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0B1020;
+}
+
+.ba-example-card p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #4a5568;
+}
+
+/* Engagement Section */
+.ba-engagement {
+    padding: 100px 0;
+    background: #ffffff;
+}
+
+.ba-engagement-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.ba-engagement-text h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #0B1020;
+    margin-bottom: 24px;
+}
+
+.ba-engagement-text > p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #4a5568;
+    margin-bottom: 40px;
+}
+
+.ba-engagement-factors {
+    margin-bottom: 40px;
+}
+
+.ba-engagement-factors h3 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #0B1020;
+    margin-bottom: 24px;
+}
+
+.ba-factors-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.ba-factors-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #4a5568;
+    margin-bottom: 16px;
+}
+
+.ba-factors-list i {
+    color: #81c752;
+    font-size: 18px;
+    margin-top: 4px;
+    flex-shrink: 0;
+}
+
+.ba-factors-list strong {
+    color: #2d3748;
+}
+
+.ba-engagement-approach {
+    margin-bottom: 40px;
+}
+
+.ba-engagement-approach h3 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #0B1020;
+    margin-bottom: 16px;
+}
+
+.ba-engagement-approach p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #4a5568;
+    margin-bottom: 16px;
+}
+
+.ba-engagement-cta {
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* FAQ Section */
+.ba-faq {
+    padding: 100px 0;
+    background: linear-gradient(to bottom, #f7fafc, #ffffff);
+}
+
+.ba-faq-container {
+    max-width: 900px;
+    margin: 60px auto 0;
+}
+
+.ba-faq-item {
+    margin-bottom: 16px;
+    background: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.ba-faq-item.active {
+    border-color: #81c752;
+    box-shadow: 0 4px 16px rgba(129, 199, 82, 0.1);
+}
+
+.ba-faq-question {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 28px;
+    background: transparent;
+    border: none;
+    font-size: 18px;
+    font-weight: 700;
+    color: #0B1020;
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.ba-faq-question:hover {
+    color: #81c752;
+}
+
+.ba-faq-question i {
+    color: #81c752;
+    font-size: 16px;
+    transition: transform 0.3s ease;
+    flex-shrink: 0;
+    margin-left: 16px;
+}
+
+.ba-faq-item.active .ba-faq-question i {
+    transform: rotate(180deg);
+}
+
+.ba-faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+}
+
+.ba-faq-answer p {
+    padding: 0 28px 24px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #4a5568;
+}
+
+/* Final CTA Section */
+.ba-final-cta {
+    padding: 100px 0;
+    background: linear-gradient(135deg, #0B1020, #1a1f3a);
+    color: #ffffff;
+    text-align: center;
+}
+
+.ba-final-cta-content h2 {
+    font-size: 48px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 24px;
+}
+
+.ba-final-cta-content p {
+    font-size: 20px;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.85);
+    max-width: 800px;
+    margin: 0 auto 40px;
+}
+
+.ba-final-cta-buttons {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Section Header (Global) */
+.section-header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.section-header h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #0B1020;
+    margin-bottom: 16px;
+}
+
+.section-header p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #4a5568;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Breadcrumb */
+.breadcrumb-section {
+    padding: 20px 0;
+    background: #f7fafc;
+}
+
+.breadcrumb {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.breadcrumb-item {
+    font-size: 14px;
+    color: #4a5568;
+}
+
+.breadcrumb-item a {
+    color: #7c50cc;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.breadcrumb-item a:hover {
+    color: #81c752;
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+    content: '/';
+    padding: 0 10px;
+    color: #cbd5e0;
+}
+
+.breadcrumb-item.active {
+    color: #2d3748;
+    font-weight: 600;
+}
+
+/* Responsive Styles */
+@media (max-width: 1280px) {
+    .ba-hero-title {
+        font-size: 42px;
+    }
+
+    .ba-intro-content h2,
+    .ba-crm-text h2,
+    .ba-engagement-text h2,
+    .section-header h2 {
+        font-size: 38px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .ba-hero-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .ba-hero-title {
+        font-size: 38px;
+    }
+
+    .ba-workflow-diagram {
+        padding: 30px;
+    }
+
+    .ba-intro-grid,
+    .ba-crm-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .ba-crm-visual {
+        position: static;
+    }
+
+    .ba-workflow-visual {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .ba-workflow-connector {
+        transform: rotate(90deg);
+    }
+
+    .ba-process-step {
+        gap: 24px;
+    }
+
+    .ba-final-cta-content h2 {
+        font-size: 42px;
+    }
+}
+
+@media (max-width: 768px) {
+    .ba-hero {
+        padding: 60px 0;
+    }
+
+    .ba-hero-title {
+        font-size: 32px;
+    }
+
+    .ba-hero-description {
+        font-size: 16px;
+    }
+
+    .ba-hero-cta {
+        flex-direction: column;
+    }
+
+    .ba-hero-cta .btn {
+        width: 100%;
+    }
+
+    .ba-workflow-diagram {
+        padding: 20px;
+    }
+
+    .ba-workflow-node {
+        padding: 16px;
+    }
+
+    .ba-node-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+    }
+
+    .ba-node-label {
+        font-size: 14px;
+    }
+
+    .ba-introduction,
+    .ba-services,
+    .ba-platforms,
+    .ba-workflow-automation,
+    .ba-crm-automation,
+    .ba-marketing-automation,
+    .ba-ecommerce-automation,
+    .ba-ai-automation,
+    .ba-api-integrations,
+    .ba-industries,
+    .ba-security,
+    .ba-process,
+    .ba-technology,
+    .ba-examples,
+    .ba-engagement,
+    .ba-faq,
+    .ba-final-cta {
+        padding: 60px 0;
+    }
+
+    .section-header h2,
+    .ba-intro-content h2,
+    .ba-crm-text h2,
+    .ba-engagement-text h2 {
+        font-size: 32px;
+    }
+
+    .ba-services-grid,
+    .ba-platforms-grid,
+    .ba-marketing-grid,
+    .ba-industries-grid,
+    .ba-examples-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ba-workflow-visual {
+        padding: 30px 20px;
+    }
+
+    .ba-workflow-step {
+        min-width: auto;
+    }
+
+    .ba-process-step {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .ba-process-step::before {
+        left: 24px;
+        top: 50px;
+    }
+
+    .ba-final-cta-content h2 {
+        font-size: 32px;
+    }
+
+    .ba-final-cta-content p {
+        font-size: 18px;
+    }
+
+    .ba-final-cta-buttons {
+        flex-direction: column;
+    }
+
+    .ba-final-cta-buttons .btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 640px) {
+    .ba-hero-title {
+        font-size: 28px;
+    }
+
+    .section-header h2 {
+        font-size: 28px;
+    }
+
+    .ba-eyebrow {
+        font-size: 12px;
+    }
+
+    .ba-service-card,
+    .ba-platform-card,
+    .ba-marketing-card,
+    .ba-industry-card,
+    .ba-example-card {
+        padding: 24px 20px;
+    }
+
+    .ba-service-icon,
+    .ba-marketing-icon,
+    .ba-industry-icon,
+    .ba-ai-icon {
+        width: 45px;
+        height: 45px;
+        font-size: 20px;
+    }
+
+    .ba-platform-selection,
+    .ba-ai-technologies {
+        padding: 30px 20px;
+    }
+
+    .ba-crm-flow-card {
+        padding: 30px 20px;
+    }
+
+    .ba-integration-grid {
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    }
+
+    .ba-feature-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .ba-faq-question {
+        padding: 20px;
+        font-size: 16px;
+    }
+
+    .ba-faq-answer p {
+        padding: 0 20px 20px;
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 420px) {
+    .ba-hero {
+        padding: 40px 0;
+    }
+
+    .ba-hero-title {
+        font-size: 24px;
+    }
+
+    .ba-hero-description {
+        font-size: 15px;
+    }
+
+    .section-header h2 {
+        font-size: 24px;
+    }
+
+    .section-header p {
+        font-size: 16px;
+    }
+
+    .ba-workflow-diagram {
+        padding: 16px;
+        gap: 16px;
+    }
+
+    .ba-platform-tags {
+        grid-template-columns: 1fr;
+    }
+
+    .ba-final-cta-content h2 {
+        font-size: 26px;
+    }
+
+    .ba-final-cta-content p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 320px) {
+    .ba-hero-title {
+        font-size: 22px;
+    }
+
+    .section-header h2 {
+        font-size: 22px;
+    }
+
+    .ba-service-card h3,
+    .ba-marketing-card h3,
+    .ba-industry-card h3 {
+        font-size: 18px;
+    }
+
+    .ba-integration-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Button Styles */
+.ba-hero-cta .btn,
+.ba-engagement-cta .btn,
+.ba-final-cta-buttons .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px 32px;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: 2px solid transparent;
+    white-space: nowrap;
+}
+
+.ba-hero-cta .btn-primary,
+.ba-engagement-cta .btn-primary,
+.ba-final-cta-buttons .btn-primary {
+    background: linear-gradient(135deg, #81c752, #6ba843);
+    color: #ffffff;
+    border-color: #81c752;
+}
+
+.ba-hero-cta .btn-primary:hover,
+.ba-engagement-cta .btn-primary:hover,
+.ba-final-cta-buttons .btn-primary:hover {
+    background: linear-gradient(135deg, #6ba843, #5a8f36);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(129, 199, 82, 0.3);
+}
+
+.ba-hero-cta .btn-secondary,
+.ba-final-cta-buttons .btn-secondary {
+    background: transparent;
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.ba-hero-cta .btn-secondary:hover,
+.ba-final-cta-buttons .btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.5);
+    transform: translateY(-2px);
+}
+
+.ba-hero-cta .btn-large,
+.ba-engagement-cta .btn-large,
+.ba-final-cta-buttons .btn-large {
+    padding: 18px 36px;
+    font-size: 17px;
+}
+
+/* Responsive button styles */
+@media (max-width: 640px) {
+    .ba-hero-cta,
+    .ba-final-cta-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .ba-hero-cta .btn,
+    .ba-engagement-cta .btn,
+    .ba-final-cta-buttons .btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* Engagement Section */
+.ba-engagement {
+    padding: 80px 0;
+    background: #f9fafb;
+}
+
+.ba-engagement-cta {
+    margin-top: 40px;
+    text-align: center;
+}
+
+/* Final CTA Section */
+.ba-final-cta {
+    padding: 100px 0;
+    background: linear-gradient(135deg, #0B1020 0%, #1a1f3a 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.ba-final-cta::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        radial-gradient(circle at 20% 50%, rgba(129, 199, 82, 0.15) 0%, transparent 50%),
+        radial-gradient(circle at 80% 50%, rgba(124, 80, 204, 0.15) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+.ba-final-cta-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.ba-final-cta-content h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.ba-final-cta-content p {
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 40px;
+    line-height: 1.7;
+}
+
+.ba-final-cta-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+    .ba-final-cta {
+        padding: 60px 0;
+    }
+    
+    .ba-final-cta-content h2 {
+        font-size: 32px;
+    }
+    
+    .ba-final-cta-content p {
+        font-size: 16px;
+    }
+}
