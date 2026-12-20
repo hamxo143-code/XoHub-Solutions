@@ -1,0 +1,221 @@
+/* ============================================================
+   REFINED SERVICE BADGES — Tooltip-Style Indicators
+   XoHub Solutions - Mega Menu Status Labels
+   Text-Only | Compact | Elegant | Premium
+   ============================================================ */
+
+/* Badge color variables */
+:root {
+    --badge-new: #6EDC5F;
+    --badge-new-light: rgba(110, 220, 95, 0.12);
+    --badge-new-border: rgba(110, 220, 95, 0.25);
+    
+    --badge-popular: #7A4DFF;
+    --badge-popular-light: rgba(122, 77, 255, 0.12);
+    --badge-popular-border: rgba(122, 77, 255, 0.25);
+    
+    --badge-featured: #7A4DFF;
+    --badge-featured-light: rgba(122, 77, 255, 0.12);
+    --badge-featured-border: rgba(122, 77, 255, 0.25);
+    
+    --badge-trending: #8B5CF6;
+    --badge-trending-light: rgba(139, 92, 246, 0.12);
+    --badge-trending-border: rgba(139, 92, 246, 0.25);
+    
+    --badge-demand: #6EDC5F;
+    --badge-demand-light: rgba(110, 220, 95, 0.12);
+    --badge-demand-border: rgba(110, 220, 95, 0.25);
+}
+
+/* Base badge style - Compact tooltip-style indicator */
+.XoHubSolutions-StatusLabel {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 8px;
+    margin-left: 6px;
+    font-size: 0.55rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    border-radius: 10px;
+    position: relative;
+    cursor: default;
+    transition: all 0.25s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    white-space: nowrap;
+    vertical-align: middle;
+    line-height: 1.4;
+    border: 1px solid transparent;
+    z-index: 10;
+}
+
+/* Remove all pseudo-elements from badges */
+.XoHubSolutions-StatusLabel::before,
+.XoHubSolutions-StatusLabel::after {
+    content: none !important;
+    display: none !important;
+}
+
+/* Ensure badges remain visible in mega menu context */
+.XoHubSolutions-MegaLink .XoHubSolutions-StatusLabel {
+    pointer-events: none;
+    position: relative;
+    z-index: 10;
+}
+
+/* Hover effect - Subtle lift and glow enhancement */
+.XoHubSolutions-MegaLink:hover .XoHubSolutions-StatusLabel {
+    transform: translateY(-1px);
+}
+
+
+/* NEW Badge - Green with subtle background */
+.XoHubSolutions-StatusLabel-New {
+    background: var(--badge-new-light);
+    color: var(--badge-new);
+    border-color: var(--badge-new-border);
+    box-shadow: 0 1px 3px rgba(110, 220, 95, 0.15);
+}
+
+.XoHubSolutions-StatusLabel-New::before,
+.XoHubSolutions-StatusLabel-New::after {
+    content: none !important;
+    display: none !important;
+}
+
+.XoHubSolutions-MegaLink:hover .XoHubSolutions-StatusLabel-New {
+    background: rgba(110, 220, 95, 0.18);
+    box-shadow: 0 2px 6px rgba(110, 220, 95, 0.2);
+}
+
+/* POPULAR Badge - Purple with subtle background */
+.XoHubSolutions-StatusLabel-Popular {
+    background: var(--badge-popular-light);
+    color: var(--badge-popular);
+    border-color: var(--badge-popular-border);
+    box-shadow: 0 1px 3px rgba(122, 77, 255, 0.15);
+}
+
+.XoHubSolutions-StatusLabel-Popular::before,
+.XoHubSolutions-StatusLabel-Popular::after {
+    content: none !important;
+    display: none !important;
+}
+
+.XoHubSolutions-MegaLink:hover .XoHubSolutions-StatusLabel-Popular {
+    background: rgba(122, 77, 255, 0.18);
+    box-shadow: 0 2px 6px rgba(122, 77, 255, 0.2);
+}
+
+/* FEATURED Badge - Purple with subtle background */
+.XoHubSolutions-StatusLabel-Featured {
+    background: var(--badge-featured-light);
+    color: var(--badge-featured);
+    border-color: var(--badge-featured-border);
+    box-shadow: 0 1px 3px rgba(122, 77, 255, 0.15);
+}
+
+.XoHubSolutions-StatusLabel-Featured::before,
+.XoHubSolutions-StatusLabel-Featured::after {
+    content: none !important;
+    display: none !important;
+}
+
+.XoHubSolutions-MegaLink:hover .XoHubSolutions-StatusLabel-Featured {
+    background: rgba(122, 77, 255, 0.18);
+    box-shadow: 0 2px 6px rgba(122, 77, 255, 0.2);
+}
+
+/* TRENDING Badge - Violet with subtle background */
+.XoHubSolutions-StatusLabel-Trending {
+    background: var(--badge-trending-light);
+    color: var(--badge-trending);
+    border-color: var(--badge-trending-border);
+    box-shadow: 0 1px 3px rgba(139, 92, 246, 0.15);
+}
+
+.XoHubSolutions-StatusLabel-Trending::before,
+.XoHubSolutions-StatusLabel-Trending::after {
+    content: none !important;
+    display: none !important;
+}
+
+.XoHubSolutions-MegaLink:hover .XoHubSolutions-StatusLabel-Trending {
+    background: rgba(139, 92, 246, 0.18);
+    box-shadow: 0 2px 6px rgba(139, 92, 246, 0.2);
+}
+
+/* IN DEMAND Badge - Green with subtle background */
+.XoHubSolutions-StatusLabel-InDemand,
+.XoHubSolutions-StatusLabel-Demand {
+    background: var(--badge-demand-light);
+    color: var(--badge-demand);
+    border-color: var(--badge-demand-border);
+    box-shadow: 0 1px 3px rgba(110, 220, 95, 0.15);
+    font-weight: 700;
+}
+
+.XoHubSolutions-StatusLabel-InDemand::before,
+.XoHubSolutions-StatusLabel-InDemand::after,
+.XoHubSolutions-StatusLabel-Demand::before,
+.XoHubSolutions-StatusLabel-Demand::after {
+    content: none !important;
+    display: none !important;
+}
+
+.XoHubSolutions-MegaLink:hover .XoHubSolutions-StatusLabel-InDemand,
+.XoHubSolutions-MegaLink:hover .XoHubSolutions-StatusLabel-Demand {
+    background: rgba(110, 220, 95, 0.18);
+    box-shadow: 0 2px 6px rgba(110, 220, 95, 0.2);
+}
+
+
+/* Legacy badge support for other pages */
+.XoHubSolutions-StatusLabel-Free,
+.XoHubSolutions-StatusLabel-Paid,
+.XoHubSolutions-StatusLabel-ComingSoon,
+.XoHubSolutions-StatusLabel-Beta,
+.XoHubSolutions-StatusLabel-Updated,
+.XoHubSolutions-StatusLabel-Pro {
+    background: rgba(107, 114, 128, 0.12);
+    color: #6B7280;
+    border-color: rgba(107, 114, 128, 0.25);
+    box-shadow: 0 1px 3px rgba(107, 114, 128, 0.15);
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+    .XoHubSolutions-StatusLabel {
+        transition: none;
+    }
+    
+    .XoHubSolutions-MegaLink:hover .XoHubSolutions-StatusLabel {
+        transform: none;
+    }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .XoHubSolutions-StatusLabel {
+        font-size: 0.5rem;
+        padding: 2px 7px;
+        margin-left: 4px;
+    }
+}
+
+@media (max-width: 480px) {
+    .XoHubSolutions-StatusLabel {
+        font-size: 0.48rem;
+        padding: 1px 6px;
+    }
+}
+
+/* Fix for mega menu overflow and visibility */
+.XoHubSolutions-MegaMenuLinks {
+    overflow: visible;
+}
+
+.XoHubSolutions-MegaLink {
+    overflow: visible;
+    position: relative;
+}
+

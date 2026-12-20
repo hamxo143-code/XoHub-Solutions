@@ -570,48 +570,55 @@
         }
     });
 
-    // Also set floating cards for animation
-    floatingCards.forEach((card) => {
-        card.style.opacity = '0';
-        card.style.transform = 'translateY(20px) scale(0.95)';
-        card.style.transition = 'opacity 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94), transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94)';
-    });
-
-    // Create Intersection Observer for Hero
-    const heroObserver = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-                // Animate main hero elements with staggered delay
-                heroElements.forEach(({ el, delay }) => {
-                    if (el) {
-                        setTimeout(() => {
-                            el.style.opacity = '1';
-                            el.style.transform = 'translateY(0)';
-                        }, delay);
-                    }
-                });
-
-                // Animate floating cards with staggered delay
-                floatingCards.forEach((card, index) => {
-                    setTimeout(() => {
-                        card.style.opacity = '1';
-                        card.style.transform = 'translateY(0) scale(1)';
-                    }, 500 + (index * 100));
-                });
-
-                // Stop observing once triggered
-                heroObserver.disconnect();
-            }
+    // Also set floating cards for animation - ONLY if they exist
+    if (floatingCards.length > 0) {
+        floatingCards.forEach((card) => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px) scale(0.95)';
+            card.style.transition = 'opacity 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94), transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94)';
         });
-    }, {
-        threshold: 0.15,
-        rootMargin: '0px 0px -50px 0px'
-    });
+    }
 
-    // Observe the hero section
-    const heroSection = document.getElementById('hero');
-    if (heroSection) {
-        heroObserver.observe(heroSection);
+    // Create Intersection Observer for Hero - ONLY if hero section exists on this page
+    const hasHeroElements = heroElements.some(({ el }) => el !== null);
+    if (hasHeroElements) {
+        const heroObserver = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    // Animate main hero elements with staggered delay
+                    heroElements.forEach(({ el, delay }) => {
+                        if (el) {
+                            setTimeout(() => {
+                                el.style.opacity = '1';
+                                el.style.transform = 'translateY(0)';
+                            }, delay);
+                        }
+                    });
+
+                    // Animate floating cards with staggered delay
+                    if (floatingCards.length > 0) {
+                        floatingCards.forEach((card, index) => {
+                            setTimeout(() => {
+                                card.style.opacity = '1';
+                                card.style.transform = 'translateY(0) scale(1)';
+                            }, 500 + (index * 100));
+                        });
+                    }
+
+                    // Stop observing once triggered
+                    heroObserver.disconnect();
+                }
+            });
+        }, {
+            threshold: 0.15,
+            rootMargin: '0px 0px -50px 0px'
+        });
+
+        // Observe the hero section
+        const heroSection = document.getElementById('hero');
+        if (heroSection) {
+            heroObserver.observe(heroSection);
+        }
     }
 
     // ============================================================
@@ -854,27 +861,42 @@
             return;
         }
 
-        // Define the messages
+        // Define the messages - Refined short announcements for XOHUB Solutions
         const messages = [
-            { text: 'Ã°Å¸Å¡â‚¬ Building something amazing', highlight: 'amazing' },
-            { text: 'Site under construction - Launching soon', highlight: 'Launching soon' },
-            { text: 'Premium experience coming soon', highlight: 'Premium' },
-            { text: 'Ã‚Â© 2026 XoHub Solutions', highlight: 'XoHub Solutions' }
+            { 
+                headline: 'HELLO 2027',
+                supporting: 'Building Future-Ready Digital Experiences.'
+            },
+            { 
+                headline: 'WEB INNOVATION',
+                supporting: 'Websites, Applications & Custom Software.'
+            },
+            { 
+                headline: 'AI AUTOMATION',
+                supporting: 'Smarter Workflows. Better Business.'
+            },
+            { 
+                headline: 'DIGITAL GROWTH',
+                supporting: 'SEO, AEO & GEO for 2027.'
+            },
+            { 
+                headline: 'LET\'S BUILD',
+                supporting: 'Your Next Big Idea Starts Here.'
+            }
         ];
 
         // Find the top bar text element
         const topBarText = document.querySelector('.XoHubSolutions-TopBarText');
         if (!topBarText) return;
 
-        // Build message HTML with highlight
-        const buildMessageHTML = (text, highlight) => {
-            // Escape any HTML in the text
-            const escapedText = text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-            const highlightEscaped = highlight.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-            // Replace the highlight word/phrase with a wrapped version (case-insensitive)
-            const regex = new RegExp(highlightEscaped.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i');
-            const result = escapedText.replace(regex, `<span class="XoHubSolutions-HighlightGreen">${highlightEscaped}</span>`);
-            return result;
+        // Build message HTML with new structure
+        const buildMessageHTML = (message) => {
+            // Escape HTML
+            const escapeHTML = (str) => str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+            const headline = escapeHTML(message.headline);
+            const supporting = escapeHTML(message.supporting);
+            
+            return `<span class="XoHubSolutions-TopBarHeadline">${headline}</span> <span class="XoHubSolutions-TopBarSeparator">—</span> <span class="XoHubSolutions-TopBarSupporting">${supporting}</span>`;
         };
 
         // Create the rotator structure
@@ -891,11 +913,11 @@
             // Create two items
             const item1 = document.createElement('span');
             item1.className = 'XoHubSolutions-RotatorItem XoHubSolutions-RotatorCurrent';
-            item1.innerHTML = buildMessageHTML(messages[0].text, messages[0].highlight);
+            item1.innerHTML = buildMessageHTML(messages[0]);
 
             const item2 = document.createElement('span');
             item2.className = 'XoHubSolutions-RotatorItem XoHubSolutions-RotatorSlideIn';
-            item2.innerHTML = buildMessageHTML(messages[1].text, messages[1].highlight);
+            item2.innerHTML = buildMessageHTML(messages[1]);
 
             rotator.appendChild(item1);
             rotator.appendChild(item2);
@@ -926,7 +948,7 @@
             const nextIndex = (currentIndex + 1) % messages.length;
 
             // Update the next item's content to the new message
-            nextItem.innerHTML = buildMessageHTML(messages[nextIndex].text, messages[nextIndex].highlight);
+            nextItem.innerHTML = buildMessageHTML(messages[nextIndex]);
 
             // Trigger animation
             nextItem.className = 'XoHubSolutions-RotatorItem XoHubSolutions-RotatorSlideIn';
@@ -959,7 +981,7 @@
                 const newNextIndex = (currentIndex + 1) % messages.length;
                 const newItem = document.createElement('span');
                 newItem.className = 'XoHubSolutions-RotatorItem XoHubSolutions-RotatorSlideIn';
-                newItem.innerHTML = buildMessageHTML(messages[newNextIndex].text, messages[newNextIndex].highlight);
+                newItem.innerHTML = buildMessageHTML(messages[newNextIndex]);
                 rotator.appendChild(newItem);
 
                 isAnimating = false;
@@ -978,7 +1000,7 @@
                 if (isAnimating) {
                     cleanup();
                 }
-            }, 800);
+            }, 700);
 
             currentItem.addEventListener('transitionend', onTransitionEnd);
         };
@@ -988,7 +1010,7 @@
             if (rotationInterval) {
                 clearInterval(rotationInterval);
             }
-            rotationInterval = setInterval(rotateMessage, 4500);
+            rotationInterval = setInterval(rotateMessage, 5000);
         };
 
         startRotation();
@@ -27222,4 +27244,122 @@ END: Final CTA Ã¢â‚¬â€œ Join Our Journey JavaScript
         AutoTestimonialSlider.init();
     }
 
+})();
+
+// ============================================================
+// SERVICES PAGE FAQ ACCORDION
+// ============================================================
+(function() {
+    'use strict';
+
+    const initServicesFAQ = () => {
+        // Select all FAQ question buttons
+        const faqButtons = document.querySelectorAll('.srv-faq-item__question');
+        
+        if (faqButtons.length === 0) return;
+
+        faqButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                const isExpanded = this.getAttribute('aria-expanded') === 'true';
+                const answerId = this.getAttribute('aria-controls');
+                const answer = document.getElementById(answerId);
+
+                if (!answer) return;
+
+                // Close all other FAQs
+                faqButtons.forEach(btn => {
+                    if (btn !== this) {
+                        btn.setAttribute('aria-expanded', 'false');
+                        const otherAnswerId = btn.getAttribute('aria-controls');
+                        const otherAnswer = document.getElementById(otherAnswerId);
+                        if (otherAnswer) {
+                            otherAnswer.setAttribute('aria-hidden', 'true');
+                            otherAnswer.style.maxHeight = null;
+                        }
+                    }
+                });
+
+                // Toggle current FAQ
+                if (isExpanded) {
+                    // Close this FAQ
+                    this.setAttribute('aria-expanded', 'false');
+                    answer.setAttribute('aria-hidden', 'true');
+                    answer.style.maxHeight = null;
+                } else {
+                    // Open this FAQ
+                    this.setAttribute('aria-expanded', 'true');
+                    answer.setAttribute('aria-hidden', 'false');
+                    answer.style.maxHeight = answer.scrollHeight + 'px';
+                }
+            });
+
+            // Keyboard accessibility
+            button.addEventListener('keydown', function(e) {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    this.click();
+                }
+            });
+        });
+    };
+
+    // Initialize when DOM is ready
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initServicesFAQ);
+    } else {
+        initServicesFAQ();
+    }
+})();
+
+// ============================================================
+// SERVICES PAGE FAQ ACCORDION
+// ============================================================
+(function() {
+    'use strict';
+
+    const initServicesFAQ = () => {
+        // Select all FAQ question buttons
+        const faqButtons = document.querySelectorAll('.srv-faq-item__question');
+        
+        if (faqButtons.length === 0) return;
+
+        faqButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                const isExpanded = this.getAttribute('aria-expanded') === 'true';
+                const answerId = this.getAttribute('aria-controls');
+                const answer = document.getElementById(answerId);
+                const icon = this.querySelector('.srv-faq-item__icon');
+
+                if (!answer) return;
+
+                // Toggle expanded state
+                if (isExpanded) {
+                    // Close this FAQ
+                    this.setAttribute('aria-expanded', 'false');
+                    answer.setAttribute('aria-hidden', 'true');
+                    answer.hidden = true;
+                } else {
+                    // Open this FAQ
+                    this.setAttribute('aria-expanded', 'true');
+                    answer.setAttribute('aria-hidden', 'false');
+                    answer.hidden = false;
+                }
+            });
+
+            // Keyboard accessibility
+            button.addEventListener('keydown', function(e) {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    this.click();
+                }
+            });
+        });
+    };
+
+    // Initialize when DOM is ready
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initServicesFAQ);
+    } else {
+        initServicesFAQ();
+    }
 })();

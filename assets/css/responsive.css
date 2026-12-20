@@ -107,6 +107,14 @@
         font-size: 0.72rem;
     }
 
+    .XoHubSolutions-TopBarHeadline {
+        font-size: 0.72rem;
+    }
+
+    .XoHubSolutions-TopBarSupporting {
+        font-size: 0.7rem;
+    }
+
     .XoHubSolutions-TopBarLink,
     .top-bar__link {
         font-size: 0.68rem;
@@ -413,6 +421,37 @@
     .XoHubSolutions-TopBarNav,
     .top-bar__nav {
         display: none;
+    }
+
+    /* --- Top Bar Mobile Optimizations --- */
+    #XoHubSolutions-TopBar,
+    .XoHubSolutions-TopBar {
+        height: 32px;
+    }
+
+    .XoHubSolutions-TopBarLeft {
+        gap: 6px;
+    }
+
+    .XoHubSolutions-TopBarIcon {
+        font-size: 0.75rem;
+    }
+
+    .XoHubSolutions-TopBarText {
+        font-size: 0.7rem;
+        gap: 4px;
+    }
+
+    .XoHubSolutions-TopBarHeadline {
+        font-size: 0.7rem;
+    }
+
+    .XoHubSolutions-TopBarSeparator {
+        display: inline;
+    }
+
+    .XoHubSolutions-TopBarSupporting {
+        font-size: 0.68rem;
     }
 
     .XoHubSolutions-TopBarSocials,
@@ -1225,6 +1264,217 @@
 
     .feature-card__description {
         font-size: 0.78rem;
+    }
+}
+
+/* ============================================================
+   MOBILE PORTRAIT & COMPACT (480px and below)
+   Highest priority: 70-80% traffic from mobile
+   Optimized for 320px, 360px, 375px, 390px, 414px screens
+   ============================================================ */
+@media (max-width: 480px) {
+
+    /* --- Top Bar: Ultra-compact mobile layout --- */
+    #XoHubSolutions-TopBar,
+    .XoHubSolutions-TopBar {
+        height: 28px;
+        padding: 0 8px;
+    }
+
+    .XoHubSolutions-TopBarInner {
+        gap: 6px;
+    }
+
+    .XoHubSolutions-TopBarLeft {
+        gap: 4px;
+        flex: 1;
+        min-width: 0;
+    }
+
+    .XoHubSolutions-TopBarIcon {
+        font-size: 0.65rem;
+        flex-shrink: 0;
+    }
+
+    /* --- Announcement Slider: Mobile-first responsive --- */
+    .XoHubSolutions-TopBarText {
+        font-size: 0.65rem;
+        line-height: 1.3;
+        gap: 3px;
+        min-width: 0;
+        overflow: visible;
+        white-space: nowrap;
+    }
+
+    .XoHubSolutions-TextRotator {
+        display: inline-flex;
+        align-items: center;
+        gap: 3px;
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .XoHubSolutions-RotatorItem {
+        display: flex;
+        align-items: center;
+        gap: 3px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        transition: opacity 0.6s ease-in-out, transform 0.6s ease-in-out;
+    }
+
+    .XoHubSolutions-TopBarHeadline {
+        font-size: 0.65rem;
+        font-weight: 600;
+        letter-spacing: 0.02em;
+        white-space: nowrap;
+        flex-shrink: 0;
+    }
+
+    .XoHubSolutions-TopBarSeparator {
+        display: inline;
+        font-size: 0.65rem;
+        opacity: 0.4;
+        margin: 0 2px;
+        flex-shrink: 0;
+    }
+
+    .XoHubSolutions-TopBarSupporting {
+        font-size: 0.62rem;
+        font-weight: 400;
+        opacity: 0.85;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        max-width: 180px;
+    }
+
+    /* --- Hide social icons on small mobile --- */
+    .XoHubSolutions-TopBarRight {
+        gap: 6px;
+    }
+
+    .XoHubSolutions-TopBarSocials {
+        gap: 4px;
+    }
+
+    .XoHubSolutions-SocialIcon {
+        width: 18px;
+        height: 18px;
+        font-size: 0.6rem;
+    }
+}
+
+/* ============================================================
+   ULTRA-COMPACT MOBILE (375px and below)
+   Specific optimizations for iPhone SE, small Android phones
+   ============================================================ */
+@media (max-width: 375px) {
+
+    /* --- Top Bar: Even more compact --- */
+    #XoHubSolutions-TopBar,
+    .XoHubSolutions-TopBar {
+        height: 26px;
+        padding: 0 6px;
+    }
+
+    .XoHubSolutions-TopBarLeft {
+        gap: 3px;
+    }
+
+    .XoHubSolutions-TopBarIcon {
+        font-size: 0.6rem;
+    }
+
+    /* --- Announcement Slider: Minimal layout --- */
+    .XoHubSolutions-TopBarText {
+        font-size: 0.6rem;
+        gap: 2px;
+    }
+
+    .XoHubSolutions-TextRotator {
+        gap: 2px;
+    }
+
+    .XoHubSolutions-RotatorItem {
+        gap: 2px;
+    }
+
+    .XoHubSolutions-TopBarHeadline {
+        font-size: 0.6rem;
+    }
+
+    .XoHubSolutions-TopBarSeparator {
+        font-size: 0.6rem;
+        margin: 0 1px;
+        /* Consider hiding on smallest screens if text wraps */
+        display: inline;
+    }
+
+    .XoHubSolutions-TopBarSupporting {
+        font-size: 0.58rem;
+        max-width: 140px;
+    }
+
+    /* --- Hide social icons completely on ultra-small screens --- */
+    .XoHubSolutions-TopBarSocials {
+        display: none;
+    }
+
+    .XoHubSolutions-TopBarRight {
+        gap: 0;
+    }
+}
+
+/* ============================================================
+   TINY MOBILE (320px)
+   Absolute minimum layout for oldest/smallest devices
+   ============================================================ */
+@media (max-width: 320px) {
+
+    /* --- Top Bar: Absolute minimum --- */
+    #XoHubSolutions-TopBar,
+    .XoHubSolutions-TopBar {
+        height: 24px;
+        padding: 0 4px;
+    }
+
+    .XoHubSolutions-TopBarLeft {
+        gap: 2px;
+    }
+
+    .XoHubSolutions-TopBarIcon {
+        font-size: 0.55rem;
+    }
+
+    /* --- Announcement Slider: Maximum compression --- */
+    .XoHubSolutions-TopBarText {
+        font-size: 0.55rem;
+        gap: 2px;
+    }
+
+    .XoHubSolutions-TextRotator {
+        gap: 2px;
+    }
+
+    .XoHubSolutions-RotatorItem {
+        gap: 2px;
+    }
+
+    .XoHubSolutions-TopBarHeadline {
+        font-size: 0.55rem;
+        letter-spacing: 0.01em;
+    }
+
+    .XoHubSolutions-TopBarSeparator {
+        /* Hide separator on 320px screens to save space */
+        display: none;
+    }
+
+    .XoHubSolutions-TopBarSupporting {
+        font-size: 0.54rem;
+        max-width: 100px;
     }
 }
 
