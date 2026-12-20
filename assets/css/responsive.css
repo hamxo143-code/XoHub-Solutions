@@ -1547,8 +1547,8 @@
 
     .logo__image,
     .XoHubSolutions-LogoImage {
-        width: 180px;
-        height: 180px;
+        width: 200px;
+        height: 200px;
     }
 
     .logo__icon svg {
@@ -1644,6 +1644,10 @@
 
     .mobile-menu__logo {
         font-size: 1.1rem;
+    }
+
+    .mobile-menu__logo-img {
+        height: 68px;
     }
 
     .mobile-menu__close {
@@ -5494,13 +5498,13 @@ canvas {
     }
 
     .footer__top {
-        grid-template-columns: 1fr;
-        gap: 24px;
+        grid-template-columns: 1fr 1fr;
+        gap: 24px 16px;
         padding-bottom: 24px;
     }
 
     .footer__column--brand {
-        grid-column: span 1;
+        grid-column: span 2;
     }
 
     .footer__logo-text {
@@ -5594,11 +5598,12 @@ canvas {
         gap: 12px 20px;
         padding-top: 16px;
         margin-top: 16px;
-        justify-content: flex-start;
+        justify-content: center;
     }
 
     .trust-badge {
         font-size: 0.7rem;
+        text-align: center;
     }
 
     .footer__bottom {
