@@ -1,0 +1,692 @@
+/* ============================================================
+   SERVICES PAGE - UI/UX FIXES & RESPONSIVE OPTIMIZATION
+   XoHub Solutions - Bug Fixes & Layout Corrections
+   Date: December 29, 2024
+   ============================================================ */
+
+/* ============================================================
+   1. HEADER & NAVIGATION FIXES
+   ============================================================ */
+
+/* Ensure header is properly positioned and sized */
+#XoHubSolutions-MainHeader,
+.XoHubSolutions-MainHeader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    z-index: 1000;
+    background: var(--color-white, #FFFFFF);
+}
+
+/* Fix logo sizing consistency */
+.XoHubSolutions-LogoImage {
+    width: 180px !important;
+    height: 180px !important;
+    max-width: 180px;
+    max-height: 180px;
+    object-fit: contain;
+}
+
+/* Mega menu positioning fix */
+.XoHubSolutions-MegaMenu {
+    min-width: 1100px;
+    max-width: 1200px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Badge visibility fix - ensure no question marks */
+.XoHubSolutions-StatusLabel::before,
+.XoHubSolutions-StatusLabel::after,
+.XoHubSolutions-StatusLabel-New::before,
+.XoHubSolutions-StatusLabel-New::after,
+.XoHubSolutions-StatusLabel-Popular::before,
+.XoHubSolutions-StatusLabel-Popular::after,
+.XoHubSolutions-StatusLabel-Featured::before,
+.XoHubSolutions-StatusLabel-Featured::after,
+.XoHubSolutions-StatusLabel-Trending::before,
+.XoHubSolutions-StatusLabel-Trending::after,
+.XoHubSolutions-StatusLabel-InDemand::before,
+.XoHubSolutions-StatusLabel-InDemand::after {
+    content: none !important;
+    display: none !important;
+}
+
+/* ============================================================
+   2. SERVICES HERO SECTION FIXES
+   ============================================================ */
+
+#services-hero,
+.services-hero {
+    min-height: 100vh;
+    padding: 160px 0 100px;
+    position: relative;
+    overflow: hidden;
+}
+
+.services-hero__inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.services-hero__main {
+    z-index: 10;
+    position: relative;
+}
+
+.services-hero__title {
+    font-size: 3rem;
+    line-height: 1.15;
+    margin-bottom: 24px;
+    color: var(--color-charcoal, #1A1A2E);
+}
+
+.services-hero__subtitle {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    max-width: 600px;
+    margin-bottom: 32px;
+    color: var(--color-gray-mid, #6B7280);
+}
+
+.services-hero__actions {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.services-hero__trust {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 32px;
+}
+
+.trust-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 14px;
+    background: rgba(124, 80, 204, 0.08);
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--color-purple, #7A4DFF);
+}
+
+.services-hero__highlights {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.highlight-card {
+    padding: 16px;
+    background: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(124, 80, 204, 0.1);
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.highlight-card__number {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-purple, #7A4DFF);
+}
+
+.highlight-card__label {
+    font-size: 0.75rem;
+    color: var(--color-gray-mid, #6B7280);
+}
+
+/* Hero Visual - Ensure visibility */
+.services-hero__visual {
+    position: relative;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-visual {
+    position: relative;
+    width: 100%;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.visual-card {
+    position: absolute;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    padding: 16px;
+}
+
+.visual-card--browser {
+    width: 320px;
+    top: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.visual-card--mobile {
+    width: 180px;
+    height: 360px;
+    bottom: 10%;
+    left: 10%;
+}
+
+.visual-card--analytics {
+    width: 220px;
+    top: 50%;
+    right: 5%;
+    transform: translateY(-50%);
+}
+
+.visual-card--ai,
+.visual-card--cloud {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.visual-card--ai {
+    top: 15%;
+    right: 25%;
+}
+
+.visual-card--cloud {
+    bottom: 20%;
+    right: 10%;
+}
+
+/* ============================================================
+   3. SERVICES CATEGORIES SECTION FIXES
+   ============================================================ */
+
+#services-categories,
+.services-categories {
+    padding: 100px 0;
+    position: relative;
+    background: var(--color-white, #FFFFFF);
+}
+
+.services-categories__inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.services-categories__header {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 60px;
+}
+
+.services-categories__title {
+    font-size: 2.5rem;
+    line-height: 1.2;
+    margin-bottom: 16px;
+    color: var(--color-charcoal, #1A1A2E);
+}
+
+.services-categories__subtitle {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: var(--color-gray-mid, #6B7280);
+}
+
+/* ============================================================
+   4. FEATURED SERVICES SECTION FIXES
+   ============================================================ */
+
+#featured-services {
+    padding: 100px 0;
+    background: var(--color-off-white, #F9FAFB);
+}
+
+.featured-services__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.service-card {
+    background: white;
+    padding: 32px 24px;
+    border-radius: 16px;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 40px rgba(124, 80, 204, 0.1);
+    border-color: var(--color-purple, #7A4DFF);
+}
+
+/* ============================================================
+   5. SERVICE SHOWCASE SECTION FIXES
+   ============================================================ */
+
+#service-showcase {
+    padding: 100px 0;
+    background: var(--color-white, #FFFFFF);
+}
+
+/* ============================================================
+   6. DELIVERY PROCESS SECTION FIXES
+   ============================================================ */
+
+#delivery-process {
+    padding: 100px 0;
+    background: var(--color-off-white, #F9FAFB);
+}
+
+.process-timeline {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.process-step {
+    flex: 1;
+    text-align: center;
+}
+
+/* ============================================================
+   7. TECH ECOSYSTEM SECTION FIXES
+   ============================================================ */
+
+#tech-ecosystem {
+    padding: 100px 0;
+    background: var(--color-white, #FFFFFF);
+}
+
+.tech-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* ============================================================
+   8. INDUSTRIES SERVED SECTION FIXES
+   ============================================================ */
+
+#industries-served {
+    padding: 100px 0;
+    background: var(--color-off-white, #F9FAFB);
+}
+
+.industries-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* ============================================================
+   9. WHY CHOOSE XOHUB SECTION FIXES
+   ============================================================ */
+
+#why-choose-xohub {
+    padding: 100px 0;
+    background: var(--color-white, #FFFFFF);
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* ============================================================
+   10. FAQ SECTION FIXES
+   ============================================================ */
+
+#services-faq-final {
+    padding: 100px 0;
+    background: var(--color-off-white, #F9FAFB);
+}
+
+.faq-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.faq-item {
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 16px;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+/* ============================================================
+   11. RESPONSIVE BREAKPOINTS - SERVICES PAGE
+   ============================================================ */
+
+/* Tablet Landscape: 1024px */
+@media (max-width: 1024px) {
+    .services-hero__inner {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .services-hero__visual {
+        height: 400px;
+    }
+    
+    .services-hero__title {
+        font-size: 2.5rem;
+    }
+    
+    .featured-services__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .industries-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .XoHubSolutions-MegaMenu {
+        min-width: 900px;
+        max-width: 900px;
+    }
+}
+
+/* Tablet: 768px */
+@media (max-width: 768px) {
+    #services-hero {
+        padding: 140px 0 80px;
+    }
+    
+    .services-hero__title {
+        font-size: 2rem;
+    }
+    
+    .services-hero__subtitle {
+        font-size: 1rem;
+    }
+    
+    .services-hero__visual {
+        display: none;
+    }
+    
+    .services-hero__highlights {
+        grid-template-columns: 1fr;
+    }
+    
+    .featured-services__grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .industries-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .benefits-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .XoHubSolutions-LogoImage {
+        width: 150px !important;
+        height: 150px !important;
+    }
+    
+    .XoHubSolutions-MegaMenu {
+        display: none;
+    }
+}
+
+/* Mobile: 430px */
+@media (max-width: 430px) {
+    #services-hero {
+        padding: 120px 0 60px;
+    }
+    
+    .services-hero__inner,
+    .services-categories__inner,
+    .featured-services__grid,
+    .industries-grid,
+    .benefits-grid,
+    .faq-container {
+        padding: 0 16px;
+    }
+    
+    .services-hero__title {
+        font-size: 1.75rem;
+    }
+    
+    .services-hero__subtitle {
+        font-size: 0.95rem;
+    }
+    
+    .services-hero__actions {
+        flex-direction: column;
+    }
+    
+    .btn-primary,
+    .btn-secondary {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .services-categories__title {
+        font-size: 1.75rem;
+    }
+    
+    .industries-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .XoHubSolutions-LogoImage {
+        width: 140px !important;
+        height: 140px !important;
+    }
+}
+
+/* Small Mobile: 390px */
+@media (max-width: 390px) {
+    .services-hero__title {
+        font-size: 1.6rem;
+    }
+    
+    .services-categories__title {
+        font-size: 1.6rem;
+    }
+    
+    .trust-badge {
+        font-size: 0.7rem;
+        padding: 4px 10px;
+    }
+}
+
+/* Extra Small Mobile: 320px */
+@media (max-width: 320px) {
+    .services-hero__title {
+        font-size: 1.5rem;
+    }
+    
+    .services-hero__subtitle {
+        font-size: 0.9rem;
+    }
+    
+    .services-categories__title {
+        font-size: 1.5rem;
+    }
+    
+    .XoHubSolutions-LogoImage {
+        width: 120px !important;
+        height: 120px !important;
+    }
+}
+
+/* ============================================================
+   12. VISIBILITY & OVERFLOW FIXES
+   ============================================================ */
+
+/* Prevent horizontal scrolling */
+body {
+    overflow-x: hidden;
+}
+
+/* Ensure all sections are visible */
+section {
+    position: relative;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+/* Fix any clipping issues */
+.container,
+.services-hero__inner,
+.services-categories__inner {
+    overflow: visible;
+}
+
+/* Ensure background decorations don't cause scrolling */
+.services-hero__bg,
+.services-categories__bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+    overflow: hidden;
+}
+
+/* ============================================================
+   13. BUTTON & CTA FIXES
+   ============================================================ */
+
+.btn-primary,
+.btn-services-start {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 32px;
+    background: var(--color-lime, #81c752);
+    color: var(--color-charcoal, #1A1A2E);
+    font-weight: 600;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-primary:hover,
+.btn-services-start:hover {
+    background: var(--color-lime-dark, #6ba845);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(129, 199, 82, 0.3);
+}
+
+.btn-secondary,
+.btn-services-consult {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 32px;
+    background: transparent;
+    color: var(--color-purple, #7A4DFF);
+    font-weight: 600;
+    border-radius: 50px;
+    border: 2px solid var(--color-purple, #7A4DFF);
+    text-decoration: none;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-secondary:hover,
+.btn-services-consult:hover {
+    background: var(--color-purple, #7A4DFF);
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* ============================================================
+   14. TYPOGRAPHY CONSISTENCY FIXES
+   ============================================================ */
+
+h1, h2, h3, h4, h5, h6 {
+    margin: 0;
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--color-charcoal, #1A1A2E);
+}
+
+p {
+    margin: 0 0 16px;
+    line-height: 1.7;
+    color: var(--color-gray-mid, #6B7280);
+}
+
+/* Badge styling */
+.services-hero__badge,
+.services-categories__badge {
+    display: inline-block;
+    padding: 6px 16px;
+    background: rgba(124, 80, 204, 0.1);
+    color: var(--color-purple, #7A4DFF);
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-radius: 20px;
+    margin-bottom: 16px;
+}
+
+/* Highlight text */
+.highlight-text {
+    color: var(--color-lime, #81c752);
+    position: relative;
+}
+
+/* ============================================================
+   15. Z-INDEX MANAGEMENT
+   ============================================================ */
+
+#XoHubSolutions-MainHeader { z-index: 1000; }
+.mobile-overlay { z-index: 1050; }
+.mobile-menu { z-index: 1060; }
+.XoHubSolutions-MegaMenu { z-index: 100; }
+.services-hero__main { z-index: 10; }
+.services-hero__visual { z-index: 5; }
+.services-hero__bg { z-index: 1; }

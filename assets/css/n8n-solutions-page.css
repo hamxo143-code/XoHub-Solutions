@@ -1,0 +1,2603 @@
+/* ===================================
+   n8n Solutions Page Styles
+   Prefix: n8n-
+   =================================== */
+
+/* ===================================
+   SECTION 1: HERO
+   =================================== */
+.n8n-hero {
+    padding: 150px 0 100px 0;
+    background: linear-gradient(135deg, #0B1020 0%, #1a1f3a 100%);
+    color: #ffffff;
+    position: relative;
+    overflow: hidden;
+}
+
+.n8n-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        radial-gradient(circle at 20% 50%, rgba(129, 199, 82, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 50%, rgba(124, 80, 204, 0.1) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+.n8n-hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.n8n-hero-text {
+    max-width: 600px;
+}
+
+.n8n-eyebrow {
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #81c752;
+    margin-bottom: 20px;
+    padding: 8px 16px;
+    background: rgba(129, 199, 82, 0.1);
+    border-radius: 20px;
+}
+
+.n8n-hero-title {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 24px;
+    color: #ffffff;
+}
+
+.n8n-hero-description {
+    font-size: 18px;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 32px;
+}
+
+.n8n-hero-cta {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.n8n-hero-cta .btn {
+    padding: 12px 24px;
+    font-size: 15px;
+    white-space: nowrap;
+}
+
+/* Workflow Diagram - 3×2 Grid */
+.n8n-workflow-diagram {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 16px;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.n8n-workflow-node {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.n8n-workflow-node:hover {
+    background: rgba(255, 255, 255, 0.12);
+    border-color: #81c752;
+    transform: translateY(-5px);
+}
+
+.n8n-node-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.n8n-node-trigger .n8n-node-icon {
+    background: linear-gradient(135deg, #f59e0b, #d97706);
+    color: #ffffff;
+}
+
+.n8n-node-process .n8n-node-icon {
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    color: #ffffff;
+}
+
+.n8n-node-condition .n8n-node-icon {
+    background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+    color: #ffffff;
+}
+
+.n8n-node-integration .n8n-node-icon {
+    background: linear-gradient(135deg, #10b981, #059669);
+    color: #ffffff;
+}
+
+.n8n-node-action .n8n-node-icon {
+    background: linear-gradient(135deg, #7c50cc, #6540a8);
+    color: #ffffff;
+}
+
+.n8n-node-output .n8n-node-icon {
+    background: linear-gradient(135deg, #81c752, #6ba843);
+    color: #ffffff;
+}
+
+.n8n-node-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+    text-align: center;
+}
+
+.n8n-workflow-arrow {
+    display: none;
+}
+
+/* ===================================
+   SECTION 2: INTRODUCTION
+   =================================== */
+.n8n-introduction {
+    padding: 100px 0;
+    background: #ffffff;
+}
+
+.n8n-introduction h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #0B1020;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.section-subtitle {
+    font-size: 18px;
+    color: #4a5568;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.n8n-intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+}
+
+.n8n-intro-text {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #4a5568;
+}
+
+.n8n-intro-text p {
+    margin-bottom: 20px;
+}
+
+.n8n-benefit-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+.n8n-benefit-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    background: #f7fafc;
+    border-radius: 8px;
+    border-left: 3px solid #81c752;
+}
+
+.n8n-benefit-list li i {
+    color: #81c752;
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+/* ===================================
+   SECTION 3: SERVICES
+   =================================== */
+.n8n-services {
+    padding: 100px 0;
+    background: #f7fafc;
+}
+
+.n8n-services h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #0B1020;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.n8n-services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.n8n-service-card {
+    background: #ffffff;
+    padding: 32px;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    border-top: 3px solid #81c752;
+}
+
+.n8n-service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.n8n-service-icon {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #81c752, #6ba843);
+    border-radius: 12px;
+    font-size: 28px;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.n8n-service-card h3 {
+    font-size: 22px;
+    font-weight: 600;
+    color: #0B1020;
+    margin-bottom: 12px;
+}
+
+.n8n-service-card p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #4a5568;
+}
+
+/* ===================================
+   SECTION 4: WORKFLOW ARCHITECTURE
+   =================================== */
+.n8n-workflow-architecture {
+    padding: 100px 0;
+    background: #ffffff;
+}
+
+.n8n-workflow-architecture h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #0B1020;
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.n8n-architecture-flow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 40px;
+    background: #f7fafc;
+    border-radius: 16px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.n8n-arch-step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 25px 20px;
+    background: #ffffff;
+    border-radius: 12px;
+    border: 2px solid #e2e8f0;
+    min-width: 140px;
+    max-width: 180px;
+    flex: 1;
+    transition: all 0.3s ease;
+}
+
+.n8n-arch-step:hover {
+    border-color: #81c752;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(129, 199, 82, 0.2);
+}
+
+.n8n-arch-step h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #0B1020;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.n8n-arch-step p {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #4a5568;
+    text-align: center;
+}
+
+.n8n-arch-icon {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #7c50cc, #6540a8);
+    border-radius: 10px;
+    font-size: 22px;
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+.n8n-arch-arrow {
+    font-size: 24px;
+    color: #81c752;
+    flex-shrink: 0;
+}
+
+/* Legacy support */
+.n8n-architecture-diagram {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 40px;
+    background: #f7fafc;
+    border-radius: 16px;
+}
+
+.n8n-arch-node {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 12px;
+    border: 2px solid #e2e8f0;
+    min-width: 140px;
+    transition: all 0.3s ease;
+}
+
+.n8n-arch-node:hover {
+    border-color: #81c752;
+    transform: scale(1.05);
+}
+
+.n8n-arch-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #0B1020;
+    text-align: center;
+}
+
+/* ===================================
+   SECTION 5: INTEGRATIONS
+   =================================== */
+.n8n-integrations {
+    padding: 100px 0;
+    background: #f7fafc;
+}
+
+.n8n-integrations h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #0B1020;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.n8n-integrations-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.n8n-integration-category {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.n8n-integration-category:hover {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    transform: translateY(-5px);
+}
+
+.n8n-integration-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.n8n-integration-header i {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #7c50cc, #6540a8);
+    border-radius: 8px;
+    font-size: 18px;
+    color: #ffffff;
+}
+
+.n8n-integration-header h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #0B1020;
+    margin: 0;
+}
+
+.n8n-integration-icon {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #7c50cc, #6540a8);
+    border-radius: 10px;
+    font-size: 22px;
+    color: #ffffff;
+    margin-bottom: 16px;
+}
+
+.n8n-integration-category h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #0B1020;
+    margin-bottom: 12px;
+}
+
+.n8n-integration-category ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.n8n-integration-category li {
+    font-size: 14px;
+    color: #4a5568;
+    padding: 6px 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.n8n-integration-category li:last-child {
+    border-bottom: none;
+}
+
+/* ===================================
+   SECTION 6: ADVANCED CAPABILITIES
+   =================================== */
+.n8n-advanced {
+    padding: 100px 0;
+    background: #ffffff;
+}
+
+.n8n-advanced h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #0B1020;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.n8n-advanced-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.n8n-advanced-card {
+    background: #f7fafc;
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    transition: all 0.3s ease;
+}
+
+.n8n-advanced-card:hover {
+    background: #ffffff;
+    border-color: #7c50cc;
+    box-shadow: 0 5px 15px rgba(124, 80, 204, 0.2);
+}
+
+.n8n-advanced-icon {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #7c50cc, #6540a8);
+    border-radius: 8px;
+    font-size: 20px;
+    color: #ffffff;
+    margin-bottom: 12px;
+}
+
+.n8n-advanced-card h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #0B1020;
+    margin-bottom: 8px;
+}
+
+.n8n-advanced-card p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #4a5568;
+}
+
+/* ===================================
+   SECTION 7: SELF-HOSTED
+   =================================== */
+.n8n-self-hosted {
+    padding: 100px 0;
+    background: linear-gradient(135deg, #0B1020 0%, #1a1f3a 100%);
+    color: #ffffff;
+    position: relative;
+    overflow: hidden;
+}
+
+.n8n-self-hosted::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        radial-gradient(circle at 30% 50%, rgba(129, 199, 82, 0.08) 0%, transparent 50%),
+        radial-gradient(circle at 70% 50%, rgba(124, 80, 204, 0.08) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+.n8n-self-hosted-content {
+    position: relative;
+    z-index: 1;
+}
+
+.n8n-self-hosted h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.n8n-self-hosted .section-subtitle {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.n8n-self-hosted-intro {
+    max-width: 800px;
+    margin: 0 auto 60px;
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.n8n-hosting-content {
+    position: relative;
+    z-index: 1;
+}
+
+.n8n-hosting-features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    margin-bottom: 60px;
+}
+
+.n8n-hosting-feature {
+    display: flex;
+    gap: 20px;
+    padding: 28px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.n8n-hosting-feature:hover {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(129, 199, 82, 0.5);
+    transform: translateY(-3px);
+}
+
+.n8n-hosting-icon {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #81c752, #6ba843);
+    border-radius: 10px;
+    font-size: 22px;
+    color: #ffffff;
+    flex-shrink: 0;
+}
+
+.n8n-hosting-text h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+.n8n-hosting-text p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.n8n-hosting-comparison {
+    margin-top: 60px;
+}
+
+.n8n-hosting-comparison h3 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.n8n-comparison-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.n8n-comparison-item {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 35px;
+    border-radius: 12px;
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    position: relative;
+}
+
+.n8n-comparison-item.n8n-comparison-recommended {
+    border-color: rgba(129, 199, 82, 0.5);
+    background: rgba(129, 199, 82, 0.1);
+}
+
+.n8n-recommended-badge {
+    position: absolute;
+    top: -12px;
+    right: 20px;
+    background: linear-gradient(135deg, #81c752, #6ba843);
+    color: #ffffff;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.n8n-comparison-item h4 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.n8n-comparison-item ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.n8n-comparison-item li {
+    display: flex;
+    align-items: start;
+    gap: 10px;
+    padding: 8px 0;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.n8n-comparison-item li i {
+    margin-top: 2px;
+    flex-shrink: 0;
+}
+
+.n8n-comparison-item li i.fa-check {
+    color: #81c752;
+}
+
+.n8n-comparison-item li i.fa-times {
+    color: #ef4444;
+}
+
+.n8n-self-hosted-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+.n8n-self-hosted-card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.n8n-self-hosted-card:hover {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: #81c752;
+    transform: translateY(-5px);
+}
+
+.n8n-self-hosted-icon {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #81c752, #6ba843);
+    border-radius: 10px;
+    font-size: 22px;
+    color: #ffffff;
+    margin-bottom: 16px;
+}
+
+.n8n-self-hosted-card h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 12px;
+}
+
+.n8n-self-hosted-card p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.n8n-comparison-table {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.n8n-comparison-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.n8n-comparison-table th,
+.n8n-comparison-table td {
+    padding: 16px;
+    text-align: left;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.n8n-comparison-table th {
+    background: rgba(129, 199, 82, 0.2);
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.n8n-comparison-table td {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.n8n-comparison-links {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.n8n-comparison-links p {
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 24px;
+}
+
+.n8n-comparison-buttons {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* ===================================
+   SECTION 8: AI WORKFLOWS
+   =================================== */
+.n8n-ai-workflows {
+    padding: 100px 0;
+    background: #f7fafc;
+}
+
+.n8n-ai-workflows h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #0B1020;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.n8n-ai-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.n8n-ai-workflows-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.n8n-ai-card {
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    border-top: 3px solid #7c50cc;
+    transition: all 0.3s ease;
+}
+
+.n8n-ai-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(124, 80, 204, 0.2);
+}
+
+.n8n-ai-icon {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #7c50cc, #6540a8);
+    border-radius: 10px;
+    font-size: 22px;
+    color: #ffffff;
+    margin-bottom: 16px;
+}
+
+.n8n-ai-card h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #0B1020;
+    margin-bottom: 10px;
+}
+
+.n8n-ai-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #4a5568;
+}
+
+/* ===================================
+   SECTION 9: AI AGENTS (MOST PROMINENT)
+   =================================== */
+.n8n-ai-agents {
+    padding: 120px 0;
+    background: linear-gradient(135deg, #0B1020 0%, #1a2847 50%, #0B1020 100%);
+    color: #ffffff;
+    position: relative;
+    overflow: hidden;
+}
+
+.n8n-ai-agents::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        radial-gradient(circle at 20% 20%, rgba(66, 153, 225, 0.15) 0%, transparent 40%),
+        radial-gradient(circle at 80% 80%, rgba(129, 199, 82, 0.1) 0%, transparent 40%);
+    pointer-events: none;
+}
+
+.n8n-ai-agents .container {
+    position: relative;
+    z-index: 1;
+}
+
+/* AI Agents Header */
+.n8n-ai-agents-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.n8n-ai-agents-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    background: linear-gradient(135deg, rgba(66, 153, 225, 0.2), rgba(129, 199, 82, 0.2));
+    border: 1px solid rgba(66, 153, 225, 0.4);
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #4299e1;
+    margin-bottom: 24px;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(66, 153, 225, 0.4); }
+    50% { box-shadow: 0 0 20px 10px rgba(66, 153, 225, 0.2); }
+}
+
+.n8n-ai-agents-header h2 {
+    font-size: 48px;
+    font-weight: 700;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.n8n-ai-agents-header .section-subtitle {
+    color: rgba(255, 255, 255, 0.9);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* AI Agents Intro */
+.n8n-ai-agents-intro {
+    max-width: 900px;
+    margin: 0 auto 80px;
+    text-align: center;
+}
+
+.n8n-ai-agents-intro p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+/* AI Agent Capabilities */
+.n8n-ai-agent-capabilities {
+    margin-bottom: 80px;
+}
+
+.n8n-capabilities-title {
+    font-size: 36px;
+    font-weight: 600;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.n8n-agent-capabilities-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.n8n-agent-capability {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 35px;
+    border-radius: 16px;
+    border: 2px solid rgba(66, 153, 225, 0.3);
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.n8n-agent-capability:hover {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(129, 199, 82, 0.6);
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(66, 153, 225, 0.3);
+}
+
+.n8n-capability-icon {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #4299e1, #3182ce);
+    border-radius: 12px;
+    font-size: 26px;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.n8n-agent-capability h4 {
+    font-size: 22px;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 12px;
+}
+
+.n8n-agent-capability p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+/* Old classes kept for compatibility */
+.n8n-ai-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    background: linear-gradient(135deg, rgba(66, 153, 225, 0.2), rgba(129, 199, 82, 0.2));
+    border: 1px solid rgba(66, 153, 225, 0.4);
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #4299e1;
+    margin: 0 auto 24px;
+    display: flex;
+    justify-content: center;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+.n8n-ai-agents h2 {
+    font-size: 48px;
+    font-weight: 700;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.n8n-ai-agents-subtitle {
+    max-width: 800px;
+    margin: 0 auto 60px;
+    text-align: center;
+    font-size: 20px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.n8n-ai-agents-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-bottom: 80px;
+}
+
+.n8n-ai-agent-card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 40px;
+    border-radius: 16px;
+    border: 2px solid rgba(66, 153, 225, 0.3);
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.n8n-ai-agent-card:hover {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(66, 153, 225, 0.6);
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(66, 153, 225, 0.3);
+}
+
+.n8n-ai-agent-icon {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #4299e1, #3182ce);
+    border-radius: 12px;
+    font-size: 26px;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.n8n-ai-agent-card h3 {
+    font-size: 22px;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 12px;
+}
+
+.n8n-ai-agent-card p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 16px;
+}
+
+.n8n-ai-agent-features {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.n8n-ai-agent-features li {
+    display: flex;
+    align-items: start;
+    gap: 10px;
+    padding: 8px 0;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.n8n-ai-agent-features li i {
+    color: #4299e1;
+    margin-top: 2px;
+    flex-shrink: 0;
+}
+
+/* AI Agent Architecture Diagram */
+.n8n-agent-architecture {
+    margin: 80px 0;
+}
+
+.n8n-architecture-title {
+    font-size: 36px;
+    font-weight: 600;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.n8n-agent-arch-diagram {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 50px;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 16px;
+    border: 1px solid rgba(66, 153, 225, 0.3);
+}
+
+.n8n-agent-arch-layer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.n8n-agent-arch-layer.n8n-agent-arch-tools {
+    gap: 15px;
+}
+
+.n8n-agent-arch-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    border: 2px solid rgba(66, 153, 225, 0.4);
+    transition: all 0.3s ease;
+    min-width: 150px;
+}
+
+.n8n-agent-arch-box:hover {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: #4299e1;
+    transform: scale(1.05);
+}
+
+.n8n-agent-arch-box span {
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+    text-align: center;
+}
+
+.n8n-agent-arch-box small {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.7);
+    text-align: center;
+}
+
+.n8n-agent-arch-box i {
+    font-size: 28px;
+    color: #4299e1;
+}
+
+.n8n-agent-arch-box.n8n-arch-tool {
+    min-width: 100px;
+    padding: 20px 15px;
+}
+
+.n8n-agent-arch-box.n8n-arch-input {
+    border-color: rgba(129, 199, 82, 0.5);
+}
+
+.n8n-agent-arch-box.n8n-arch-ai {
+    border-color: rgba(66, 153, 225, 0.6);
+    background: rgba(66, 153, 225, 0.1);
+}
+
+.n8n-agent-arch-box.n8n-arch-output {
+    border-color: rgba(129, 199, 82, 0.5);
+}
+
+.n8n-agent-arch-connector {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: #4299e1;
+}
+
+.n8n-agent-arch-connector i {
+    font-size: 24px;
+}
+
+.n8n-agent-arch-connector span {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* AI Agent Examples */
+.n8n-agent-examples {
+    margin-top: 80px;
+}
+
+.n8n-examples-title {
+    font-size: 36px;
+    font-weight: 600;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.n8n-agent-examples-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+.n8n-agent-example {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 35px;
+    border-radius: 16px;
+    border: 2px solid rgba(66, 153, 225, 0.3);
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.n8n-agent-example:hover {
+    border-color: rgba(129, 199, 82, 0.6);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(129, 199, 82, 0.2);
+}
+
+.n8n-example-icon {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #81c752, #6ba843);
+    border-radius: 12px;
+    font-size: 26px;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.n8n-agent-example h4 {
+    font-size: 22px;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 12px;
+}
+
+.n8n-agent-example p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 16px;
+}
+
+.n8n-agent-example ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.n8n-agent-example ul li {
+    display: flex;
+    align-items: start;
+    gap: 10px;
+    padding: 6px 0;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.n8n-agent-example ul li::before {
+    content: "✓";
+    color: #4299e1;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+/* AI Agents CTA */
+.n8n-ai-agents-cta {
+    text-align: center;
+    padding: 50px;
+    background: linear-gradient(135deg, rgba(66, 153, 225, 0.15), rgba(129, 199, 82, 0.15));
+    border-radius: 16px;
+    border: 2px solid rgba(66, 153, 225, 0.4);
+}
+
+.n8n-agents-cta-content h3 {
+    font-size: 32px;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 16px;
+}
+
+.n8n-agents-cta-content p {
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 32px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.n8n-agents-cta-buttons {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+    border: 2px solid rgba(66, 153, 225, 0.4);
+    min-width: 120px;
+    transition: all 0.3s ease;
+}
+
+.n8n-agent-node:hover {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: #4299e1;
+    transform: scale(1.05);
+}
+
+.n8n-agent-node-icon {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #4299e1, #3182ce);
+    border-radius: 10px;
+    font-size: 22px;
+    color: #ffffff;
+}
+
+.n8n-agent-node-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+    text-align: center;
+}
+
+.n8n-agent-arrow {
+    font-size: 28px;
+    color: #4299e1;
+}
+
+/* AI Agent Examples */
+.n8n-agent-examples {
+    margin-top: 80px;
+}
+
+.n8n-agent-examples h3 {
+    font-size: 32px;
+    font-weight: 600;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.n8n-agent-examples-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+.n8n-agent-example {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 35px;
+    border-radius: 16px;
+    border: 2px solid rgba(66, 153, 225, 0.3);
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.n8n-agent-example:hover {
+    border-color: rgba(129, 199, 82, 0.6);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(129, 199, 82, 0.2);
+}
+
+.n8n-agent-example-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.n8n-agent-example-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #81c752, #6ba843);
+    border-radius: 12px;
+    font-size: 24px;
+    color: #ffffff;
+    flex-shrink: 0;
+}
+
+.n8n-agent-example h4 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #ffffff;
+    margin: 0;
+}
+
+.n8n-agent-example p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 16px;
+}
+
+.n8n-agent-example-flow {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.n8n-agent-example-flow li {
+    display: flex;
+    align-items: start;
+    gap: 10px;
+    padding: 8px 0;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.n8n-agent-example-flow li i {
+    color: #4299e1;
+    margin-top: 2px;
+    flex-shrink: 0;
+}
+
+/* AI Agent CTA */
+.n8n-ai-agent-cta {
+    text-align: center;
+    padding: 50px;
+    background: linear-gradient(135deg, rgba(66, 153, 225, 0.15), rgba(129, 199, 82, 0.15));
+    border-radius: 16px;
+    border: 2px solid rgba(66, 153, 225, 0.4);
+}
+
+.n8n-ai-agent-cta h3 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 16px;
+}
+
+.n8n-ai-agent-cta p {
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 32px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.n8n-ai-agent-cta-buttons {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* ===================================
+   SECTION 10: PLATFORM COMPARISON
+   =================================== */
+.n8n-platform-comparison {
+    padding: 100px 0;
+    background: #ffffff;
+}
+
+.n8n-platform-comparison h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #0B1020;
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.n8n-platform-comparison .section-subtitle {
+    margin-bottom: 50px;
+}
+
+.n8n-comparison-table {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto 50px;
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e2e8f0;
+    position: relative;
+}
+
+.n8n-comparison-table::after {
+    content: '← Scroll to see more →';
+    position: absolute;
+    bottom: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 12px;
+    color: #81c752;
+    font-weight: 600;
+    display: none;
+    white-space: nowrap;
+}
+
+.n8n-comparison-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.n8n-comparison-table th,
+.n8n-comparison-table td {
+    padding: 20px 24px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+    vertical-align: middle;
+}
+
+.n8n-comparison-table thead th {
+    background: linear-gradient(135deg, #81c752, #6ba843);
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 17px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: none;
+}
+
+.n8n-comparison-table thead th:first-child {
+    border-top-left-radius: 12px;
+}
+
+.n8n-comparison-table thead th:last-child {
+    border-top-right-radius: 12px;
+}
+
+.n8n-comparison-table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.n8n-comparison-table tbody tr:hover {
+    background-color: #f7fafc;
+}
+
+.n8n-comparison-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.n8n-comparison-table tbody td:first-child {
+    font-weight: 600;
+    color: #0B1020;
+    background: #f7fafc;
+    font-size: 15px;
+}
+
+.n8n-comparison-table tbody td {
+    color: #4a5568;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.n8n-comparison-table tbody td strong {
+    color: #81c752;
+    font-weight: 600;
+}
+
+.n8n-comparison-table tbody td:nth-child(2) {
+    background: rgba(129, 199, 82, 0.03);
+}
+
+.n8n-comparison-links {
+    text-align: center;
+    margin-top: 60px;
+    padding: 50px 40px;
+    background: linear-gradient(135deg, #f0f9ff, #e0f2fe);
+    border-radius: 16px;
+    border: 2px solid #bae6fd;
+    box-shadow: 0 4px 15px rgba(129, 199, 82, 0.1);
+}
+
+.n8n-comparison-links p {
+    font-size: 20px;
+    color: #0B1020;
+    margin-bottom: 28px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+.n8n-comparison-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.n8n-comparison-buttons .btn {
+    min-width: 220px;
+    padding: 16px 32px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.n8n-comparison-buttons .btn-secondary {
+    background: linear-gradient(135deg, #7c50cc, #6540a8);
+    color: #ffffff;
+    border: 2px solid #7c50cc;
+}
+
+.n8n-comparison-buttons .btn-secondary:hover {
+    background: linear-gradient(135deg, #6540a8, #5a3890);
+    border-color: #5a3890;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(124, 80, 204, 0.3);
+}
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.n8n-platform-links a:hover {
+    background: #6540a8;
+    transform: translateY(-2px);
+}
+
+/* ===================================
+   SECTION 11: USE CASES
+   =================================== */
+.n8n-use-cases {
+    padding: 100px 0;
+    background: #f7fafc;
+}
+
+.n8n-use-cases h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #0B1020;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.n8n-use-cases-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.n8n-use-case {
+    background: #ffffff;
+    padding: 32px;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    border-left: 4px solid #81c752;
+    transition: all 0.3s ease;
+}
+
+.n8n-use-case:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.n8n-use-case-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #81c752, #6ba843);
+    border-radius: 10px;
+    font-size: 24px;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.n8n-use-case h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #0B1020;
+    margin-bottom: 12px;
+}
+
+.n8n-use-case p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #4a5568;
+    margin-bottom: 16px;
+}
+
+.n8n-use-case-flow {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.n8n-use-case-flow li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 0;
+    font-size: 14px;
+    color: #4a5568;
+}
+
+.n8n-use-case-flow li i {
+    color: #81c752;
+    font-size: 12px;
+}
+
+/* ===================================
+   SECTION 12: SECURITY
+   =================================== */
+.n8n-security {
+    padding: 100px 0;
+    background: #ffffff;
+}
+
+.n8n-security h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #0B1020;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.n8n-security-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.n8n-security-card {
+    background: #f7fafc;
+    padding: 28px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    transition: all 0.3s ease;
+}
+
+.n8n-security-card:hover {
+    background: #ffffff;
+    border-color: #81c752;
+    box-shadow: 0 5px 15px rgba(129, 199, 82, 0.2);
+}
+
+.n8n-security-icon {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #81c752, #6ba843);
+    border-radius: 10px;
+    font-size: 22px;
+    color: #ffffff;
+    margin-bottom: 16px;
+}
+
+.n8n-security-card h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #0B1020;
+    margin-bottom: 10px;
+}
+
+.n8n-security-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #4a5568;
+}
+
+/* ===================================
+   SECTION 13: IMPLEMENTATION PROCESS
+   =================================== */
+.n8n-process {
+    padding: 100px 0;
+    background: #f7fafc;
+}
+
+.n8n-process h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #0B1020;
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.n8n-process-timeline {
+    max-width: 900px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.n8n-process-timeline::before {
+    content: '';
+    position: absolute;
+    left: 30px;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: linear-gradient(to bottom, #81c752, #7c50cc);
+}
+
+.n8n-process-step {
+    position: relative;
+    padding-left: 80px;
+    margin-bottom: 50px;
+}
+
+.n8n-process-step:last-child {
+    margin-bottom: 0;
+}
+
+.n8n-process-number {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #81c752, #6ba843);
+    border-radius: 50%;
+    font-size: 24px;
+    font-weight: 700;
+    color: #ffffff;
+    box-shadow: 0 4px 10px rgba(129, 199, 82, 0.3);
+}
+
+.n8n-process-content {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.n8n-process-content:hover {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transform: translateY(-3px);
+}
+
+.n8n-process-content h3 {
+    font-size: 22px;
+    font-weight: 600;
+    color: #0B1020;
+    margin-bottom: 12px;
+}
+
+.n8n-process-content p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #4a5568;
+}
+
+/* Legacy support */
+.n8n-timeline {
+    max-width: 900px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.n8n-timeline::before {
+    content: '';
+    position: absolute;
+    left: 30px;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: linear-gradient(to bottom, #81c752, #7c50cc);
+}
+
+.n8n-timeline-item {
+    position: relative;
+    padding-left: 80px;
+    margin-bottom: 50px;
+}
+
+.n8n-timeline-marker {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #81c752, #6ba843);
+    border-radius: 50%;
+    font-size: 24px;
+    font-weight: 700;
+    color: #ffffff;
+    box-shadow: 0 4px 10px rgba(129, 199, 82, 0.3);
+}
+
+.n8n-timeline-content {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.n8n-timeline-content h3 {
+    font-size: 22px;
+    font-weight: 600;
+    color: #0B1020;
+    margin-bottom: 12px;
+}
+
+.n8n-timeline-content p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #4a5568;
+}
+
+/* ===================================
+   SECTION 14: FAQ
+   =================================== */
+.n8n-faq {
+    padding: 100px 0;
+    background: #ffffff;
+}
+
+.n8n-faq h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #0B1020;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.n8n-faq-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.n8n-faq-item {
+    margin-bottom: 16px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.n8n-faq-question {
+    width: 100%;
+    padding: 20px 24px;
+    background: #ffffff;
+    border: none;
+    text-align: left;
+    font-size: 18px;
+    font-weight: 600;
+    color: #0B1020;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.n8n-faq-question:hover {
+    background: #f7fafc;
+}
+
+.n8n-faq-question.active {
+    background: #f7fafc;
+    color: #81c752;
+}
+
+.n8n-faq-icon {
+    font-size: 20px;
+    color: #81c752;
+    transition: transform 0.3s ease;
+}
+
+.n8n-faq-question.active .n8n-faq-icon {
+    transform: rotate(180deg);
+}
+
+.n8n-faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+}
+
+.n8n-faq-answer.active {
+    max-height: 1000px;
+}
+
+.n8n-faq-answer p {
+    padding: 20px 24px;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #4a5568;
+    background: #ffffff;
+}
+
+/* ===================================
+   SECTION 15: FINAL CTA
+   =================================== */
+.n8n-final-cta {
+    padding: 100px 0;
+    background: linear-gradient(135deg, #0B1020 0%, #1a1f3a 100%);
+    color: #ffffff;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.n8n-final-cta::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        radial-gradient(circle at 30% 50%, rgba(129, 199, 82, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 70% 50%, rgba(124, 80, 204, 0.1) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+.n8n-cta-content {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.n8n-cta-content h2 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 24px;
+}
+
+.n8n-cta-content p {
+    font-size: 20px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 40px;
+}
+
+.n8n-cta-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* ===================================
+   BUTTONS
+   =================================== */
+.btn {
+    display: inline-block;
+    padding: 14px 32px;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #81c752, #6ba843);
+    color: #ffffff;
+    border: none;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #6ba843, #5a8f35);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(129, 199, 82, 0.3);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: #ffffff;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: #81c752;
+}
+
+.btn-large {
+    padding: 16px 40px;
+    font-size: 18px;
+}
+
+/* ===================================
+   RESPONSIVE STYLES
+   =================================== */
+@media (max-width: 1024px) {
+    .n8n-hero-content,
+    .n8n-intro-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .n8n-services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .n8n-architecture-flow {
+        gap: 15px;
+        padding: 30px 20px;
+    }
+    
+    .n8n-arch-step {
+        min-width: 120px;
+        max-width: 150px;
+        padding: 20px 15px;
+    }
+    
+    .n8n-arch-arrow {
+        display: none;
+    }
+    
+    .n8n-integrations-grid,
+    .n8n-advanced-grid,
+    .n8n-ai-workflows-grid,
+    .n8n-ai-grid,
+    .n8n-security-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .n8n-hosting-features {
+        grid-template-columns: 1fr;
+    }
+    
+    .n8n-comparison-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .n8n-comparison-table {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        border-radius: 8px;
+    }
+    
+    .n8n-comparison-table table {
+        min-width: 650px;
+    }
+    
+    .n8n-comparison-table th,
+    .n8n-comparison-table td {
+        padding: 16px 18px;
+        font-size: 14px;
+    }
+    
+    .n8n-comparison-buttons {
+        flex-direction: column;
+        gap: 12px;
+    }
+    
+    .n8n-comparison-buttons .btn {
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto;
+    }
+    
+    .n8n-ai-agents-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .n8n-agent-capabilities-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .n8n-agent-examples-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .n8n-use-cases-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .n8n-self-hosted-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .n8n-workflow-diagram {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .n8n-hero-title,
+    .n8n-ai-agents h2 {
+        font-size: 36px;
+    }
+    
+    .n8n-introduction h2,
+    .n8n-services h2,
+    .n8n-ai-workflows h2,
+    .n8n-use-cases h2,
+    .n8n-security h2,
+    .n8n-process h2,
+    .n8n-faq h2,
+    .n8n-cta-content h2,
+    .n8n-workflow-architecture h2,
+    .n8n-advanced h2,
+    .n8n-self-hosted h2,
+    .n8n-platform-comparison h2 {
+        font-size: 32px;
+    }
+    
+    .n8n-services-grid,
+    .n8n-integrations-grid,
+    .n8n-advanced-grid,
+    .n8n-ai-workflows-grid,
+    .n8n-ai-grid,
+    .n8n-ai-agents-grid,
+    .n8n-use-cases-grid,
+    .n8n-security-grid,
+    .n8n-self-hosted-grid,
+    .n8n-hosting-features {
+        grid-template-columns: 1fr;
+    }
+    
+    .n8n-architecture-flow {
+        flex-direction: column;
+        padding: 20px;
+    }
+    
+    .n8n-arch-step {
+        max-width: 100%;
+        width: 100%;
+    }
+    
+    .n8n-arch-arrow {
+        display: block;
+        transform: rotate(90deg);
+        margin: 10px 0;
+    }
+    
+    .n8n-hosting-feature {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .n8n-comparison-table {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        margin: 0 -20px 40px;
+        padding: 0 20px;
+    }
+    
+    .n8n-comparison-table::after {
+        display: block;
+    }
+    
+    .n8n-comparison-table table {
+        min-width: 600px;
+        font-size: 13px;
+    }
+    
+    .n8n-comparison-table th,
+    .n8n-comparison-table td {
+        padding: 14px 16px;
+        font-size: 13px;
+    }
+    
+    .n8n-comparison-table thead th {
+        font-size: 14px;
+    }
+    
+    .n8n-comparison-links {
+        padding: 30px 20px;
+        margin: 40px -20px 0;
+    }
+    
+    .n8n-comparison-links p {
+        font-size: 17px;
+    }
+    
+    .n8n-comparison-buttons .btn {
+        width: 100%;
+        max-width: 100%;
+        min-width: auto;
+    }
+    
+    .n8n-comparison-table tbody td:first-child {
+        min-width: 140px;
+        position: sticky;
+        left: 0;
+        z-index: 1;
+        box-shadow: 2px 0 5px rgba(0, 0, 0, 0.05);
+    }
+    
+    .n8n-workflow-diagram {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+    }
+    
+    .n8n-architecture-diagram,
+    .n8n-agent-diagram {
+        flex-direction: column;
+        gap: 16px;
+    }
+    
+    .n8n-agent-arch-diagram {
+        padding: 30px 15px;
+    }
+    
+    .n8n-timeline::before,
+    .n8n-process-timeline::before {
+        left: 20px;
+    }
+    
+    .n8n-timeline-item,
+    .n8n-process-step {
+        padding-left: 60px;
+    }
+    
+    .n8n-timeline-marker,
+    .n8n-process-number {
+        width: 50px;
+        height: 50px;
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .n8n-hero {
+        padding: 120px 0 80px 0;
+    }
+    
+    .n8n-hero-title {
+        font-size: 28px;
+    }
+    
+    .n8n-ai-agents h2 {
+        font-size: 28px;
+    }
+    
+    .n8n-ai-agents-header h2 {
+        font-size: 28px;
+    }
+    
+    .n8n-cta-content h2 {
+        font-size: 28px;
+    }
+    
+    .n8n-introduction h2,
+    .n8n-services h2,
+    .n8n-workflow-architecture h2,
+    .n8n-integrations h2,
+    .n8n-advanced h2,
+    .n8n-self-hosted h2,
+    .n8n-ai-workflows h2,
+    .n8n-platform-comparison h2,
+    .n8n-use-cases h2,
+    .n8n-security h2,
+    .n8n-process h2,
+    .n8n-faq h2 {
+        font-size: 26px;
+    }
+    
+    .n8n-cta-buttons,
+    .n8n-hero-cta,
+    .n8n-agents-cta-buttons,
+    .n8n-comparison-buttons {
+        flex-direction: column;
+        gap: 12px;
+    }
+    
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .n8n-architecture-flow {
+        padding: 15px;
+    }
+    
+    .n8n-arch-step {
+        padding: 15px 10px;
+    }
+    
+    .n8n-arch-step h3 {
+        font-size: 14px;
+    }
+    
+    .n8n-arch-step p {
+        font-size: 12px;
+    }
+    
+    .n8n-arch-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+    }
+    
+    .n8n-hosting-feature {
+        padding: 20px;
+    }
+    
+    .n8n-hosting-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+    }
+    
+    .n8n-comparison-item {
+        padding: 25px 20px;
+    }
+    
+    .n8n-comparison-table {
+        margin: 0 -15px 30px;
+        padding: 0 15px;
+        border-radius: 0;
+    }
+    
+    .n8n-comparison-table table {
+        min-width: 550px;
+        font-size: 12px;
+    }
+    
+    .n8n-comparison-table th,
+    .n8n-comparison-table td {
+        padding: 12px 10px;
+        font-size: 12px;
+    }
+    
+    .n8n-comparison-table thead th {
+        font-size: 13px;
+        padding: 14px 10px;
+    }
+    
+    .n8n-comparison-table tbody td:first-child {
+        min-width: 120px;
+        font-size: 12px;
+    }
+    
+    .n8n-comparison-links {
+        padding: 25px 15px;
+        margin: 30px -15px 0;
+        border-radius: 12px;
+    }
+    
+    .n8n-comparison-links p {
+        font-size: 16px;
+        margin-bottom: 20px;
+    }
+    
+    .n8n-comparison-buttons {
+        gap: 12px;
+    }
+    
+    .n8n-comparison-buttons .btn {
+        padding: 14px 24px;
+        font-size: 15px;
+        min-width: auto;
+    }
+    
+    .n8n-timeline-item,
+    .n8n-process-step {
+        padding-left: 50px;
+        margin-bottom: 35px;
+    }
+    
+    .n8n-timeline-marker,
+    .n8n-process-number {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+    }
+    
+    .n8n-timeline::before,
+    .n8n-process-timeline::before {
+        left: 15px;
+    }
+    
+    .n8n-faq-question {
+        font-size: 15px;
+        padding: 16px;
+    }
+    
+    .n8n-agent-arch-box {
+        padding: 15px;
+        min-width: 100px;
+    }
+    
+    .n8n-agent-arch-box span {
+        font-size: 14px;
+    }
+    
+    .n8n-agent-arch-box small {
+        font-size: 11px;
+    }
+}
+        flex-direction: column;
+    }
+    
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+}

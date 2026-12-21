@@ -1,0 +1,1239 @@
+/* ===================================
+   Make.com Solutions Page Styles
+   Prefix: mcs-
+   =================================== */
+
+/* ===================================
+   SECTION 1: HERO
+   =================================== */
+.mcs-hero {
+    padding: 150px 0 100px 0;
+    background: linear-gradient(135deg, #0B1020 0%, #1a1f3a 100%);
+    color: #ffffff;
+    position: relative;
+    overflow: hidden;
+}
+
+.mcs-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        radial-gradient(circle at 20% 50%, rgba(129, 199, 82, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 50%, rgba(124, 80, 204, 0.1) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+.mcs-hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.mcs-hero-text {
+    max-width: 600px;
+}
+
+.mcs-eyebrow {
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #81c752;
+    margin-bottom: 20px;
+    padding: 8px 16px;
+    background: rgba(129, 199, 82, 0.1);
+    border-radius: 20px;
+}
+
+.mcs-hero-title {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 24px;
+    color: #ffffff;
+}
+
+.mcs-hero-description {
+    font-size: 18px;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 32px;
+}
+
+.mcs-hero-cta {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.mcs-hero-cta .btn {
+    padding: 12px 24px;
+    font-size: 15px;
+    white-space: nowrap;
+}
+
+/* Workflow Diagram */
+.mcs-workflow-diagram {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 16px;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.mcs-workflow-node {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.mcs-workflow-node:hover {
+    background: rgba(255, 255, 255, 0.12);
+    border-color: #81c752;
+    transform: translateY(-5px);
+}
+
+.mcs-node-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.mcs-node-trigger .mcs-node-icon {
+    background: linear-gradient(135deg, #f59e0b, #d97706);
+    color: #ffffff;
+}
+
+.mcs-node-process .mcs-node-icon {
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    color: #ffffff;
+}
+
+.mcs-node-condition .mcs-node-icon {
+    background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+    color: #ffffff;
+}
+
+.mcs-node-ai .mcs-node-icon {
+    background: linear-gradient(135deg, #ec4899, #db2777);
+    color: #ffffff;
+}
+
+.mcs-node-automation .mcs-node-icon {
+    background: linear-gradient(135deg, #7c50cc, #6540a8);
+    color: #ffffff;
+}
+
+.mcs-node-result .mcs-node-icon {
+    background: linear-gradient(135deg, #81c752, #6ba843);
+    color: #ffffff;
+}
+
+.mcs-node-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+    text-align: center;
+}
+
+.mcs-workflow-arrow {
+    display: none;
+}
+
+/* ===================================
+   SECTION 2: INTRODUCTION
+   =================================== */
+.mcs-introduction {
+    padding: 100px 0;
+    background: #ffffff;
+}
+
+.mcs-introduction h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #0B1020;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.mcs-intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+}
+
+.mcs-intro-text {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #4a5568;
+}
+
+.mcs-intro-text p {
+    margin-bottom: 20px;
+}
+
+.mcs-benefit-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+.mcs-benefit-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+    color: #2d3748;
+    padding: 12px 16px;
+    background: #f7fafc;
+    border-radius: 8px;
+    border-left: 3px solid #81c752;
+}
+
+.mcs-benefit-list i {
+    color: #81c752;
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+/* ===================================
+   SECTION 3: SERVICES
+   =================================== */
+.mcs-services {
+    padding: 100px 0;
+    background: linear-gradient(to bottom, #f7fafc, #ffffff);
+}
+
+.mcs-services h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #0B1020;
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.section-subtitle {
+    font-size: 18px;
+    color: #4a5568;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.mcs-services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.mcs-service-card {
+    padding: 40px 30px;
+    background: #ffffff;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.mcs-service-card:hover {
+    border-color: #81c752;
+    box-shadow: 0 10px 30px rgba(129, 199, 82, 0.15);
+    transform: translateY(-5px);
+}
+
+.mcs-service-icon {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #81c752, #6ba843);
+    color: #ffffff;
+    border-radius: 12px;
+    font-size: 28px;
+    margin-bottom: 24px;
+}
+
+.mcs-service-card h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0B1020;
+    margin-bottom: 16px;
+}
+
+.mcs-service-card p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #4a5568;
+}
+
+/* ===================================
+   SECTION 4: WORKFLOW PROCESS
+   =================================== */
+.mcs-workflow-process {
+    padding: 100px 0;
+    background: #ffffff;
+}
+
+.mcs-workflow-process h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #0B1020;
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.mcs-process-steps {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 30px;
+    margin-top: 60px;
+}
+
+.mcs-process-step {
+    text-align: center;
+    padding: 30px 20px;
+    background: #f7fafc;
+    border-radius: 16px;
+    border: 2px solid #e2e8f0;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.mcs-process-step:hover {
+    border-color: #81c752;
+    box-shadow: 0 10px 30px rgba(129, 199, 82, 0.15);
+    transform: translateY(-5px);
+}
+
+.mcs-process-number {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #81c752, #6ba843);
+    color: #ffffff;
+    border-radius: 50%;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.mcs-process-icon {
+    font-size: 48px;
+    color: #81c752;
+    margin-bottom: 20px;
+}
+
+.mcs-process-step h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0B1020;
+    margin-bottom: 12px;
+}
+
+.mcs-process-step p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #4a5568;
+}
+
+/* ===================================
+   SECTION 5: INTEGRATIONS
+   =================================== */
+.mcs-integrations {
+    padding: 100px 0;
+    background: linear-gradient(to bottom, #f7fafc, #ffffff);
+}
+
+.mcs-integrations h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #0B1020;
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.mcs-integrations-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 60px;
+}
+
+.mcs-integration-category {
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 16px;
+    border: 2px solid #e2e8f0;
+    transition: all 0.3s ease;
+}
+
+.mcs-integration-category:hover {
+    border-color: #7c50cc;
+    box-shadow: 0 10px 30px rgba(124, 80, 204, 0.15);
+    transform: translateY(-5px);
+}
+
+.mcs-integration-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.mcs-integration-header i {
+    font-size: 32px;
+    color: #7c50cc;
+}
+
+.mcs-integration-header h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0B1020;
+}
+
+.mcs-integration-category ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.mcs-integration-category li {
+    padding: 10px 0;
+    color: #4a5568;
+    font-size: 15px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.mcs-integration-category li:last-child {
+    border-bottom: none;
+}
+
+/* ===================================
+   SECTION 6: AI WORKFLOWS
+   =================================== */
+.mcs-ai-workflows {
+    padding: 100px 0;
+    background: #ffffff;
+}
+
+.mcs-ai-workflows h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #0B1020;
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.mcs-ai-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 60px;
+}
+
+.mcs-ai-card {
+    padding: 40px 30px;
+    background: linear-gradient(135deg, #f8f9ff, #ffffff);
+    border-radius: 16px;
+    border: 2px solid #e2e8f0;
+    transition: all 0.3s ease;
+}
+
+.mcs-ai-card:hover {
+    border-color: #7c50cc;
+    box-shadow: 0 10px 30px rgba(124, 80, 204, 0.2);
+    transform: translateY(-5px);
+}
+
+.mcs-ai-icon {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #7c50cc, #6540a8);
+    color: #ffffff;
+    border-radius: 12px;
+    font-size: 28px;
+    margin-bottom: 24px;
+}
+
+.mcs-ai-card h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0B1020;
+    margin-bottom: 16px;
+}
+
+.mcs-ai-card p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #4a5568;
+}
+
+/* ===================================
+   SECTION 7: USE CASES
+   =================================== */
+.mcs-use-cases {
+    padding: 100px 0;
+    background: linear-gradient(to bottom, #f7fafc, #ffffff);
+}
+
+.mcs-use-cases h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #0B1020;
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.mcs-use-cases-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 60px;
+}
+
+.mcs-use-case {
+    padding: 40px 30px;
+    background: #ffffff;
+    border-radius: 16px;
+    border: 2px solid #e2e8f0;
+    transition: all 0.3s ease;
+}
+
+.mcs-use-case:hover {
+    border-color: #81c752;
+    box-shadow: 0 10px 30px rgba(129, 199, 82, 0.15);
+    transform: translateY(-5px);
+}
+
+.mcs-use-case-icon {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #81c752, #6ba843);
+    color: #ffffff;
+    border-radius: 12px;
+    font-size: 28px;
+    margin-bottom: 24px;
+}
+
+.mcs-use-case h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0B1020;
+    margin-bottom: 16px;
+}
+
+.mcs-use-case p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #4a5568;
+    margin-bottom: 12px;
+}
+
+.mcs-use-case p strong {
+    color: #0B1020;
+    font-weight: 600;
+}
+
+/* ===================================
+   SECTION 8: COMPARISON
+   =================================== */
+.mcs-comparison {
+    padding: 100px 0;
+    background: #ffffff;
+}
+
+.mcs-comparison h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #0B1020;
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.mcs-comparison-table {
+    max-width: 900px;
+    margin: 60px auto 0;
+    overflow-x: auto;
+}
+
+.mcs-comparison-table table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.mcs-comparison-table thead {
+    background: linear-gradient(135deg, #81c752, #6ba843);
+    color: #ffffff;
+}
+
+.mcs-comparison-table th {
+    padding: 20px;
+    text-align: left;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.mcs-comparison-table td {
+    padding: 20px;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 16px;
+}
+
+.mcs-comparison-table tbody tr:hover {
+    background: #f7fafc;
+}
+
+.mcs-comparison-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.mcs-comparison-table td:first-child {
+    font-weight: 600;
+    color: #0B1020;
+}
+
+.mcs-comparison-table td:nth-child(2) {
+    color: #e53e3e;
+}
+
+.mcs-comparison-table td:nth-child(3) {
+    color: #38a169;
+    font-weight: 600;
+}
+
+/* ===================================
+   SECTION 9: MONITORING
+   =================================== */
+.mcs-monitoring {
+    padding: 100px 0;
+    background: linear-gradient(to bottom, #f7fafc, #ffffff);
+}
+
+.mcs-monitoring h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #0B1020;
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.mcs-monitoring-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 60px;
+}
+
+.mcs-monitoring-card {
+    padding: 40px 30px;
+    background: #ffffff;
+    border-radius: 16px;
+    border: 2px solid #e2e8f0;
+    transition: all 0.3s ease;
+}
+
+.mcs-monitoring-card:hover {
+    border-color: #3b82f6;
+    box-shadow: 0 10px 30px rgba(59, 130, 246, 0.15);
+    transform: translateY(-5px);
+}
+
+.mcs-monitoring-icon {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    color: #ffffff;
+    border-radius: 12px;
+    font-size: 28px;
+    margin-bottom: 24px;
+}
+
+.mcs-monitoring-card h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0B1020;
+    margin-bottom: 16px;
+}
+
+.mcs-monitoring-card p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #4a5568;
+}
+
+/* ===================================
+   SECTION 10: IMPLEMENTATION PROCESS
+   =================================== */
+.mcs-process {
+    padding: 100px 0;
+    background: #ffffff;
+}
+
+.mcs-process h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #0B1020;
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.mcs-timeline {
+    max-width: 900px;
+    margin: 60px auto 0;
+    position: relative;
+}
+
+.mcs-timeline::before {
+    content: '';
+    position: absolute;
+    left: 30px;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: linear-gradient(to bottom, #81c752, #7c50cc);
+}
+
+.mcs-timeline-item {
+    position: relative;
+    padding-left: 80px;
+    margin-bottom: 50px;
+}
+
+.mcs-timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+.mcs-timeline-marker {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #81c752, #6ba843);
+    color: #ffffff;
+    border-radius: 50%;
+    font-size: 24px;
+    font-weight: 700;
+    box-shadow: 0 4px 15px rgba(129, 199, 82, 0.3);
+}
+
+.mcs-timeline-content {
+    padding: 30px;
+    background: #f7fafc;
+    border-radius: 12px;
+    border-left: 4px solid #81c752;
+}
+
+.mcs-timeline-content h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0B1020;
+    margin-bottom: 12px;
+}
+
+.mcs-timeline-content p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #4a5568;
+}
+
+/* ===================================
+   SECTION 11: FAQ
+   =================================== */
+.mcs-faq {
+    padding: 100px 0;
+    background: linear-gradient(to bottom, #f7fafc, #ffffff);
+}
+
+.mcs-faq h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #0B1020;
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.mcs-faq-list {
+    max-width: 900px;
+    margin: 60px auto 0;
+}
+
+.mcs-faq-item {
+    margin-bottom: 20px;
+    background: #ffffff;
+    border-radius: 12px;
+    border: 2px solid #e2e8f0;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.mcs-faq-item.active {
+    border-color: #81c752;
+    box-shadow: 0 4px 20px rgba(129, 199, 82, 0.15);
+}
+
+.mcs-faq-question {
+    width: 100%;
+    padding: 24px 30px;
+    background: none;
+    border: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    text-align: left;
+    font-size: 18px;
+    font-weight: 600;
+    color: #0B1020;
+    transition: all 0.3s ease;
+}
+
+.mcs-faq-question:hover {
+    color: #81c752;
+}
+
+.mcs-faq-question i {
+    font-size: 16px;
+    color: #81c752;
+    transition: transform 0.3s ease;
+}
+
+.mcs-faq-item.active .mcs-faq-question i {
+    transform: rotate(180deg);
+}
+
+.mcs-faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+}
+
+.mcs-faq-answer p {
+    padding: 0 30px 24px 30px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #4a5568;
+}
+
+/* ===================================
+   SECTION 12: FINAL CTA
+   =================================== */
+.mcs-final-cta {
+    padding: 100px 0;
+    background: linear-gradient(135deg, #0B1020 0%, #1a1f3a 100%);
+    color: #ffffff;
+    position: relative;
+    overflow: hidden;
+}
+
+.mcs-final-cta::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        radial-gradient(circle at 20% 50%, rgba(129, 199, 82, 0.15) 0%, transparent 50%),
+        radial-gradient(circle at 80% 50%, rgba(124, 80, 204, 0.15) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+.mcs-cta-content {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+}
+
+.mcs-cta-content h2 {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 24px;
+    color: #ffffff;
+}
+
+.mcs-cta-content p {
+    font-size: 20px;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 40px;
+}
+
+.mcs-cta-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* ===================================
+   BUTTON STYLES
+   =================================== */
+.btn {
+    display: inline-block;
+    padding: 14px 32px;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: 2px solid transparent;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #81c752, #6ba843);
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #6ba843, #5a9236);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(129, 199, 82, 0.3);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: #ffffff;
+    border-color: #ffffff;
+}
+
+.btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: #81c752;
+    color: #81c752;
+    transform: translateY(-2px);
+}
+
+.btn-large {
+    padding: 18px 40px;
+    font-size: 18px;
+}
+
+.btn i {
+    margin-right: 8px;
+}
+
+/* ===================================
+   RESPONSIVE BREAKPOINTS
+   =================================== */
+
+/* Tablets and Below (1024px) */
+@media (max-width: 1024px) {
+    .mcs-hero-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .mcs-hero-title {
+        font-size: 40px;
+    }
+
+    .mcs-intro-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .mcs-services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .mcs-process-steps {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .mcs-ai-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .mcs-monitoring-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile Devices (768px) */
+@media (max-width: 768px) {
+    .mcs-hero {
+        padding: 60px 0;
+    }
+
+    .mcs-hero-title {
+        font-size: 32px;
+    }
+
+    .mcs-hero-description {
+        font-size: 16px;
+    }
+
+    .mcs-workflow-diagram {
+        padding: 24px;
+    }
+
+    .mcs-introduction,
+    .mcs-services,
+    .mcs-workflow-process,
+    .mcs-integrations,
+    .mcs-ai-workflows,
+    .mcs-use-cases,
+    .mcs-comparison,
+    .mcs-monitoring,
+    .mcs-process,
+    .mcs-faq,
+    .mcs-final-cta {
+        padding: 60px 0;
+    }
+
+    .mcs-introduction h2,
+    .mcs-services h2,
+    .mcs-workflow-process h2,
+    .mcs-integrations h2,
+    .mcs-ai-workflows h2,
+    .mcs-use-cases h2,
+    .mcs-comparison h2,
+    .mcs-monitoring h2,
+    .mcs-process h2,
+    .mcs-faq h2,
+    .mcs-cta-content h2 {
+        font-size: 32px;
+    }
+
+    .section-subtitle {
+        font-size: 16px;
+    }
+
+    .mcs-services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mcs-process-steps {
+        grid-template-columns: 1fr;
+    }
+
+    .mcs-ai-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mcs-use-cases-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mcs-monitoring-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mcs-comparison-table {
+        font-size: 14px;
+    }
+
+    .mcs-comparison-table th,
+    .mcs-comparison-table td {
+        padding: 12px;
+    }
+
+    .mcs-timeline::before {
+        left: 20px;
+    }
+
+    .mcs-timeline-item {
+        padding-left: 60px;
+    }
+
+    .mcs-timeline-marker {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+    }
+
+    .mcs-cta-content h2 {
+        font-size: 28px;
+    }
+
+    .mcs-cta-content p {
+        font-size: 16px;
+    }
+
+    .mcs-cta-buttons {
+        flex-direction: column;
+    }
+
+    .mcs-cta-buttons .btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* Small Mobile Devices (480px) */
+@media (max-width: 480px) {
+    .mcs-hero-title {
+        font-size: 28px;
+    }
+
+    .mcs-eyebrow {
+        font-size: 12px;
+    }
+
+    .mcs-hero-cta {
+        flex-direction: column;
+    }
+
+    .mcs-hero-cta .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .mcs-workflow-node {
+        flex-direction: column;
+        text-align: center;
+        padding: 16px;
+    }
+
+    .mcs-node-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+    }
+
+    .mcs-node-label {
+        font-size: 14px;
+    }
+
+    .mcs-service-card,
+    .mcs-ai-card,
+    .mcs-use-case,
+    .mcs-monitoring-card {
+        padding: 24px 20px;
+    }
+
+    .mcs-service-icon,
+    .mcs-ai-icon,
+    .mcs-use-case-icon,
+    .mcs-monitoring-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 24px;
+    }
+
+    .mcs-faq-question {
+        font-size: 16px;
+        padding: 18px 20px;
+    }
+
+    .mcs-faq-answer p {
+        padding: 0 20px 20px 20px;
+        font-size: 14px;
+    }
+}
+
+
+/* Additional Responsive Styles for Grid Workflow */
+@media (max-width: 1024px) {
+    .mcs-workflow-diagram {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+        gap: 14px;
+        padding: 25px;
+    }
+    
+    .mcs-workflow-node {
+        padding: 18px;
+    }
+    
+    .mcs-node-icon {
+        width: 44px;
+        height: 44px;
+        font-size: 19px;
+    }
+}
+
+@media (max-width: 768px) {
+    .mcs-workflow-diagram {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        gap: 12px;
+        padding: 20px;
+    }
+    
+    .mcs-workflow-node {
+        padding: 16px;
+    }
+    
+    .mcs-node-icon {
+        width: 42px;
+        height: 42px;
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .mcs-workflow-diagram {
+        padding: 15px;
+        gap: 10px;
+    }
+    
+    .mcs-workflow-node {
+        padding: 14px;
+    }
+    
+    .mcs-node-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 17px;
+    }
+    
+    .mcs-node-label {
+        font-size: 13px;
+    }
+}
