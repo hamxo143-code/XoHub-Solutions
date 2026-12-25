@@ -1,0 +1,503 @@
+/* ============================================================
+   XOHUB SOLUTIONS - PORTFOLIO HERO 2027 REDESIGN
+   Editorial-style portfolio introduction
+   Isolated CSS Architecture with xh-portfolio- namespace
+   ============================================================ */
+
+/* ============================================================
+   ROOT SECTION - ALL STYLES SCOPED UNDER #xh-portfolio-hero
+   ============================================================ */
+
+#xh-portfolio-hero {
+    position: relative;
+    background: linear-gradient(135deg, #FAFBFC 0%, #F4F6F8 100%);
+    padding: 160px 0 120px;
+    min-height: auto;
+    overflow: hidden;
+}
+
+/* Subtle ambient pattern */
+#xh-portfolio-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: 
+        radial-gradient(circle at 20% 30%, rgba(129, 199, 82, 0.03) 0%, transparent 50%),
+        radial-gradient(circle at 80% 70%, rgba(124, 80, 204, 0.03) 0%, transparent 50%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* Container */
+.xh-portfolio-hero__container {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 0 32px;
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 80px;
+    align-items: center;
+}
+
+/* ============================================================
+   CONTENT COLUMN
+   ============================================================ */
+
+.xh-portfolio-hero__content {
+    max-width: 100%;
+}
+
+/* Eyebrow */
+.xh-portfolio-hero__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #0B1020;
+    margin-bottom: 32px;
+    padding: 8px 0;
+    opacity: 0.6;
+}
+
+.xh-portfolio-hero__eyebrow-text {
+    display: inline-block;
+}
+
+.xh-portfolio-hero__eyebrow-separator {
+    color: #81c752;
+    font-weight: 400;
+}
+
+/* Main Title */
+.xh-portfolio-hero__title {
+    font-size: clamp(2.25rem, 5.5vw, 4rem);
+    font-weight: 700;
+    line-height: 1.1;
+    color: #0B1020;
+    margin-bottom: 32px;
+    letter-spacing: -0.03em;
+}
+
+.xh-portfolio-hero__title-accent {
+    display: inline;
+    background: linear-gradient(135deg, #81c752 0%, #7c50cc 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Description */
+.xh-portfolio-hero__description {
+    font-size: 1.125rem;
+    line-height: 1.75;
+    color: rgba(11, 16, 32, 0.7);
+    margin-bottom: 44px;
+    max-width: 620px;
+}
+
+/* CTA Actions */
+.xh-portfolio-hero__actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.xh-portfolio-hero__btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 18px 36px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 12px;
+    text-decoration: none;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    white-space: nowrap;
+    box-sizing: border-box;
+}
+
+.xh-portfolio-hero__btn--primary {
+    background: linear-gradient(135deg, #81c752 0%, #6ba845 100%);
+    color: #FFFFFF;
+    box-shadow: 0 4px 20px rgba(129, 199, 82, 0.3);
+}
+
+.xh-portfolio-hero__btn--primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 30px rgba(129, 199, 82, 0.4);
+}
+
+.xh-portfolio-hero__btn--secondary {
+    background: #FFFFFF;
+    color: #0B1020;
+    border: 2px solid rgba(11, 16, 32, 0.12);
+    box-shadow: 0 2px 12px rgba(11, 16, 32, 0.08);
+}
+
+.xh-portfolio-hero__btn--secondary:hover {
+    background: #0B1020;
+    color: #FFFFFF;
+    border-color: #0B1020;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 30px rgba(11, 16, 32, 0.15);
+}
+
+/* ============================================================
+   VISUAL COLUMN
+   ============================================================ */
+
+.xh-portfolio-hero__visual {
+    position: relative;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.xh-portfolio-hero__visual-frame {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.6);
+    border: 2px solid rgba(11, 16, 32, 0.08);
+    border-radius: 24px;
+    padding: 60px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(20px);
+    overflow: hidden;
+    box-shadow: 
+        0 20px 60px rgba(11, 16, 32, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+/* Accent Elements */
+.xh-portfolio-hero__visual-accent {
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    opacity: 0.15;
+    filter: blur(40px);
+    pointer-events: none;
+}
+
+.xh-portfolio-hero__visual-accent--green {
+    background: #81c752;
+    top: 20%;
+    right: 10%;
+    animation: xh-float 6s ease-in-out infinite;
+}
+
+.xh-portfolio-hero__visual-accent--purple {
+    background: #7c50cc;
+    bottom: 20%;
+    left: 10%;
+    animation: xh-float 8s ease-in-out infinite reverse;
+}
+
+@keyframes xh-float {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    50% { transform: translate(20px, -20px) scale(1.1); }
+}
+
+/* Pattern Overlay */
+.xh-portfolio-hero__visual-pattern {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: 
+        repeating-linear-gradient(90deg, rgba(129, 199, 82, 0.03) 0px, transparent 1px, transparent 60px),
+        repeating-linear-gradient(0deg, rgba(124, 80, 204, 0.03) 0px, transparent 1px, transparent 60px);
+    pointer-events: none;
+}
+
+/* Visual Text */
+.xh-portfolio-hero__visual-text {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+}
+
+.xh-portfolio-hero__visual-line {
+    display: block;
+    font-size: clamp(1.5rem, 3vw, 2.25rem);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    background: linear-gradient(135deg, #0B1020 0%, #2a3550 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    opacity: 0.9;
+}
+
+.xh-portfolio-hero__visual-line:nth-child(2) {
+    background: linear-gradient(135deg, #81c752 0%, #6ba845 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.xh-portfolio-hero__visual-line:nth-child(3) {
+    background: linear-gradient(135deg, #7c50cc 0%, #6342a8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* ============================================================
+   RESPONSIVE DESIGN
+   ============================================================ */
+
+/* Large Desktop (1441px+) */
+@media (min-width: 1441px) {
+    #xh-portfolio-hero {
+        padding: 180px 0 140px;
+    }
+
+    .xh-portfolio-hero__container {
+        max-width: 1400px;
+        gap: 100px;
+    }
+
+    .xh-portfolio-hero__visual {
+        height: 550px;
+    }
+}
+
+/* Desktop (1025px - 1440px) */
+@media (min-width: 1025px) and (max-width: 1440px) {
+    #xh-portfolio-hero {
+        padding: 150px 0 110px;
+    }
+
+    .xh-portfolio-hero__container {
+        padding: 0 40px;
+        gap: 70px;
+    }
+
+    .xh-portfolio-hero__visual {
+        height: 480px;
+    }
+}
+
+/* Tablet (max-width: 1024px) */
+@media (max-width: 1024px) {
+    #xh-portfolio-hero {
+        padding: 130px 0 90px;
+    }
+
+    .xh-portfolio-hero__container {
+        grid-template-columns: 1fr;
+        gap: 60px;
+        padding: 0 32px;
+    }
+
+    .xh-portfolio-hero__content {
+        text-align: left;
+        max-width: 100%;
+    }
+
+    .xh-portfolio-hero__title {
+        font-size: 3rem;
+    }
+
+    .xh-portfolio-hero__description {
+        font-size: 1.0625rem;
+        max-width: 100%;
+    }
+
+    .xh-portfolio-hero__visual {
+        height: 400px;
+    }
+
+    .xh-portfolio-hero__visual-frame {
+        padding: 50px 30px;
+    }
+}
+
+/* Mobile Landscape (max-width: 768px) */
+@media (max-width: 768px) {
+    #xh-portfolio-hero {
+        padding: 120px 0 80px;
+    }
+
+    .xh-portfolio-hero__container {
+        gap: 50px;
+        padding: 0 24px;
+    }
+
+    .xh-portfolio-hero__eyebrow {
+        font-size: 0.625rem;
+        margin-bottom: 24px;
+    }
+
+    .xh-portfolio-hero__title {
+        font-size: 2.5rem;
+        margin-bottom: 24px;
+    }
+
+    .xh-portfolio-hero__description {
+        font-size: 1rem;
+        line-height: 1.65;
+        margin-bottom: 36px;
+    }
+
+    .xh-portfolio-hero__btn {
+        padding: 16px 32px;
+        font-size: 0.9375rem;
+    }
+
+    .xh-portfolio-hero__visual {
+        height: 360px;
+    }
+
+    .xh-portfolio-hero__visual-frame {
+        padding: 40px 25px;
+        border-radius: 20px;
+    }
+
+    .xh-portfolio-hero__visual-line {
+        font-size: 1.75rem;
+    }
+}
+
+/* Mobile Portrait (max-width: 430px) */
+@media (max-width: 430px) {
+    #xh-portfolio-hero {
+        padding: 110px 0 70px;
+    }
+
+    .xh-portfolio-hero__container {
+        gap: 45px;
+        padding: 0 20px;
+    }
+
+    .xh-portfolio-hero__eyebrow {
+        font-size: 0.5625rem;
+        gap: 8px;
+        margin-bottom: 20px;
+    }
+
+    .xh-portfolio-hero__title {
+        font-size: 2rem;
+        line-height: 1.15;
+        margin-bottom: 20px;
+    }
+
+    .xh-portfolio-hero__description {
+        font-size: 0.9375rem;
+        line-height: 1.6;
+        margin-bottom: 32px;
+    }
+
+    .xh-portfolio-hero__actions {
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+    }
+
+    .xh-portfolio-hero__btn {
+        width: 100%;
+        padding: 15px 28px;
+        font-size: 0.875rem;
+    }
+
+    .xh-portfolio-hero__visual {
+        height: 320px;
+    }
+
+    .xh-portfolio-hero__visual-frame {
+        padding: 35px 20px;
+        border-radius: 18px;
+    }
+
+    .xh-portfolio-hero__visual-text {
+        gap: 16px;
+    }
+
+    .xh-portfolio-hero__visual-line {
+        font-size: 1.5rem;
+    }
+}
+
+/* Extra Small Mobile (max-width: 390px) */
+@media (max-width: 390px) {
+    #xh-portfolio-hero {
+        padding: 105px 0 65px;
+    }
+
+    .xh-portfolio-hero__title {
+        font-size: 1.875rem;
+    }
+
+    .xh-portfolio-hero__description {
+        font-size: 0.875rem;
+    }
+
+    .xh-portfolio-hero__visual {
+        height: 300px;
+    }
+
+    .xh-portfolio-hero__visual-line {
+        font-size: 1.375rem;
+    }
+}
+
+/* Extra Extra Small Mobile (max-width: 360px) */
+@media (max-width: 360px) {
+    #xh-portfolio-hero {
+        padding: 100px 0 60px;
+    }
+
+    .xh-portfolio-hero__container {
+        padding: 0 16px;
+        gap: 40px;
+    }
+
+    .xh-portfolio-hero__title {
+        font-size: 1.75rem;
+    }
+
+    .xh-portfolio-hero__description {
+        font-size: 0.8125rem;
+    }
+
+    .xh-portfolio-hero__btn {
+        padding: 14px 24px;
+        font-size: 0.8125rem;
+    }
+
+    .xh-portfolio-hero__visual {
+        height: 280px;
+    }
+
+    .xh-portfolio-hero__visual-frame {
+        padding: 30px 16px;
+    }
+
+    .xh-portfolio-hero__visual-line {
+        font-size: 1.25rem;
+    }
+}
+
+/* ============================================================
+   END OF PORTFOLIO HERO 2027 STYLES
+   ============================================================ */

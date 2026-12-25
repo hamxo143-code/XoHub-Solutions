@@ -1,0 +1,522 @@
+/* ============================================================
+   XOHUB SOLUTIONS - PORTFOLIO WHY CHOOSE XOHUB SECTION 06 2027
+   Premium Editorial Layout with Differentiators
+   Isolated CSS Architecture with xh-portfolio- namespace
+   ============================================================ */
+
+/* ============================================================
+   ROOT SECTION - ALL STYLES SCOPED UNDER #xh-portfolio-why-xohub
+   ============================================================ */
+
+#xh-portfolio-why-xohub {
+    position: relative;
+    background: linear-gradient(180deg, #FFFFFF 0%, #FAFBFC 100%);
+    padding: 120px 0;
+    overflow: hidden;
+}
+
+/* Subtle ambient pattern */
+#xh-portfolio-why-xohub::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: 
+        radial-gradient(circle at 20% 50%, rgba(129, 199, 82, 0.03) 0%, transparent 50%),
+        radial-gradient(circle at 80% 30%, rgba(124, 80, 204, 0.03) 0%, transparent 50%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* ============================================================
+   CONTAINER & INTRO
+   ============================================================ */
+
+.xh-portfolio-why-xohub__container {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 0 32px;
+    position: relative;
+    z-index: 2;
+}
+
+/* Section Header */
+.xh-portfolio-why-xohub__header {
+    max-width: 1000px;
+    margin-bottom: 80px;
+}
+
+.xh-portfolio-why-xohub__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #0B1020;
+    margin-bottom: 24px;
+    padding: 8px 0;
+    opacity: 0.6;
+}
+
+.xh-portfolio-why-xohub__heading {
+    font-size: clamp(2.25rem, 4.5vw, 3.5rem);
+    font-weight: 700;
+    line-height: 1.15;
+    color: #0B1020;
+    margin-bottom: 24px;
+    letter-spacing: -0.02em;
+}
+
+.xh-portfolio-why-xohub__description {
+    font-size: 1.125rem;
+    line-height: 1.75;
+    color: rgba(11, 16, 32, 0.7);
+    max-width: 720px;
+}
+
+/* ============================================================
+   CONTENT GRID - SPLIT LAYOUT
+   ============================================================ */
+
+.xh-portfolio-why-xohub__content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: start;
+    margin-bottom: 0;
+}
+
+/* Left side: Statement/Statement area */
+.xh-portfolio-why-xohub__statement {
+    padding-right: 20px;
+}
+
+.xh-portfolio-why-xohub__statement-label {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #7c50cc;
+    background: rgba(124, 80, 204, 0.1);
+    padding: 6px 12px;
+    border-radius: 6px;
+    margin-bottom: 24px;
+}
+
+.xh-portfolio-why-xohub__statement-title {
+    font-size: 1.75rem;
+    font-weight: 700;
+    line-height: 1.4;
+    color: #0B1020;
+    margin-bottom: 32px;
+}
+
+.xh-portfolio-why-xohub__statement-text {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: rgba(11, 16, 32, 0.75);
+    margin-bottom: 32px;
+}
+
+/* Accent bar (subtle separator) */
+.xh-portfolio-why-xohub__accent-bar {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 32px;
+}
+
+.xh-portfolio-why-xohub__accent-bar-item {
+    width: 4px;
+    height: 32px;
+    background: linear-gradient(180deg, #81c752 0%, #6ba845 100%);
+    border-radius: 2px;
+}
+
+.xh-portfolio-why-xohub__accent-bar-item:nth-child(2) {
+    background: linear-gradient(180deg, #7c50cc 0%, #6a4299 100%);
+    opacity: 0.6;
+}
+
+.xh-portfolio-why-xohub__accent-bar-item:nth-child(3) {
+    background: linear-gradient(180deg, #81c752 0%, #6ba845 100%);
+    opacity: 0.4;
+}
+
+/* Right side: Differentiators grid */
+.xh-portfolio-why-xohub__differentiators {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+/* Individual differentiator item */
+.xh-portfolio-why-xohub__differentiator {
+    display: grid;
+    grid-template-columns: 60px 1fr;
+    gap: 24px;
+    padding: 24px;
+    background: #FFFFFF;
+    border: 1px solid rgba(11, 16, 32, 0.08);
+    border-radius: 12px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.xh-portfolio-why-xohub__differentiator::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: linear-gradient(180deg, #81c752 0%, transparent 100%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.xh-portfolio-why-xohub__differentiator:hover {
+    border-color: rgba(129, 199, 82, 0.2);
+    background: rgba(129, 199, 82, 0.01);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(11, 16, 32, 0.06);
+}
+
+.xh-portfolio-why-xohub__differentiator:hover::before {
+    opacity: 1;
+}
+
+/* Number badge */
+.xh-portfolio-why-xohub__number {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    min-width: 60px;
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #81c752 0%, #6ba845 100%);
+    border-radius: 10px;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #FFFFFF;
+    flex-shrink: 0;
+    box-shadow: 0 2px 10px rgba(129, 199, 82, 0.15);
+}
+
+/* Differentiator content */
+.xh-portfolio-why-xohub__diff-content {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding-top: 2px;
+}
+
+.xh-portfolio-why-xohub__diff-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #0B1020;
+    line-height: 1.4;
+}
+
+.xh-portfolio-why-xohub__diff-description {
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    color: rgba(11, 16, 32, 0.65);
+}
+
+/* ============================================================
+   RESPONSIVE DESIGN
+   ============================================================ */
+
+/* Large Desktop (1441px+) */
+@media (min-width: 1441px) {
+    #xh-portfolio-why-xohub {
+        padding: 140px 0;
+    }
+
+    .xh-portfolio-why-xohub__container {
+        max-width: 1400px;
+    }
+
+    .xh-portfolio-why-xohub__header {
+        margin-bottom: 100px;
+    }
+
+    .xh-portfolio-why-xohub__content {
+        gap: 100px;
+    }
+
+    .xh-portfolio-why-xohub__statement-title {
+        font-size: 1.875rem;
+    }
+}
+
+/* Desktop (1025px - 1440px) */
+@media (min-width: 1025px) and (max-width: 1440px) {
+    #xh-portfolio-why-xohub {
+        padding: 100px 0;
+    }
+
+    .xh-portfolio-why-xohub__container {
+        padding: 0 40px;
+    }
+
+    .xh-portfolio-why-xohub__header {
+        margin-bottom: 70px;
+    }
+
+    .xh-portfolio-why-xohub__heading {
+        font-size: 3rem;
+    }
+
+    .xh-portfolio-why-xohub__content {
+        gap: 60px;
+    }
+}
+
+/* Tablet (769px - 1024px) */
+@media (max-width: 1024px) {
+    #xh-portfolio-why-xohub {
+        padding: 80px 0;
+    }
+
+    .xh-portfolio-why-xohub__container {
+        padding: 0 32px;
+    }
+
+    .xh-portfolio-why-xohub__header {
+        margin-bottom: 60px;
+    }
+
+    .xh-portfolio-why-xohub__heading {
+        font-size: 2.5rem;
+    }
+
+    .xh-portfolio-why-xohub__content {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .xh-portfolio-why-xohub__statement {
+        padding-right: 0;
+        padding-bottom: 20px;
+        border-bottom: 1px solid rgba(11, 16, 32, 0.1);
+    }
+
+    .xh-portfolio-why-xohub__statement-title {
+        font-size: 1.5rem;
+    }
+
+    .xh-portfolio-why-xohub__differentiators {
+        gap: 24px;
+    }
+
+    .xh-portfolio-why-xohub__differentiator {
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .xh-portfolio-why-xohub__number {
+        min-width: 52px;
+        width: 52px;
+        height: 52px;
+        font-size: 1.25rem;
+    }
+
+    .xh-portfolio-why-xohub__diff-title {
+        font-size: 0.95rem;
+    }
+}
+
+/* Mobile Landscape (max-width: 768px) */
+@media (max-width: 768px) {
+    #xh-portfolio-why-xohub {
+        padding: 70px 0;
+    }
+
+    .xh-portfolio-why-xohub__container {
+        padding: 0 24px;
+    }
+
+    .xh-portfolio-why-xohub__header {
+        margin-bottom: 50px;
+    }
+
+    .xh-portfolio-why-xohub__heading {
+        font-size: 2rem;
+        margin-bottom: 20px;
+    }
+
+    .xh-portfolio-why-xohub__description {
+        font-size: 1rem;
+    }
+
+    .xh-portfolio-why-xohub__content {
+        gap: 40px;
+    }
+
+    .xh-portfolio-why-xohub__statement {
+        padding-right: 0;
+        padding-bottom: 20px;
+        border-bottom: 1px solid rgba(11, 16, 32, 0.08);
+    }
+
+    .xh-portfolio-why-xohub__statement-title {
+        font-size: 1.375rem;
+    }
+
+    .xh-portfolio-why-xohub__statement-text {
+        font-size: 0.9375rem;
+    }
+
+    .xh-portfolio-why-xohub__differentiators {
+        gap: 20px;
+    }
+
+    .xh-portfolio-why-xohub__differentiator {
+        grid-template-columns: 50px 1fr;
+        gap: 16px;
+        padding: 18px;
+    }
+
+    .xh-portfolio-why-xohub__number {
+        min-width: 50px;
+        width: 50px;
+        height: 50px;
+        font-size: 1.125rem;
+    }
+
+    .xh-portfolio-why-xohub__diff-title {
+        font-size: 0.9375rem;
+    }
+
+    .xh-portfolio-why-xohub__diff-description {
+        font-size: 0.875rem;
+    }
+}
+
+/* Mobile Portrait (max-width: 430px) */
+@media (max-width: 430px) {
+    #xh-portfolio-why-xohub {
+        padding: 60px 0;
+    }
+
+    .xh-portfolio-why-xohub__container {
+        padding: 0 20px;
+    }
+
+    .xh-portfolio-why-xohub__header {
+        margin-bottom: 40px;
+    }
+
+    .xh-portfolio-why-xohub__eyebrow {
+        font-size: 0.625rem;
+        margin-bottom: 16px;
+    }
+
+    .xh-portfolio-why-xohub__heading {
+        font-size: 1.75rem;
+        margin-bottom: 16px;
+        line-height: 1.25;
+    }
+
+    .xh-portfolio-why-xohub__description {
+        font-size: 0.9375rem;
+        line-height: 1.6;
+    }
+
+    .xh-portfolio-why-xohub__content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .xh-portfolio-why-xohub__statement {
+        padding-right: 0;
+        padding-bottom: 24px;
+        border-bottom: 1px solid rgba(11, 16, 32, 0.08);
+    }
+
+    .xh-portfolio-why-xohub__statement-label {
+        font-size: 0.65rem;
+        padding: 5px 10px;
+        margin-bottom: 16px;
+    }
+
+    .xh-portfolio-why-xohub__statement-title {
+        font-size: 1.25rem;
+        margin-bottom: 20px;
+        line-height: 1.35;
+    }
+
+    .xh-portfolio-why-xohub__statement-text {
+        font-size: 0.875rem;
+        line-height: 1.6;
+        margin-bottom: 20px;
+    }
+
+    .xh-portfolio-why-xohub__accent-bar {
+        margin-bottom: 24px;
+        gap: 10px;
+    }
+
+    .xh-portfolio-why-xohub__accent-bar-item {
+        height: 24px;
+        width: 3px;
+    }
+
+    .xh-portfolio-why-xohub__differentiators {
+        gap: 16px;
+    }
+
+    .xh-portfolio-why-xohub__differentiator {
+        grid-template-columns: 46px 1fr;
+        gap: 14px;
+        padding: 16px;
+        border-radius: 10px;
+    }
+
+    .xh-portfolio-why-xohub__number {
+        min-width: 46px;
+        width: 46px;
+        height: 46px;
+        font-size: 1rem;
+    }
+
+    .xh-portfolio-why-xohub__diff-content {
+        gap: 6px;
+    }
+
+    .xh-portfolio-why-xohub__diff-title {
+        font-size: 0.875rem;
+        line-height: 1.35;
+    }
+
+    .xh-portfolio-why-xohub__diff-description {
+        font-size: 0.8125rem;
+        line-height: 1.5;
+    }
+}
+
+/* Extra Small Mobile (max-width: 390px) */
+@media (max-width: 390px) {
+    .xh-portfolio-why-xohub__heading {
+        font-size: 1.625rem;
+    }
+
+    .xh-portfolio-why-xohub__statement-title {
+        font-size: 1.125rem;
+    }
+
+    .xh-portfolio-why-xohub__diff-title {
+        font-size: 0.8125rem;
+    }
+}
+
+/* ============================================================
+   END OF PORTFOLIO WHY XOHUB SECTION 06 STYLES
+   ============================================================ */
