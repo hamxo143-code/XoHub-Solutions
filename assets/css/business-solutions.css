@@ -408,17 +408,22 @@
     }
 
     .hero-business__visual {
-        height: 350px;
-        margin: 0 -24px;
-        width: calc(100% + 48px);
+        height: auto;
+        margin: 0;
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 16px;
     }
 
     .hero-visual__card {
         width: 85px;
         height: 85px;
         font-size: 11px;
-        position: static;
-        margin: 0 auto;
+        position: relative;
+        margin: 0;
     }
 
     .card__icon {
@@ -428,17 +433,19 @@
     }
 
     .hero-visual__glow--1 {
-        width: 200px;
-        height: 200px;
-        top: 50px;
-        right: -100px;
+        display: none;
     }
 
     .hero-visual__glow--2 {
-        width: 250px;
-        height: 250px;
-        bottom: -100px;
-        left: -100px;
+        display: none;
+    }
+
+    .hero-visual__hub {
+        display: none;
+    }
+
+    .hero-visual__connections {
+        display: none;
     }
 }
 
@@ -447,7 +454,8 @@
    ============================================================ */
 @media (max-width: 480px) {
     #hero-business-solutions {
-        padding: 48px 0;
+        margin-top: calc(var(--top-bar-height) + var(--nav-height) + 10px);
+        padding: 20px 0 40px 0;
     }
 
     .hero-business__eyebrow {
@@ -477,19 +485,44 @@
     }
 
     .hero-business__visual {
-        height: 280px;
+        height: auto;
+        margin: 0;
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 16px;
     }
 
     .hero-visual__card {
         width: 75px;
         height: 75px;
         font-size: 10px;
+        position: relative;
+        margin: 0;
     }
 
     .card__icon {
         width: 28px;
         height: 28px;
         font-size: 14px;
+    }
+
+    .hero-visual__glow--1 {
+        display: none;
+    }
+
+    .hero-visual__glow--2 {
+        display: none;
+    }
+
+    .hero-visual__hub {
+        display: none;
+    }
+
+    .hero-visual__connections {
+        display: none;
     }
 }
 
