@@ -1113,72 +1113,203 @@ body {
 
     .vibe-hero__container {
         grid-template-columns: 1fr;
-        gap: 32px;
+        gap: 28px;
         padding: 0 16px;
     }
 
     .vibe-hero__content {
-        gap: 12px;
+        gap: 14px;
+    }
+
+    .vibe-hero__eyebrow {
+        font-size: 0.65rem;
+        padding: 5px 12px;
     }
 
     .vibe-hero__headline {
-        font-size: 1.6rem;
+        font-size: 1.75rem;
         line-height: 1.3;
+        letter-spacing: -0.015em;
     }
 
     .vibe-hero__description {
         font-size: 0.9rem;
-        line-height: 1.5;
+        line-height: 1.55;
+        max-width: 100%;
     }
 
     .vibe-hero__info-strip {
+        display: grid;
         grid-template-columns: repeat(2, 1fr);
-        padding: 10px;
-        margin-top: 6px;
+        gap: 1px;
+        padding: 12px;
+        margin-top: 8px;
+        border-radius: 10px;
+        width: 100%;
+        max-width: 100%;
     }
 
     .vibe-info-item {
-        padding: 6px 8px;
-        gap: 2px;
+        padding: 10px 12px;
+        gap: 4px;
+        border-right: none;
+        border-bottom: none;
+    }
+
+    .vibe-info-item:nth-child(1),
+    .vibe-info-item:nth-child(2) {
+        border-right: 1px solid var(--vibe-gray-200);
+    }
+
+    .vibe-info-item:nth-child(1),
+    .vibe-info-item:nth-child(3) {
+        border-bottom: 1px solid var(--vibe-gray-200);
     }
 
     .vibe-info-label {
         font-size: 0.6rem;
+        font-weight: 600;
     }
 
     .vibe-info-value {
-        font-size: 0.8rem;
+        font-size: 0.85rem;
+        font-weight: 700;
     }
 
     .vibe-hero__actions {
-        gap: 8px;
-        margin-top: 10px;
+        display: flex;
+        flex-direction: row;
+        gap: 10px;
+        margin-top: 12px;
+        width: 100%;
     }
 
     .vibe-btn {
-        padding: 10px 16px;
+        padding: 11px 18px;
         font-size: 0.85rem;
+        font-weight: 600;
         flex: 1;
+        height: 44px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .vibe-btn i {
+        font-size: 0.95rem;
     }
 
     .vibe-workflow {
         flex-wrap: wrap;
         gap: 8px;
-        padding: 12px;
+        padding: 14px;
+        border-radius: 14px;
     }
 
     .vibe-workflow__stage {
         flex: 0 0 calc(50% - 4px);
     }
 
+    .vibe-workflow__arrow {
+        flex: 0 0 100%;
+        height: 24px;
+        transform: rotate(90deg);
+        color: var(--vibe-gray-300);
+    }
+
     .vibe-workflow__icon {
-        width: 36px;
-        height: 36px;
-        font-size: 0.95rem;
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
     }
 
     .vibe-workflow__label {
-        font-size: 0.7rem;
+        font-size: 0.75rem;
+        font-weight: 600;
+    }
+
+    .vibe-code-editor {
+        flex: 0 0 calc(50% - 4px);
+        border-radius: 8px;
+    }
+
+    .vibe-product-preview {
+        flex: 0 0 calc(50% - 4px);
+        border-radius: 8px;
+    }
+
+    .vibe-editor__header {
+        padding: 8px 10px;
+        gap: 6px;
+    }
+
+    .vibe-editor__dots {
+        gap: 4px;
+    }
+
+    .vibe-editor__dots span {
+        width: 7px;
+        height: 7px;
+    }
+
+    .vibe-editor__filename {
+        font-size: 0.65rem;
+        display: inline;
+    }
+
+    .vibe-editor__body {
+        padding: 6px 8px;
+        font-size: 0.6rem;
+        line-height: 1.4;
+    }
+
+    .vibe-preview__header {
+        height: 20px;
+    }
+
+    .vibe-preview__content {
+        padding: 6px;
+        gap: 4px;
+    }
+
+    .vibe-preview__line {
+        height: 5px;
+    }
+
+    .vibe-ai-badge {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 10px;
+        padding: 10px 12px;
+        background: var(--vibe-white);
+        border: 1px solid var(--vibe-gray-200);
+        border-radius: 10px;
+        margin-top: 8px;
+    }
+
+    .vibe-ai-badge__icon {
+        width: 32px;
+        height: 32px;
+        font-size: 1rem;
+        flex-shrink: 0;
+    }
+
+    .vibe-ai-badge__content {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+    }
+
+    .vibe-ai-badge__label {
+        font-size: 0.75rem;
+        font-weight: 600;
+    }
+
+    .vibe-ai-badge__text {
+        font-size: 0.65rem;
+        color: var(--vibe-gray-700);
     }
 
     /* SECTION 02 REFINEMENTS */
@@ -1264,49 +1395,72 @@ body {
     }
 
     .vibe-hero__headline {
-        font-size: 1.35rem;
-        line-height: 1.3;
+        font-size: 1.5rem;
+        line-height: 1.35;
+        letter-spacing: -0.015em;
     }
 
     .vibe-hero__description {
-        font-size: 0.8rem;
-        line-height: 1.4;
+        font-size: 0.85rem;
+        line-height: 1.5;
+        max-width: 100%;
     }
 
     .vibe-hero__info-strip {
-        grid-template-columns: 1fr;
-        padding: 8px;
-        margin-top: 4px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1px;
+        padding: 10px;
+        margin-top: 8px;
+        border-radius: 10px;
+        width: 100%;
     }
 
     .vibe-info-item {
-        padding: 6px;
-        border: none;
+        padding: 8px 10px;
+        gap: 3px;
+        border-right: none;
+        border-bottom: none;
     }
 
-    .vibe-info-item:not(:last-child) {
+    .vibe-info-item:nth-child(1),
+    .vibe-info-item:nth-child(2) {
+        border-right: 1px solid var(--vibe-gray-200);
+    }
+
+    .vibe-info-item:nth-child(1),
+    .vibe-info-item:nth-child(3) {
         border-bottom: 1px solid var(--vibe-gray-200);
     }
 
     .vibe-info-label {
         font-size: 0.55rem;
+        font-weight: 600;
     }
 
     .vibe-info-value {
-        font-size: 0.75rem;
+        font-size: 0.8rem;
+        font-weight: 700;
     }
 
     .vibe-hero__actions {
-        gap: 8px;
-        margin-top: 8px;
+        display: flex;
         flex-direction: column;
+        gap: 8px;
+        margin-top: 10px;
+        width: 100%;
     }
 
     .vibe-btn {
         width: 100%;
-        padding: 10px 14px;
-        font-size: 0.8rem;
-        flex: 1;
+        padding: 12px 16px;
+        font-size: 0.85rem;
+        font-weight: 600;
+        height: 44px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
     }
 
     .vibe-btn i {
@@ -1315,21 +1469,113 @@ body {
 
     .vibe-workflow {
         gap: 6px;
-        padding: 10px;
+        padding: 12px;
+        border-radius: 12px;
     }
 
     .vibe-workflow__stage {
         flex: 0 0 calc(50% - 3px);
     }
 
+    .vibe-workflow__arrow {
+        flex: 0 0 100%;
+        height: 20px;
+        transform: rotate(90deg);
+        color: var(--vibe-gray-300);
+    }
+
     .vibe-workflow__icon {
-        width: 32px;
-        height: 32px;
-        font-size: 0.85rem;
+        width: 36px;
+        height: 36px;
+        font-size: 0.95rem;
     }
 
     .vibe-workflow__label {
+        font-size: 0.65rem;
+        font-weight: 600;
+    }
+
+    .vibe-code-editor {
+        flex: 0 0 calc(50% - 3px);
+        border-radius: 8px;
+    }
+
+    .vibe-product-preview {
+        flex: 0 0 calc(50% - 3px);
+        border-radius: 8px;
+    }
+
+    .vibe-editor__header {
+        padding: 6px 8px;
+        gap: 4px;
+    }
+
+    .vibe-editor__dots {
+        gap: 3px;
+    }
+
+    .vibe-editor__dots span {
+        width: 6px;
+        height: 6px;
+    }
+
+    .vibe-editor__filename {
         font-size: 0.6rem;
+        display: none;
+    }
+
+    .vibe-editor__body {
+        padding: 5px 7px;
+        font-size: 0.55rem;
+        line-height: 1.3;
+    }
+
+    .vibe-preview__header {
+        height: 18px;
+    }
+
+    .vibe-preview__content {
+        padding: 5px;
+        gap: 3px;
+    }
+
+    .vibe-preview__line {
+        height: 4px;
+    }
+
+    .vibe-ai-badge {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 8px;
+        padding: 10px;
+        background: var(--vibe-white);
+        border: 1px solid var(--vibe-gray-200);
+        border-radius: 10px;
+        margin-top: 8px;
+    }
+
+    .vibe-ai-badge__icon {
+        width: 28px;
+        height: 28px;
+        font-size: 0.9rem;
+        flex-shrink: 0;
+    }
+
+    .vibe-ai-badge__content {
+        display: flex;
+        flex-direction: column;
+        gap: 1px;
+    }
+
+    .vibe-ai-badge__label {
+        font-size: 0.7rem;
+        font-weight: 600;
+    }
+
+    .vibe-ai-badge__text {
+        font-size: 0.6rem;
+        color: var(--vibe-gray-700);
     }
 
     /* SECTION 02 REFINEMENTS */
