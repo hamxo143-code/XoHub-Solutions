@@ -375,8 +375,8 @@
    ============================================================ */
 @media (max-width: 768px) {
     #hero-business-solutions {
-        margin-top: calc(var(--top-bar-height) + var(--nav-height) + 10px);
-        padding: 24px 0 40px 0;
+        margin-top: calc(var(--top-bar-height) + var(--nav-height));
+        padding: 16px 0 40px 0;
     }
 
     .hero-business__container {
@@ -409,21 +409,64 @@
 
     .hero-business__visual {
         height: auto;
-        margin: 0;
+        margin: 0 auto;
         width: 100%;
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        align-items: center;
+        max-width: 240px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 1fr);
         gap: 16px;
+        padding: 0;
     }
 
     .hero-visual__card {
-        width: 85px;
-        height: 85px;
+        width: 100%;
+        height: 100%;
+        min-height: 95px;
         font-size: 11px;
         position: relative;
         margin: 0;
+        animation: none;
+    }
+
+    .hero-visual__card--1 {
+        grid-column: 1;
+        grid-row: 1;
+        position: relative;
+        top: auto;
+        left: auto;
+        right: auto;
+        bottom: auto;
+    }
+
+    .hero-visual__card--2 {
+        grid-column: 2;
+        grid-row: 1;
+        position: relative;
+        top: auto;
+        left: auto;
+        right: auto;
+        bottom: auto;
+    }
+
+    .hero-visual__card--3 {
+        grid-column: 1;
+        grid-row: 2;
+        position: relative;
+        top: auto;
+        left: auto;
+        right: auto;
+        bottom: auto;
+    }
+
+    .hero-visual__card--4 {
+        grid-column: 2;
+        grid-row: 2;
+        position: relative;
+        top: auto;
+        left: auto;
+        right: auto;
+        bottom: auto;
     }
 
     .card__icon {
@@ -454,8 +497,8 @@
    ============================================================ */
 @media (max-width: 480px) {
     #hero-business-solutions {
-        margin-top: calc(var(--top-bar-height) + var(--nav-height) + 10px);
-        padding: 20px 0 40px 0;
+        margin-top: calc(var(--top-bar-height) + var(--nav-height));
+        padding: 12px 0 40px 0;
     }
 
     .hero-business__eyebrow {
@@ -486,21 +529,64 @@
 
     .hero-business__visual {
         height: auto;
-        margin: 0;
+        margin: 0 auto;
         width: 100%;
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        align-items: center;
-        gap: 16px;
+        max-width: 200px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        gap: 12px;
+        padding: 0;
     }
 
     .hero-visual__card {
-        width: 75px;
-        height: 75px;
+        width: 100%;
+        height: 100%;
+        min-height: 85px;
         font-size: 10px;
         position: relative;
         margin: 0;
+        animation: none;
+    }
+
+    .hero-visual__card--1 {
+        grid-column: 1;
+        grid-row: 1;
+        position: relative;
+        top: auto;
+        left: auto;
+        right: auto;
+        bottom: auto;
+    }
+
+    .hero-visual__card--2 {
+        grid-column: 2;
+        grid-row: 1;
+        position: relative;
+        top: auto;
+        left: auto;
+        right: auto;
+        bottom: auto;
+    }
+
+    .hero-visual__card--3 {
+        grid-column: 1;
+        grid-row: 2;
+        position: relative;
+        top: auto;
+        left: auto;
+        right: auto;
+        bottom: auto;
+    }
+
+    .hero-visual__card--4 {
+        grid-column: 2;
+        grid-row: 2;
+        position: relative;
+        top: auto;
+        left: auto;
+        right: auto;
+        bottom: auto;
     }
 
     .card__icon {
@@ -523,6 +609,62 @@
 
     .hero-visual__connections {
         display: none;
+    }
+}
+
+/* ============================================================
+   RESPONSIVE DESIGN — Very Small Mobile (320px)
+   ============================================================ */
+@media (max-width: 320px) {
+    .hero-business__visual {
+        max-width: 180px;
+        gap: 10px;
+    }
+
+    .hero-visual__card {
+        min-height: 75px;
+    }
+}
+
+/* ============================================================
+   RESPONSIVE DESIGN — 375px screens (iPhone SE, iPhone 6/7/8)
+   ============================================================ */
+@media (min-width: 321px) and (max-width: 375px) {
+    .hero-business__visual {
+        max-width: 200px;
+        gap: 12px;
+    }
+
+    .hero-visual__card {
+        min-height: 85px;
+    }
+}
+
+/* ============================================================
+   RESPONSIVE DESIGN — 390px screens (iPhone 12/13 Pro)
+   ============================================================ */
+@media (min-width: 376px) and (max-width: 390px) {
+    .hero-business__visual {
+        max-width: 220px;
+        gap: 14px;
+    }
+
+    .hero-visual__card {
+        min-height: 90px;
+    }
+}
+
+/* ============================================================
+   RESPONSIVE DESIGN — 430px screens (iPhone 14 Pro Max)
+   ============================================================ */
+@media (min-width: 391px) and (max-width: 480px) {
+    .hero-business__visual {
+        max-width: 240px;
+        gap: 16px;
+    }
+
+    .hero-visual__card {
+        min-height: 95px;
     }
 }
 
@@ -910,261 +1052,125 @@
     margin-right: auto;
 }
 
-/* Central Visual Composition — Responsive Grid-Based Layout */
-.partnership-advantage__visual {
-    position: relative;
+/* Partnership Cards Grid */
+.partnership-cards {
     display: grid;
-    grid-template-columns: repeat(6, 1fr);
-    gap: 24px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
     margin-bottom: 80px;
-    padding: 60px 0;
-    align-items: center;
-    justify-items: center;
-}
-
-/* Background Decoration */
-.partnership-visual__bg {
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    top: 0;
-    left: 0;
-    z-index: 0;
-    pointer-events: none;
-}
-
-.bg-glow {
-    position: absolute;
-    border-radius: 50%;
-    opacity: 0.3;
-    filter: blur(100px);
-}
-
-.bg-glow--1 {
-    width: 500px;
-    height: 500px;
-    background: rgba(129, 199, 82, 0.15);
-    top: -200px;
-    right: -200px;
-    animation: float-glow-bg 8s ease-in-out infinite;
-}
-
-.bg-glow--2 {
-    width: 400px;
-    height: 400px;
-    background: rgba(124, 80, 204, 0.1);
-    bottom: -150px;
-    left: -150px;
-    animation: float-glow-bg 10s ease-in-out infinite;
-    animation-delay: 1.5s;
-}
-
-.bg-gradient {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: radial-gradient(ellipse at center, rgba(129, 199, 82, 0.03) 0%, transparent 70%);
-}
-
-@keyframes float-glow-bg {
-    0%, 100% { transform: translate(0, 0); }
-    50% { transform: translate(40px, -40px); }
-}
-
-/* Central Hub — Positioned in Grid */
-.partnership-hub {
     position: relative;
-    z-index: 10;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 20px;
-    grid-column: 3 / 5;
-    grid-row: 1;
-}
-
-.hub-label {
-    font-size: 13px;
-    font-weight: var(--font-weight-semibold);
-    color: var(--color-lime);
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-    text-align: center;
-}
-
-.hub-core {
-    position: relative;
-    width: 130px;
-    height: 130px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.hub-core__ring {
-    position: absolute;
-    border-radius: 50%;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    border: 2px solid rgba(129, 199, 82, 0.2);
-}
-
-.hub-core__ring--1 {
-    width: 90px;
-    height: 90px;
-    animation: pulse-ring-soft 4s ease-out infinite;
-}
-
-.hub-core__ring--2 {
-    width: 130px;
-    height: 130px;
-    animation: pulse-ring-soft 4s ease-out infinite;
-    animation-delay: 0.6s;
-}
-
-@keyframes pulse-ring-soft {
-    0% {
-        transform: translate(-50%, -50%) scale(0.9);
-        opacity: 1;
-    }
-    100% {
-        transform: translate(-50%, -50%) scale(1.3);
-        opacity: 0;
-    }
-}
-
-.hub-core__center {
-    position: relative;
-    width: 70px;
-    height: 70px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: linear-gradient(135deg, var(--color-lime), var(--color-lime-dark));
-    border-radius: 50%;
-    color: var(--color-white);
-    font-size: 32px;
-    box-shadow: 0 12px 48px rgba(129, 199, 82, 0.3);
     z-index: 5;
 }
 
-/* Business Functions Grid Layout */
-.business-function {
-    position: relative;
+/* Partnership Card */
+.partnership-card {
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 12px;
-    width: 100%;
-    z-index: 8;
-    animation: subtle-hover 3s ease-in-out infinite;
+    gap: 16px;
+    padding: 40px 24px;
+    background: var(--color-white);
+    border: 1.5px solid rgba(129, 199, 82, 0.15);
+    border-radius: 12px;
+    transition: var(--transition-smooth);
+    position: relative;
+    overflow: hidden;
+    text-align: center;
 }
 
-/* Specific Grid Positions */
-.business-function--1 {
-    grid-column: 3 / 5;
-    grid-row: 0;
-    animation-delay: 0s;
+.partnership-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--color-lime), var(--color-purple));
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    z-index: 2;
 }
 
-.business-function--2 {
-    grid-column: 5 / 7;
-    grid-row: 1;
-    animation-delay: 0.3s;
+.partnership-card:hover {
+    border-color: rgba(129, 199, 82, 0.4);
+    box-shadow: 0 12px 48px rgba(129, 199, 82, 0.12);
+    transform: translateY(-4px);
 }
 
-.business-function--3 {
-    grid-column: 5 / 7;
-    grid-row: 2;
-    animation-delay: 0.6s;
+.partnership-card:hover::before {
+    transform: scaleX(1);
 }
 
-.business-function--4 {
-    grid-column: 3 / 5;
-    grid-row: 3;
-    animation-delay: 0.9s;
-}
-
-.business-function--5 {
-    grid-column: 1 / 3;
-    grid-row: 2;
-    animation-delay: 1.2s;
-}
-
-.business-function--6 {
-    grid-column: 1 / 3;
-    grid-row: 1;
-    animation-delay: 1.5s;
-}
-
-.function-icon {
+/* Partnership Card Icon */
+.partnership-card__icon {
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 56px;
-    height: 56px;
-    background: rgba(255, 255, 255, 0.95);
-    border: 1.5px solid rgba(129, 199, 82, 0.2);
+    width: 64px;
+    height: 64px;
+    background: rgba(129, 199, 82, 0.1);
     border-radius: 12px;
     color: var(--color-lime);
-    font-size: 22px;
+    font-size: 28px;
     transition: var(--transition-smooth);
-    box-shadow: 0 8px 24px rgba(129, 199, 82, 0.1);
 }
 
-.function-label {
-    font-size: 12px;
-    font-weight: var(--font-weight-semibold);
-    color: var(--color-charcoal);
-    text-align: center;
-    line-height: 1.3;
-    max-width: 90px;
-}
-
-.business-function:hover .function-icon {
+.partnership-card:hover .partnership-card__icon {
     background: var(--color-lime);
     color: var(--color-white);
-    border-color: var(--color-lime);
-    box-shadow: 0 12px 32px rgba(129, 199, 82, 0.2);
     transform: scale(1.1);
 }
 
-@keyframes subtle-hover {
-    0%, 100% { transform: translateY(0px); }
-    50% { transform: translateY(-8px); }
+/* Partnership Card Title */
+.partnership-card__title {
+    font-size: 17px;
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-charcoal);
+    line-height: 1.4;
+    margin: 0;
 }
 
-/* Connecting Lines */
-.partnership-connections {
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    top: 0;
-    left: 0;
-    z-index: 2;
-    pointer-events: none;
+/* Partnership Card Subtitle */
+.partnership-card__subtitle {
+    font-size: 13px;
+    font-weight: var(--font-weight-medium);
+    color: var(--color-gray-mid);
+    margin: 0;
 }
 
-.connection {
-    stroke: rgba(129, 199, 82, 0.1);
-    stroke-width: 2;
-    stroke-linecap: round;
-    stroke-dasharray: 8, 4;
-    animation: draw-line 25s linear infinite;
+/* Primary Partner Card (XoHub Solutions) */
+.partnership-card--primary {
+    grid-column: 1 / 4;
+    background: linear-gradient(135deg, rgba(129, 199, 82, 0.05) 0%, rgba(124, 80, 204, 0.03) 100%);
+    border-color: rgba(129, 199, 82, 0.3);
+    box-shadow: 0 8px 32px rgba(129, 199, 82, 0.08);
+    padding: 48px 32px;
 }
 
-@keyframes draw-line {
-    0% {
-        stroke-dashoffset: 0;
-    }
-    100% {
-        stroke-dashoffset: 300;
-    }
+.partnership-card--primary .partnership-card__icon {
+    width: 80px;
+    height: 80px;
+    font-size: 36px;
+    background: linear-gradient(135deg, var(--color-lime), var(--color-lime-dark));
+    color: var(--color-white);
+    box-shadow: 0 8px 24px rgba(129, 199, 82, 0.2);
+}
+
+.partnership-card--primary .partnership-card__title {
+    font-size: 24px;
+    font-weight: var(--font-weight-bold);
+}
+
+.partnership-card--primary .partnership-card__subtitle {
+    font-size: 15px;
+    color: var(--color-lime);
+    font-weight: var(--font-weight-semibold);
+}
+
+.partnership-card--primary:hover .partnership-card__icon {
+    transform: scale(1.05);
 }
 
 /* Four Benefits Grid */
@@ -1273,82 +1279,42 @@
         font-size: 16px;
     }
 
-    .partnership-advantage__visual {
-        grid-template-columns: repeat(4, 1fr);
-        gap: 20px;
-        padding: 50px 0;
+    .partnership-cards {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
         margin-bottom: 60px;
     }
 
-    .partnership-hub {
-        grid-column: 2 / 4;
-        gap: 16px;
-    }
-
-    .hub-core {
-        width: 110px;
-        height: 110px;
-    }
-
-    .hub-core__center {
-        width: 60px;
-        height: 60px;
-        font-size: 28px;
-    }
-
-    .hub-core__ring--1 {
-        width: 75px;
-        height: 75px;
-    }
-
-    .hub-core__ring--2 {
-        width: 110px;
-        height: 110px;
-    }
-
-    .hub-label {
-        font-size: 11px;
-    }
-
-    .business-function--1 {
-        grid-column: 2 / 4;
-        grid-row: 0;
-    }
-
-    .business-function--2 {
-        grid-column: 3 / 5;
-        grid-row: 1;
-    }
-
-    .business-function--3 {
-        grid-column: 3 / 5;
-        grid-row: 2;
-    }
-
-    .business-function--4 {
-        grid-column: 2 / 4;
-        grid-row: 3;
-    }
-
-    .business-function--5 {
+    .partnership-card--primary {
         grid-column: 1 / 3;
-        grid-row: 2;
     }
 
-    .business-function--6 {
-        grid-column: 1 / 3;
-        grid-row: 1;
+    .partnership-card {
+        padding: 32px 20px;
     }
 
-    .function-icon {
-        width: 52px;
-        height: 52px;
-        font-size: 20px;
+    .partnership-card--primary {
+        padding: 40px 28px;
     }
 
-    .function-label {
-        font-size: 11px;
-        max-width: 80px;
+    .partnership-card__icon {
+        width: 56px;
+        height: 56px;
+        font-size: 24px;
+    }
+
+    .partnership-card--primary .partnership-card__icon {
+        width: 72px;
+        height: 72px;
+        font-size: 32px;
+    }
+
+    .partnership-card__title {
+        font-size: 16px;
+    }
+
+    .partnership-card--primary .partnership-card__title {
+        font-size: 22px;
     }
 
     .partnership-benefits {
@@ -1392,95 +1358,49 @@
         font-size: 15px;
     }
 
-    /* Redesigned mobile layout: 2-column grid for the services */
-    .partnership-advantage__visual {
-        display: grid;
+    /* 2-column grid for mobile with primary card spanning full width */
+    .partnership-cards {
         grid-template-columns: repeat(2, 1fr);
-        gap: 24px;
-        padding: 40px 0;
+        gap: 16px;
         margin-bottom: 48px;
-        height: auto;
-        align-items: start;
     }
 
-    /* Central hub becomes a row spanning element at top */
-    .partnership-hub {
+    .partnership-card--primary {
         grid-column: 1 / 3;
-        grid-row: 1;
-        margin-bottom: 20px;
+        padding: 36px 24px;
+    }
+
+    .partnership-card {
+        padding: 28px 16px;
         gap: 12px;
     }
 
-    .hub-label {
-        display: none;
+    .partnership-card__icon {
+        width: 52px;
+        height: 52px;
+        font-size: 22px;
     }
 
-    .hub-core {
-        width: 100px;
-        height: 100px;
+    .partnership-card--primary .partnership-card__icon {
+        width: 68px;
+        height: 68px;
+        font-size: 30px;
     }
 
-    .hub-core__center {
-        width: 55px;
-        height: 55px;
-        font-size: 24px;
+    .partnership-card__title {
+        font-size: 15px;
     }
 
-    .hub-core__ring--1 {
-        width: 65px;
-        height: 65px;
-    }
-
-    .hub-core__ring--2 {
-        width: 100px;
-        height: 100px;
-    }
-
-    /* Position all business functions in the 2-column grid */
-    .business-function--1 {
-        grid-column: 1;
-        grid-row: 2;
-    }
-
-    .business-function--2 {
-        grid-column: 2;
-        grid-row: 2;
-    }
-
-    .business-function--3 {
-        grid-column: 1;
-        grid-row: 3;
-    }
-
-    .business-function--4 {
-        grid-column: 2;
-        grid-row: 3;
-    }
-
-    .business-function--5 {
-        grid-column: 1;
-        grid-row: 4;
-    }
-
-    .business-function--6 {
-        grid-column: 2;
-        grid-row: 4;
-    }
-
-    .function-icon {
-        width: 50px;
-        height: 50px;
+    .partnership-card--primary .partnership-card__title {
         font-size: 20px;
     }
 
-    .function-label {
-        font-size: 11px;
-        max-width: 75px;
+    .partnership-card__subtitle {
+        font-size: 12px;
     }
 
-    /* Hide SVG connections on mobile */
-    .partnership-connections {
-        display: none;
+    .partnership-card--primary .partnership-card__subtitle {
+        font-size: 14px;
     }
 
     .partnership-benefits {
@@ -1527,84 +1447,49 @@
         font-size: 14px;
     }
 
-    .partnership-advantage__visual {
-        display: grid;
-        grid-template-columns: 1fr;
-        gap: 20px;
-        padding: 30px 0;
+    /* Keep 2-column grid on small mobile */
+    .partnership-cards {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
         margin-bottom: 40px;
     }
 
-    .partnership-hub {
-        grid-column: 1;
-        grid-row: 1;
-        margin-bottom: 12px;
+    .partnership-card--primary {
+        grid-column: 1 / 3;
+        padding: 32px 20px;
     }
 
-    .hub-core {
-        width: 85px;
-        height: 85px;
+    .partnership-card {
+        padding: 24px 12px;
+        gap: 10px;
     }
 
-    .hub-core__center {
+    .partnership-card__icon {
         width: 48px;
         height: 48px;
-        font-size: 22px;
+        font-size: 20px;
     }
 
-    .hub-core__ring--1 {
-        width: 55px;
-        height: 55px;
+    .partnership-card--primary .partnership-card__icon {
+        width: 64px;
+        height: 64px;
+        font-size: 28px;
     }
 
-    .hub-core__ring--2 {
-        width: 85px;
-        height: 85px;
+    .partnership-card__title {
+        font-size: 14px;
     }
 
-    /* Single column layout */
-    .business-function--1,
-    .business-function--2,
-    .business-function--3,
-    .business-function--4,
-    .business-function--5,
-    .business-function--6 {
-        grid-column: 1;
-    }
-
-    .business-function--1 {
-        grid-row: 2;
-    }
-
-    .business-function--2 {
-        grid-row: 3;
-    }
-
-    .business-function--3 {
-        grid-row: 4;
-    }
-
-    .business-function--4 {
-        grid-row: 5;
-    }
-
-    .business-function--5 {
-        grid-row: 6;
-    }
-
-    .business-function--6 {
-        grid-row: 7;
-    }
-
-    .function-icon {
-        width: 48px;
-        height: 48px;
+    .partnership-card--primary .partnership-card__title {
         font-size: 18px;
     }
 
-    .function-label {
-        font-size: 10px;
-        max-width: 70px;
+    .partnership-card__subtitle {
+        font-size: 11px;
+    }
+
+    .partnership-card--primary .partnership-card__subtitle {
+        font-size: 13px;
     }
 
     .partnership-benefits {
@@ -1633,23 +1518,22 @@
    ACCESSIBILITY & MOTION PREFERENCES — SECTION 03
    ============================================================ */
 @media (prefers-reduced-motion: reduce) {
-    .business-function,
-    .hub-core__ring,
+    .partnership-card,
+    .partnership-card::before,
+    .partnership-card__icon,
     .benefit-card,
     .benefit-card::before,
-    .benefit-accent,
-    .function-icon,
-    .partnership-visual__bg,
-    .bg-glow,
-    .connection {
+    .benefit-accent {
         animation: none !important;
         transition: none !important;
     }
 
+    .partnership-card:hover,
     .benefit-card:hover {
         transform: none;
     }
 
+    .partnership-card::before,
     .benefit-card::before {
         transform: scaleX(0) !important;
     }
@@ -1658,7 +1542,7 @@
         height: 0 !important;
     }
 
-    .business-function:hover .function-icon {
+    .partnership-card:hover .partnership-card__icon {
         transform: none;
     }
 }

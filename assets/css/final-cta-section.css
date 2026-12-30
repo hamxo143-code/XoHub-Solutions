@@ -9,6 +9,7 @@ html {
 
 #final-cta {
     padding: 120px 0 100px;
+    margin-bottom: 80px;
     background: linear-gradient(135deg, #0f1419 0%, #1a1f2e 50%, #0f1419 100%);
     position: relative;
     overflow: hidden;
@@ -201,6 +202,7 @@ html {
 @media (max-width: 1024px) {
     #final-cta {
         padding: 100px 0 80px;
+        margin-bottom: 60px;
     }
 
     .final-cta__headline {
@@ -255,6 +257,7 @@ html {
 @media (max-width: 768px) {
     #final-cta {
         padding: 70px 0 80px;
+        margin-bottom: 50px;
     }
 
     .final-cta__inner {
@@ -323,6 +326,7 @@ html {
 @media (max-width: 480px) {
     #final-cta {
         padding: 50px 0 60px;
+        margin-bottom: 40px;
     }
 
     .final-cta__inner {
