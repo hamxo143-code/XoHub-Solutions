@@ -375,8 +375,8 @@
    ============================================================ */
 @media (max-width: 768px) {
     #hero-business-solutions {
-        margin-top: calc(var(--top-bar-height) + var(--nav-height) + 24px);
-        padding: 48px 0 40px 0;
+        margin-top: calc(var(--top-bar-height) + var(--nav-height) + 10px);
+        padding: 24px 0 40px 0;
     }
 
     .hero-business__container {
@@ -417,6 +417,8 @@
         width: 85px;
         height: 85px;
         font-size: 11px;
+        position: static;
+        margin: 0 auto;
     }
 
     .card__icon {
