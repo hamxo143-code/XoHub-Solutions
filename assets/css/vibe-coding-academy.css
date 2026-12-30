@@ -1112,13 +1112,26 @@ body {
     }
 
     .vibe-hero__container {
-        grid-template-columns: 1fr;
-        gap: 28px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
         padding: 0 16px;
     }
 
     .vibe-hero__content {
+        grid-column: 1;
+        grid-row: 1;
         gap: 14px;
+    }
+
+    .vibe-hero__visual {
+        grid-column: 2;
+        grid-row: 1;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 10px;
+        width: 100%;
+        align-items: start;
     }
 
     .vibe-hero__eyebrow {
@@ -1201,15 +1214,20 @@ body {
     }
 
     .vibe-hero__visual {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
+        grid-column: 2;
+        grid-row: 1;
+        display: flex;
+        flex-direction: column;
         gap: 10px;
         width: 100%;
-        align-items: start;
+        align-items: stretch;
     }
 
     .vibe-workflow {
-        display: contents;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        width: 100%;
     }
 
     .vibe-workflow__stage {
@@ -1222,23 +1240,17 @@ body {
     .vibe-workflow__stage--idea {
         grid-row: 1;
         grid-column: 1;
-        order: 1;
+        order: unset;
     }
 
     .vibe-workflow__stage--code {
         grid-row: 1;
         grid-column: 2;
-        order: 2;
+        order: unset;
     }
 
     .vibe-workflow__stage--product {
-        grid-column: 1 / -1;
-        grid-row: 2;
-        order: 3;
-    }
-
-    .vibe-workflow__stage--product .vibe-product-preview {
-        width: 100%;
+        display: none;
     }
 
     .vibe-workflow__arrow {
@@ -1262,8 +1274,7 @@ body {
     }
 
     .vibe-product-preview {
-        border-radius: 10px;
-        width: 100%;
+        display: none;
     }
 
     .vibe-editor__header {
@@ -1305,8 +1316,6 @@ body {
     }
 
     .vibe-ai-badge {
-        grid-column: 1 / -1;
-        grid-row: 3;
         display: flex;
         flex-direction: row;
         align-items: center;
@@ -1316,7 +1325,7 @@ body {
         border: 1px solid var(--vibe-gray-200);
         border-radius: 10px;
         margin-top: 4px;
-        order: 4;
+        width: 100%;
     }
 
     .vibe-ai-badge__icon {
@@ -1434,103 +1443,38 @@ body {
     }
 
     .vibe-hero__container {
-        padding: 0 12px;
-        gap: 20px;
-    }
-
-    .vibe-hero__eyebrow {
-        font-size: 0.6rem;
-        padding: 4px 8px;
-    }
-
-    .vibe-eyebrow__dot {
-        width: 4px;
-        height: 4px;
-    }
-
-    .vibe-hero__headline {
-        font-size: 1.5rem;
-        line-height: 1.35;
-        letter-spacing: -0.015em;
-    }
-
-    .vibe-hero__description {
-        font-size: 0.85rem;
-        line-height: 1.5;
-        max-width: 100%;
-    }
-
-    .vibe-hero__info-strip {
         display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 1px;
-        padding: 10px;
-        margin-top: 8px;
-        border-radius: 10px;
-        width: 100%;
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 0 12px;
     }
 
-    .vibe-info-item {
-        padding: 8px 10px;
-        gap: 3px;
-        border-right: none;
-        border-bottom: none;
-    }
-
-    .vibe-info-item:nth-child(1),
-    .vibe-info-item:nth-child(2) {
-        border-right: 1px solid var(--vibe-gray-200);
-    }
-
-    .vibe-info-item:nth-child(1),
-    .vibe-info-item:nth-child(3) {
-        border-bottom: 1px solid var(--vibe-gray-200);
-    }
-
-    .vibe-info-label {
-        font-size: 0.55rem;
-        font-weight: 600;
-    }
-
-    .vibe-info-value {
-        font-size: 0.8rem;
-        font-weight: 700;
-    }
-
-    .vibe-hero__actions {
-        display: flex;
-        flex-direction: column;
-        gap: 8px;
-        margin-top: 10px;
-        width: 100%;
-    }
-
-    .vibe-btn {
-        width: 100%;
-        padding: 12px 16px;
-        font-size: 0.85rem;
-        font-weight: 600;
-        height: 44px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        gap: 8px;
-    }
-
-    .vibe-btn i {
-        font-size: 0.9rem;
+    .vibe-hero__content {
+        grid-column: 1;
+        grid-row: 1;
+        gap: 12px;
     }
 
     .vibe-hero__visual {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
+        grid-column: 1;
+        grid-row: 2;
+        display: flex;
+        flex-direction: column;
         gap: 8px;
         width: 100%;
-        align-items: start;
+        align-items: stretch;
     }
 
     .vibe-workflow {
-        display: contents;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 6px;
+        width: 100%;
+        padding: 0;
+        background: transparent;
+        border: none;
+        border-radius: 0;
+        box-shadow: none;
     }
 
     .vibe-workflow__stage {
@@ -1543,23 +1487,15 @@ body {
     .vibe-workflow__stage--idea {
         grid-row: 1;
         grid-column: 1;
-        order: 1;
     }
 
     .vibe-workflow__stage--code {
         grid-row: 1;
         grid-column: 2;
-        order: 2;
     }
 
     .vibe-workflow__stage--product {
-        grid-column: 1 / -1;
-        grid-row: 2;
-        order: 3;
-    }
-
-    .vibe-workflow__stage--product .vibe-product-preview {
-        width: 100%;
+        display: none;
     }
 
     .vibe-workflow__arrow {
@@ -1567,62 +1503,23 @@ body {
     }
 
     .vibe-workflow__icon {
-        width: 36px;
-        height: 36px;
-        font-size: 0.95rem;
+        width: 32px;
+        height: 32px;
+        font-size: 0.85rem;
     }
 
     .vibe-workflow__label {
-        font-size: 0.65rem;
+        font-size: 0.6rem;
         font-weight: 600;
     }
 
     .vibe-code-editor {
-        border-radius: 8px;
+        border-radius: 6px;
         width: 100%;
     }
 
     .vibe-product-preview {
-        border-radius: 10px;
-        width: 100%;
-    }
-
-    .vibe-ai-badge {
-        grid-column: 1 / -1;
-        grid-row: 3;
-        display: flex;
-        flex-direction: row;
-        align-items: center;
-        gap: 8px;
-        padding: 10px;
-        background: var(--vibe-white);
-        border: 1px solid var(--vibe-gray-200);
-        border-radius: 10px;
-        margin-top: 4px;
-        order: 4;
-    }
-
-    .vibe-ai-badge__icon {
-        width: 28px;
-        height: 28px;
-        font-size: 0.9rem;
-        flex-shrink: 0;
-    }
-
-    .vibe-ai-badge__content {
-        display: flex;
-        flex-direction: column;
-        gap: 1px;
-    }
-
-    .vibe-ai-badge__label {
-        font-size: 0.7rem;
-        font-weight: 600;
-    }
-
-    .vibe-ai-badge__text {
-        font-size: 0.6rem;
-        color: var(--vibe-gray-700);
+        display: none;
     }
 
     .vibe-editor__header {
@@ -1668,18 +1565,19 @@ body {
         flex-direction: row;
         align-items: center;
         gap: 8px;
-        padding: 10px;
+        padding: 8px 10px;
         background: var(--vibe-white);
         border: 1px solid var(--vibe-gray-200);
-        border-radius: 10px;
-        margin-top: 8px;
-        grid-column: 1 / -1;
+        border-radius: 8px;
+        width: 100%;
+        max-width: 100%;
+        margin-top: 0;
     }
 
     .vibe-ai-badge__icon {
         width: 28px;
         height: 28px;
-        font-size: 0.9rem;
+        font-size: 0.85rem;
         flex-shrink: 0;
     }
 
@@ -1690,13 +1588,92 @@ body {
     }
 
     .vibe-ai-badge__label {
-        font-size: 0.7rem;
+        font-size: 0.65rem;
         font-weight: 600;
     }
 
     .vibe-ai-badge__text {
-        font-size: 0.6rem;
+        font-size: 0.55rem;
         color: var(--vibe-gray-700);
+    }
+
+    .vibe-hero__eyebrow {
+        font-size: 0.6rem;
+        padding: 5px 10px;
+    }
+
+    .vibe-hero__headline {
+        font-size: 1.5rem;
+        line-height: 1.3;
+        letter-spacing: -0.015em;
+    }
+
+    .vibe-hero__description {
+        font-size: 0.8rem;
+        line-height: 1.5;
+        max-width: 100%;
+    }
+
+    .vibe-hero__info-strip {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1px;
+        padding: 10px;
+        margin-top: 8px;
+        border-radius: 8px;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .vibe-info-item {
+        padding: 8px 10px;
+        gap: 3px;
+        border-right: none;
+        border-bottom: none;
+    }
+
+    .vibe-info-item:nth-child(1),
+    .vibe-info-item:nth-child(2) {
+        border-right: 1px solid var(--vibe-gray-200);
+    }
+
+    .vibe-info-item:nth-child(1),
+    .vibe-info-item:nth-child(3) {
+        border-bottom: 1px solid var(--vibe-gray-200);
+    }
+
+    .vibe-info-label {
+        font-size: 0.55rem;
+        font-weight: 600;
+    }
+
+    .vibe-info-value {
+        font-size: 0.75rem;
+        font-weight: 700;
+    }
+
+    .vibe-hero__actions {
+        display: flex;
+        flex-direction: row;
+        gap: 8px;
+        margin-top: 10px;
+        width: 100%;
+    }
+
+    .vibe-btn {
+        padding: 10px 14px;
+        font-size: 0.75rem;
+        font-weight: 600;
+        flex: 1;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+    }
+
+    .vibe-btn i {
+        font-size: 0.85rem;
     }
 
     /* SECTION 02 REFINEMENTS */
