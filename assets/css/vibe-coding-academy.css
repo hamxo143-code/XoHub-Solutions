@@ -4747,12 +4747,12 @@ body {
     width: 48px;
     height: 48px;
     border-radius: 50%;
-    background: #C0E34A;
-    color: #0B1020;
+    background: linear-gradient(135deg, var(--vibe-green), var(--vibe-purple));
+    color: var(--vibe-white);
     border: none;
     cursor: pointer;
     font-size: 1.1rem;
-    box-shadow: 0 4px 20px rgba(192, 227, 74, 0.35);
+    box-shadow: 0 4px 20px rgba(129, 199, 82, 0.2);
     transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
     opacity: 0;
     visibility: hidden;
@@ -4769,13 +4769,12 @@ body {
 }
 
 .back-to-top:hover {
-    background: #A8D639;
-    box-shadow: 0 8px 32px rgba(192, 227, 74, 0.45);
+    box-shadow: 0 8px 32px rgba(129, 199, 82, 0.35);
     transform: translateY(-4px) scale(1.05);
 }
 
 .back-to-top:focus {
-    outline: 2px solid #C0E34A;
+    outline: 2px solid var(--vibe-green);
     outline-offset: 2px;
 }
 
