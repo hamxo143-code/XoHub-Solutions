@@ -562,291 +562,7 @@ body {
     }
 }
 
-/* Mobile (768px and below) */
-@media (max-width: 768px) {
-    .vibe-hero {
-        padding: 40px 0;
-    }
 
-    .vibe-hero__container {
-        padding: 0 16px;
-        gap: 24px;
-    }
-
-    .vibe-hero__content {
-        gap: 14px;
-    }
-
-    .vibe-hero__headline {
-        font-size: 1.75rem;
-        line-height: 1.25;
-    }
-
-    .vibe-hero__description {
-        font-size: 0.9rem;
-        line-height: 1.5;
-    }
-
-    .vibe-hero__info-strip {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 0;
-        padding: 12px;
-        margin-top: 4px;
-    }
-
-    .vibe-info-item {
-        padding: 6px 8px;
-        gap: 2px;
-    }
-
-    .vibe-info-item:nth-child(1),
-    .vibe-info-item:nth-child(2) {
-        border-right: 1px solid var(--vibe-gray-200);
-    }
-
-    .vibe-info-item:nth-child(1),
-    .vibe-info-item:nth-child(3) {
-        border-bottom: 1px solid var(--vibe-gray-200);
-    }
-
-    .vibe-info-label {
-        font-size: 0.6rem;
-    }
-
-    .vibe-info-value {
-        font-size: 0.85rem;
-    }
-
-    .vibe-hero__actions {
-        gap: 8px;
-        margin-top: 8px;
-    }
-
-    .vibe-btn {
-        padding: 10px 16px;
-        font-size: 0.85rem;
-        flex: 1;
-    }
-
-    .vibe-workflow {
-        flex-wrap: wrap;
-        gap: 8px;
-        padding: 12px;
-    }
-
-    .vibe-workflow__stage {
-        flex: 0 0 calc(50% - 4px);
-    }
-
-    .vibe-workflow__arrow {
-        flex: 0 0 100%;
-        height: 24px;
-        transform: rotate(90deg);
-    }
-
-    .vibe-workflow__icon {
-        width: 36px;
-        height: 36px;
-        font-size: 0.95rem;
-    }
-
-    .vibe-workflow__label {
-        font-size: 0.7rem;
-    }
-
-    .vibe-code-editor {
-        flex: 0 0 calc(50% - 4px);
-    }
-
-    .vibe-product-preview {
-        flex: 0 0 calc(50% - 4px);
-    }
-
-    .vibe-editor__header {
-        padding: 6px 8px;
-        gap: 4px;
-    }
-
-    .vibe-editor__dots {
-        gap: 3px;
-    }
-
-    .vibe-editor__dots span {
-        width: 6px;
-        height: 6px;
-    }
-
-    .vibe-editor__filename {
-        display: none;
-    }
-
-    .vibe-editor__body {
-        padding: 4px 8px;
-        font-size: 0.55rem;
-        line-height: 1.3;
-    }
-
-    .vibe-preview__header {
-        height: 16px;
-    }
-
-    .vibe-preview__content {
-        padding: 4px;
-        gap: 3px;
-    }
-
-    .vibe-preview__line {
-        height: 4px;
-    }
-
-    .vibe-ai-badge {
-        flex-direction: column;
-        text-align: center;
-        padding: 8px 10px;
-        gap: 6px;
-    }
-
-    .vibe-ai-badge__icon {
-        width: 28px;
-        height: 28px;
-        font-size: 0.85rem;
-    }
-
-    .vibe-ai-badge__label {
-        font-size: 0.7rem;
-    }
-
-    .vibe-ai-badge__text {
-        font-size: 0.65rem;
-    }
-}
-
-/* Small Mobile (480px and below) */
-@media (max-width: 480px) {
-    .vibe-hero {
-        padding: 32px 0;
-    }
-
-    .vibe-hero__container {
-        padding: 0 12px;
-        gap: 16px;
-    }
-
-    .vibe-hero__eyebrow {
-        font-size: 0.6rem;
-        padding: 4px 8px;
-    }
-
-    .vibe-eyebrow__dot {
-        width: 4px;
-        height: 4px;
-    }
-
-    .vibe-hero__headline {
-        font-size: 1.5rem;
-        line-height: 1.25;
-    }
-
-    .vibe-hero__description {
-        font-size: 0.85rem;
-        line-height: 1.4;
-    }
-
-    .vibe-hero__info-strip {
-        grid-template-columns: 1fr;
-        padding: 10px;
-        gap: 0;
-        margin-top: 2px;
-    }
-
-    .vibe-info-item {
-        padding: 6px;
-        border: none;
-    }
-
-    .vibe-info-item:not(:last-child) {
-        border-bottom: 1px solid var(--vibe-gray-200);
-    }
-
-    .vibe-info-label {
-        font-size: 0.55rem;
-    }
-
-    .vibe-info-value {
-        font-size: 0.8rem;
-    }
-
-    .vibe-btn {
-        width: 100%;
-        padding: 10px 16px;
-        font-size: 0.8rem;
-    }
-
-    .vibe-btn i {
-        font-size: 0.9rem;
-    }
-
-    .vibe-workflow {
-        gap: 6px;
-        padding: 10px;
-    }
-
-    .vibe-workflow__stage {
-        flex: 0 0 calc(50% - 3px);
-    }
-
-    .vibe-workflow__icon {
-        width: 32px;
-        height: 32px;
-        font-size: 0.85rem;
-    }
-
-    .vibe-workflow__label {
-        font-size: 0.6rem;
-    }
-
-    .vibe-code-editor {
-        flex: 0 0 calc(50% - 3px);
-    }
-
-    .vibe-product-preview {
-        flex: 0 0 calc(50% - 3px);
-    }
-
-    .vibe-editor__dots span {
-        width: 5px;
-        height: 5px;
-    }
-
-    .vibe-editor__body {
-        font-size: 0.5rem;
-        line-height: 1.2;
-        padding: 3px 6px;
-    }
-
-    .vibe-preview__line {
-        height: 3px;
-    }
-
-    .vibe-ai-badge {
-        padding: 8px;
-        gap: 6px;
-    }
-
-    .vibe-ai-badge__icon {
-        width: 28px;
-        height: 28px;
-        font-size: 0.75rem;
-    }
-
-    .vibe-ai-badge__label {
-        font-size: 0.65rem;
-    }
-
-    .vibe-ai-badge__text {
-        font-size: 0.6rem;
-    }
-}
 
 /* ============================================================
    SECTION 02: WHAT YOU'LL LEARN & BUILD
@@ -1390,6 +1106,82 @@ body {
    RESPONSIVE: MOBILE (768px and below)
    ============================================================ */
 @media (max-width: 768px) {
+    /* HERO SECTION REFINEMENTS */
+    .vibe-hero {
+        padding: 32px 0;
+    }
+
+    .vibe-hero__container {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        padding: 0 16px;
+    }
+
+    .vibe-hero__content {
+        gap: 12px;
+    }
+
+    .vibe-hero__headline {
+        font-size: 1.6rem;
+        line-height: 1.3;
+    }
+
+    .vibe-hero__description {
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
+
+    .vibe-hero__info-strip {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 10px;
+        margin-top: 6px;
+    }
+
+    .vibe-info-item {
+        padding: 6px 8px;
+        gap: 2px;
+    }
+
+    .vibe-info-label {
+        font-size: 0.6rem;
+    }
+
+    .vibe-info-value {
+        font-size: 0.8rem;
+    }
+
+    .vibe-hero__actions {
+        gap: 8px;
+        margin-top: 10px;
+    }
+
+    .vibe-btn {
+        padding: 10px 16px;
+        font-size: 0.85rem;
+        flex: 1;
+    }
+
+    .vibe-workflow {
+        flex-wrap: wrap;
+        gap: 8px;
+        padding: 12px;
+    }
+
+    .vibe-workflow__stage {
+        flex: 0 0 calc(50% - 4px);
+    }
+
+    .vibe-workflow__icon {
+        width: 36px;
+        height: 36px;
+        font-size: 0.95rem;
+    }
+
+    .vibe-workflow__label {
+        font-size: 0.7rem;
+    }
+
+    /* SECTION 02 REFINEMENTS */
     .vibe-learning-approach {
         padding: 20px;
         gap: 16px;
@@ -1451,6 +1243,96 @@ body {
    RESPONSIVE: SMALL MOBILE (480px and below)
    ============================================================ */
 @media (max-width: 480px) {
+    /* HERO SECTION REFINEMENTS */
+    .vibe-hero {
+        padding: 24px 0;
+    }
+
+    .vibe-hero__container {
+        padding: 0 12px;
+        gap: 20px;
+    }
+
+    .vibe-hero__eyebrow {
+        font-size: 0.6rem;
+        padding: 4px 8px;
+    }
+
+    .vibe-eyebrow__dot {
+        width: 4px;
+        height: 4px;
+    }
+
+    .vibe-hero__headline {
+        font-size: 1.35rem;
+        line-height: 1.3;
+    }
+
+    .vibe-hero__description {
+        font-size: 0.8rem;
+        line-height: 1.4;
+    }
+
+    .vibe-hero__info-strip {
+        grid-template-columns: 1fr;
+        padding: 8px;
+        margin-top: 4px;
+    }
+
+    .vibe-info-item {
+        padding: 6px;
+        border: none;
+    }
+
+    .vibe-info-item:not(:last-child) {
+        border-bottom: 1px solid var(--vibe-gray-200);
+    }
+
+    .vibe-info-label {
+        font-size: 0.55rem;
+    }
+
+    .vibe-info-value {
+        font-size: 0.75rem;
+    }
+
+    .vibe-hero__actions {
+        gap: 8px;
+        margin-top: 8px;
+        flex-direction: column;
+    }
+
+    .vibe-btn {
+        width: 100%;
+        padding: 10px 14px;
+        font-size: 0.8rem;
+        flex: 1;
+    }
+
+    .vibe-btn i {
+        font-size: 0.9rem;
+    }
+
+    .vibe-workflow {
+        gap: 6px;
+        padding: 10px;
+    }
+
+    .vibe-workflow__stage {
+        flex: 0 0 calc(50% - 3px);
+    }
+
+    .vibe-workflow__icon {
+        width: 32px;
+        height: 32px;
+        font-size: 0.85rem;
+    }
+
+    .vibe-workflow__label {
+        font-size: 0.6rem;
+    }
+
+    /* SECTION 02 REFINEMENTS */
     .vibe-learning-approach {
         padding: 16px;
         gap: 12px;
