@@ -1113,8 +1113,8 @@ body {
 
     .vibe-hero__container {
         display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 20px;
+        grid-template-columns: 1fr;
+        gap: 24px;
         padding: 0 16px;
     }
 
@@ -1125,13 +1125,14 @@ body {
     }
 
     .vibe-hero__visual {
-        grid-column: 2;
-        grid-row: 1;
-        display: grid;
-        grid-template-columns: 1fr;
+        grid-column: 1;
+        grid-row: 2;
+        display: flex;
+        flex-direction: column;
         gap: 10px;
         width: 100%;
-        align-items: start;
+        align-items: flex-end;
+        max-width: 100%;
     }
 
     .vibe-hero__eyebrow {
@@ -1213,21 +1214,16 @@ body {
         font-size: 0.95rem;
     }
 
-    .vibe-hero__visual {
-        grid-column: 2;
-        grid-row: 1;
-        display: flex;
-        flex-direction: column;
-        gap: 10px;
-        width: 100%;
-        align-items: stretch;
-    }
-
     .vibe-workflow {
         display: grid;
         grid-template-columns: 1fr 1fr;
         gap: 8px;
         width: 100%;
+        max-width: 320px;
+        padding: 0;
+        background: transparent;
+        border: none;
+        box-shadow: none;
     }
 
     .vibe-workflow__stage {
@@ -1326,6 +1322,7 @@ body {
         border-radius: 10px;
         margin-top: 4px;
         width: 100%;
+        max-width: 320px;
     }
 
     .vibe-ai-badge__icon {
@@ -1462,7 +1459,8 @@ body {
         flex-direction: column;
         gap: 8px;
         width: 100%;
-        align-items: stretch;
+        align-items: flex-end;
+        max-width: 100%;
     }
 
     .vibe-workflow {
@@ -1470,6 +1468,7 @@ body {
         grid-template-columns: 1fr 1fr;
         gap: 6px;
         width: 100%;
+        max-width: 280px;
         padding: 0;
         background: transparent;
         border: none;
@@ -1570,7 +1569,7 @@ body {
         border: 1px solid var(--vibe-gray-200);
         border-radius: 8px;
         width: 100%;
-        max-width: 100%;
+        max-width: 280px;
         margin-top: 0;
     }
 
