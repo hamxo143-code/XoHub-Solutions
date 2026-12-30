@@ -1131,7 +1131,7 @@ body {
         flex-direction: column;
         gap: 10px;
         width: 100%;
-        align-items: flex-end;
+        align-items: center;
         max-width: 100%;
     }
 
@@ -1224,6 +1224,7 @@ body {
         background: transparent;
         border: none;
         box-shadow: none;
+        margin: 0 auto;
     }
 
     .vibe-workflow__stage {
@@ -1323,6 +1324,8 @@ body {
         margin-top: 4px;
         width: 100%;
         max-width: 320px;
+        margin-left: auto;
+        margin-right: auto;
     }
 
     .vibe-ai-badge__icon {
@@ -1459,7 +1462,7 @@ body {
         flex-direction: column;
         gap: 8px;
         width: 100%;
-        align-items: flex-end;
+        align-items: center;
         max-width: 100%;
     }
 
@@ -1474,6 +1477,7 @@ body {
         border: none;
         border-radius: 0;
         box-shadow: none;
+        margin: 0 auto;
     }
 
     .vibe-workflow__stage {
@@ -1571,6 +1575,8 @@ body {
         width: 100%;
         max-width: 280px;
         margin-top: 0;
+        margin-left: auto;
+        margin-right: auto;
     }
 
     .vibe-ai-badge__icon {
