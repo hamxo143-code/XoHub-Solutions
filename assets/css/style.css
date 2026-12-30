@@ -1315,6 +1315,23 @@ img {
     transform: translateX(4px);
 }
 
+.XoHubSolutions-BtnBadge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 28px;
+    height: 20px;
+    padding: 0 6px;
+    background: rgba(255, 255, 255, 0.25);
+    color: var(--color-white);
+    font-size: 0.65rem;
+    font-weight: var(--font-weight-bold);
+    border-radius: 10px;
+    position: relative;
+    z-index: 2;
+    margin-left: 4px;
+}
+
 /* Hamburger */
 .XoHubSolutions-Hamburger {
     display: none;
