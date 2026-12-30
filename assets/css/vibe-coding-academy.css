@@ -2082,8 +2082,14 @@ body {
         font-size: 0.85rem;
     }
 
+    .vibe-prompt-tips {
+        gap: 8px;
+        padding-left: 20px;
+    }
+
     .vibe-prompt-tips li {
         font-size: 0.85rem;
+        padding-left: 20px;
     }
 
     .vibe-practice-step {
@@ -2170,7 +2176,7 @@ body {
 
     .vibe-prompt-tips li {
         font-size: 0.8rem;
-        padding-left: 10px;
+        padding-left: 20px;
     }
 
     .vibe-tools-comparison {
