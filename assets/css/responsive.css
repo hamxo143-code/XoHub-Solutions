@@ -93,6 +93,19 @@
         font-size: 0.78rem;
     }
 
+    .XoHubSolutions-AcademyAnnouncement {
+        padding: 5px 10px;
+        font-size: 0.63rem;
+        gap: 4px;
+    }
+
+    .XoHubSolutions-AcademyBadge {
+        min-width: 15px;
+        height: 15px;
+        padding: 0 2px;
+        font-size: 0.57rem;
+    }
+
     .logo__text {
         font-size: 1.2rem;
     }
@@ -454,11 +467,60 @@
         font-size: 0.68rem;
     }
 
-    .XoHubSolutions-TopBarSocials,
-    .top-bar__socials {
-        border-left: none;
-        padding-left: 0;
-        gap: 10px;
+    .XoHubSolutions-AcademyAnnouncement {
+        padding: 4px 8px;
+        font-size: 0.6rem;
+    }
+
+    /* Hide Academy announcement from top bar on mobile */
+    .XoHubSolutions-TopBarRight .XoHubSolutions-AcademyAnnouncement {
+        display: none;
+    }
+
+    /* Mobile menu CTA buttons sizing */
+    .mobile-menu__link + .XoHubSolutions-AcademyAnnouncement {
+        padding: 8px 14px !important;
+        font-size: 0.7rem !important;
+        gap: 6px !important;
+    }
+
+    .mobile-menu__link + .XoHubSolutions-BtnPrimary {
+        padding: 8px 14px !important;
+        font-size: 0.7rem !important;
+    }
+
+    .mobile-menu li .XoHubSolutions-AcademyAnnouncement {
+        padding: 8px 14px !important;
+        font-size: 0.7rem !important;
+        gap: 6px !important;
+    }
+
+    .mobile-menu li .XoHubSolutions-BtnPrimary {
+        padding: 8px 14px !important;
+        font-size: 0.7rem !important;
+    }
+
+    .mobile-menu .XoHubSolutions-AcademyAnnouncement i {
+        font-size: 0.65rem !important;
+    }
+
+    .mobile-menu .XoHubSolutions-BtnPrimary i {
+        font-size: 0.65rem !important;
+    }
+
+    .XoHubSolutions-AcademyBadge {
+        min-width: 14px;
+        height: 14px;
+        padding: 0 2px;
+        font-size: 0.55rem;
+    }
+
+    /* Mobile menu badge sizing */
+    .mobile-menu .XoHubSolutions-AcademyBadge {
+        min-width: 32px;
+        height: 18px;
+        padding: 0 6px;
+        font-size: 0.65rem;
     }
 
     .XoHubSolutions-TopBarRight,

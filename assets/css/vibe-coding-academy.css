@@ -1,0 +1,4550 @@
+/* ============================================================
+   VIBE CODING ACADEMY 2027 - HERO SECTION
+   Premium, modern design with AI-to-Product workflow visualization
+   ============================================================ */
+
+:root {
+    --vibe-green: #81C752;
+    --vibe-purple: #7C50CC;
+    --vibe-dark: #0B1020;
+    --vibe-white: #FFFFFF;
+    --vibe-neutral: #F5F7F4;
+    --vibe-gray-100: #F8F9FA;
+    --vibe-gray-200: #E9ECEF;
+    --vibe-gray-300: #DEE2E6;
+    --vibe-gray-500: #ADB5BD;
+    --vibe-gray-700: #495057;
+    
+    --vibe-transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ============================================================
+   BODY & MAIN
+   ============================================================ */
+body {
+    padding-top: 122px;
+}
+
+.vibe-academy-main {
+    background: var(--vibe-white);
+    min-height: calc(100vh - 122px);
+    position: relative;
+    z-index: 10;
+}
+
+/* ============================================================
+   HERO SECTION
+   ============================================================ */
+.vibe-hero {
+    position: relative;
+    background: linear-gradient(135deg, var(--vibe-neutral) 0%, var(--vibe-white) 50%, #F9FBFF 100%);
+    padding: 60px 0;
+    min-height: auto;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.vibe-hero::before {
+    content: '';
+    position: absolute;
+    top: -300px;
+    right: -200px;
+    width: 800px;
+    height: 800px;
+    background: radial-gradient(circle, rgba(129, 199, 82, 0.08) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.vibe-hero::after {
+    content: '';
+    position: absolute;
+    bottom: -200px;
+    left: -150px;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(124, 80, 204, 0.06) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.vibe-hero__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 32px;
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 48px;
+    align-items: flex-start;
+    position: relative;
+    z-index: 2;
+}
+
+/* ============================================================
+   HERO CONTENT (LEFT COLUMN)
+   ============================================================ */
+.vibe-hero__content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 100%;
+}
+
+.vibe-hero__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px;
+    background: var(--vibe-white);
+    border: 1px solid var(--vibe-gray-200);
+    border-radius: 100px;
+    width: fit-content;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    color: var(--vibe-dark);
+    box-shadow: 0 2px 8px rgba(11, 16, 32, 0.04);
+}
+
+.vibe-eyebrow__dot {
+    display: inline-block;
+    width: 5px;
+    height: 5px;
+    background: linear-gradient(135deg, var(--vibe-green), var(--vibe-purple));
+    border-radius: 50%;
+}
+
+.vibe-hero__headline {
+    font-size: 2.75rem;
+    font-weight: 800;
+    line-height: 1.2;
+    color: var(--vibe-dark);
+    margin: 0;
+    letter-spacing: -0.015em;
+    max-width: 540px;
+}
+
+.vibe-headline__accent {
+    background: linear-gradient(135deg, var(--vibe-green), var(--vibe-purple));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    display: inline;
+}
+
+.vibe-hero__description {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--vibe-gray-700);
+    margin: 0;
+    max-width: 500px;
+}
+
+/* ============================================================
+   PROGRAM INFO STRIP
+   ============================================================ */
+.vibe-hero__info-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    padding: 16px;
+    background: var(--vibe-white);
+    border: 1px solid var(--vibe-gray-200);
+    border-radius: 12px;
+    margin-top: 8px;
+    box-shadow: 0 4px 16px rgba(11, 16, 32, 0.06);
+    width: fit-content;
+}
+
+.vibe-info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    padding: 8px 12px;
+    text-align: center;
+}
+
+.vibe-info-item:not(:last-child) {
+    border-right: 1px solid var(--vibe-gray-200);
+}
+
+.vibe-info-label {
+    font-size: 0.65rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--vibe-gray-500);
+    letter-spacing: 0.3px;
+}
+
+.vibe-info-value {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--vibe-dark);
+}
+
+.vibe-info-divider {
+    display: none;
+}
+
+/* ============================================================
+   CTA BUTTONS
+   ============================================================ */
+.vibe-hero__actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 12px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.vibe-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 24px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: var(--vibe-transition);
+    border: none;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.vibe-btn--primary {
+    background: linear-gradient(135deg, var(--vibe-green), var(--vibe-purple));
+    color: var(--vibe-white);
+    box-shadow: 0 6px 20px rgba(129, 199, 82, 0.2);
+}
+
+.vibe-btn--primary:hover {
+    box-shadow: 0 8px 28px rgba(129, 199, 82, 0.3);
+    transform: translateY(-1px);
+}
+
+.vibe-btn--secondary {
+    background: var(--vibe-white);
+    color: var(--vibe-dark);
+    border: 1.5px solid var(--vibe-gray-300);
+}
+
+.vibe-btn--secondary:hover {
+    border-color: var(--vibe-purple);
+    color: var(--vibe-purple);
+    box-shadow: 0 4px 12px rgba(124, 80, 204, 0.1);
+}
+
+.vibe-btn i {
+    font-size: 1rem;
+}
+
+/* ============================================================
+   HERO VISUAL (RIGHT COLUMN)
+   ============================================================ */
+.vibe-hero__visual {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    align-items: flex-start;
+    width: 100%;
+}
+
+/* ============================================================
+   WORKFLOW VISUALIZATION
+   ============================================================ */
+.vibe-workflow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 20px;
+    background: var(--vibe-white);
+    border: 1px solid var(--vibe-gray-200);
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(11, 16, 32, 0.06);
+    position: relative;
+}
+
+.vibe-workflow__stage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    flex: 1;
+}
+
+.vibe-workflow__icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--vibe-green), var(--vibe-purple));
+    border-radius: 10px;
+    color: var(--vibe-white);
+    font-size: 1.25rem;
+    flex-shrink: 0;
+}
+
+.vibe-workflow__label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--vibe-dark);
+    text-align: center;
+    line-height: 1.3;
+}
+
+/* Code Editor Stage */
+.vibe-code-editor {
+    background: var(--vibe-gray-100);
+    border-radius: 8px;
+    overflow: hidden;
+    width: 100%;
+    flex: 1;
+}
+
+.vibe-editor__header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    background: var(--vibe-gray-200);
+    border-bottom: 1px solid var(--vibe-gray-300);
+}
+
+.vibe-editor__dots {
+    display: flex;
+    gap: 4px;
+}
+
+.vibe-editor__dots span {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--vibe-gray-300);
+}
+
+.vibe-editor__dots span:nth-child(1) {
+    background: #FF5F56;
+}
+
+.vibe-editor__dots span:nth-child(2) {
+    background: #FFBD2E;
+}
+
+.vibe-editor__dots span:nth-child(3) {
+    background: #27C93F;
+}
+
+.vibe-editor__filename {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--vibe-gray-700);
+}
+
+.vibe-editor__body {
+    padding: 8px 12px;
+    font-family: 'Courier New', monospace;
+    font-size: 0.65rem;
+    line-height: 1.5;
+}
+
+.vibe-editor__line {
+    color: var(--vibe-dark);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.vibe-code__keyword {
+    color: var(--vibe-purple);
+    font-weight: 600;
+}
+
+.vibe-code__variable {
+    color: #E06C75;
+}
+
+.vibe-code__function {
+    color: var(--vibe-green);
+    font-weight: 600;
+}
+
+.vibe-code__string {
+    color: #98C379;
+}
+
+/* Product Preview Stage */
+.vibe-product-preview {
+    background: var(--vibe-gray-100);
+    border-radius: 8px;
+    overflow: hidden;
+    width: 100%;
+    flex: 1;
+}
+
+.vibe-preview__header {
+    width: 100%;
+    height: 20px;
+    background: var(--vibe-gray-200);
+    border-bottom: 1px solid var(--vibe-gray-300);
+}
+
+.vibe-preview__content {
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.vibe-preview__line {
+    height: 6px;
+    background: var(--vibe-gray-300);
+    border-radius: 3px;
+}
+
+.vibe-preview__line--full {
+    width: 100%;
+}
+
+.vibe-preview__line--half {
+    width: 60%;
+}
+
+/* Arrow Connectors */
+.vibe-workflow__arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    color: var(--vibe-green);
+    width: 32px;
+    height: 20px;
+    min-width: 32px;
+}
+
+.vibe-workflow__arrow svg {
+    width: 100%;
+    height: 100%;
+}
+
+/* ============================================================
+   AI BADGE
+   ============================================================ */
+.vibe-ai-badge {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 16px;
+    background: linear-gradient(135deg, rgba(129, 199, 82, 0.1), rgba(124, 80, 204, 0.1));
+    border: 1.5px solid var(--vibe-green);
+    border-radius: 10px;
+    max-width: 280px;
+}
+
+.vibe-ai-badge__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    background: linear-gradient(135deg, var(--vibe-green), var(--vibe-purple));
+    border-radius: 8px;
+    color: var(--vibe-white);
+    font-size: 1.1rem;
+    flex-shrink: 0;
+}
+
+.vibe-ai-badge__content {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+}
+
+.vibe-ai-badge__label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--vibe-dark);
+}
+
+.vibe-ai-badge__text {
+    font-size: 0.75rem;
+    color: var(--vibe-gray-700);
+}
+
+/* ============================================================
+   RESPONSIVE DESIGN
+   ============================================================ */
+
+/* Tablet & Below (1024px) */
+@media (max-width: 1024px) {
+    .vibe-hero__container {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        padding: 0 24px;
+    }
+
+    .vibe-hero {
+        padding: 48px 0;
+    }
+
+    .vibe-hero__visual {
+        order: -1;
+    }
+
+    .vibe-hero__headline {
+        font-size: 2.25rem;
+        max-width: 100%;
+    }
+
+    .vibe-workflow {
+        gap: 8px;
+        padding: 16px;
+    }
+
+    .vibe-workflow__stage {
+        gap: 6px;
+    }
+
+    .vibe-workflow__icon {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+    }
+
+    .vibe-workflow__label {
+        font-size: 0.75rem;
+    }
+
+    .vibe-code-editor {
+        min-width: auto;
+    }
+
+    .vibe-product-preview {
+        min-width: auto;
+    }
+
+    .vibe-editor__body {
+        padding: 6px 10px;
+        font-size: 0.6rem;
+    }
+
+    .vibe-preview__content {
+        padding: 6px;
+        gap: 4px;
+    }
+
+    .vibe-ai-badge {
+        max-width: 100%;
+        padding: 10px 12px;
+        gap: 8px;
+    }
+
+    .vibe-ai-badge__icon {
+        width: 32px;
+        height: 32px;
+        font-size: 0.95rem;
+    }
+
+    .vibe-ai-badge__label {
+        font-size: 0.75rem;
+    }
+
+    .vibe-ai-badge__text {
+        font-size: 0.7rem;
+    }
+}
+
+/* Mobile (768px and below) */
+@media (max-width: 768px) {
+    .vibe-hero {
+        padding: 40px 0;
+    }
+
+    .vibe-hero__container {
+        padding: 0 16px;
+        gap: 24px;
+    }
+
+    .vibe-hero__content {
+        gap: 14px;
+    }
+
+    .vibe-hero__headline {
+        font-size: 1.75rem;
+        line-height: 1.25;
+    }
+
+    .vibe-hero__description {
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
+
+    .vibe-hero__info-strip {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0;
+        padding: 12px;
+        margin-top: 4px;
+    }
+
+    .vibe-info-item {
+        padding: 6px 8px;
+        gap: 2px;
+    }
+
+    .vibe-info-item:nth-child(1),
+    .vibe-info-item:nth-child(2) {
+        border-right: 1px solid var(--vibe-gray-200);
+    }
+
+    .vibe-info-item:nth-child(1),
+    .vibe-info-item:nth-child(3) {
+        border-bottom: 1px solid var(--vibe-gray-200);
+    }
+
+    .vibe-info-label {
+        font-size: 0.6rem;
+    }
+
+    .vibe-info-value {
+        font-size: 0.85rem;
+    }
+
+    .vibe-hero__actions {
+        gap: 8px;
+        margin-top: 8px;
+    }
+
+    .vibe-btn {
+        padding: 10px 16px;
+        font-size: 0.85rem;
+        flex: 1;
+    }
+
+    .vibe-workflow {
+        flex-wrap: wrap;
+        gap: 8px;
+        padding: 12px;
+    }
+
+    .vibe-workflow__stage {
+        flex: 0 0 calc(50% - 4px);
+    }
+
+    .vibe-workflow__arrow {
+        flex: 0 0 100%;
+        height: 24px;
+        transform: rotate(90deg);
+    }
+
+    .vibe-workflow__icon {
+        width: 36px;
+        height: 36px;
+        font-size: 0.95rem;
+    }
+
+    .vibe-workflow__label {
+        font-size: 0.7rem;
+    }
+
+    .vibe-code-editor {
+        flex: 0 0 calc(50% - 4px);
+    }
+
+    .vibe-product-preview {
+        flex: 0 0 calc(50% - 4px);
+    }
+
+    .vibe-editor__header {
+        padding: 6px 8px;
+        gap: 4px;
+    }
+
+    .vibe-editor__dots {
+        gap: 3px;
+    }
+
+    .vibe-editor__dots span {
+        width: 6px;
+        height: 6px;
+    }
+
+    .vibe-editor__filename {
+        display: none;
+    }
+
+    .vibe-editor__body {
+        padding: 4px 8px;
+        font-size: 0.55rem;
+        line-height: 1.3;
+    }
+
+    .vibe-preview__header {
+        height: 16px;
+    }
+
+    .vibe-preview__content {
+        padding: 4px;
+        gap: 3px;
+    }
+
+    .vibe-preview__line {
+        height: 4px;
+    }
+
+    .vibe-ai-badge {
+        flex-direction: column;
+        text-align: center;
+        padding: 8px 10px;
+        gap: 6px;
+    }
+
+    .vibe-ai-badge__icon {
+        width: 28px;
+        height: 28px;
+        font-size: 0.85rem;
+    }
+
+    .vibe-ai-badge__label {
+        font-size: 0.7rem;
+    }
+
+    .vibe-ai-badge__text {
+        font-size: 0.65rem;
+    }
+}
+
+/* Small Mobile (480px and below) */
+@media (max-width: 480px) {
+    .vibe-hero {
+        padding: 32px 0;
+    }
+
+    .vibe-hero__container {
+        padding: 0 12px;
+        gap: 16px;
+    }
+
+    .vibe-hero__eyebrow {
+        font-size: 0.6rem;
+        padding: 4px 8px;
+    }
+
+    .vibe-eyebrow__dot {
+        width: 4px;
+        height: 4px;
+    }
+
+    .vibe-hero__headline {
+        font-size: 1.5rem;
+        line-height: 1.25;
+    }
+
+    .vibe-hero__description {
+        font-size: 0.85rem;
+        line-height: 1.4;
+    }
+
+    .vibe-hero__info-strip {
+        grid-template-columns: 1fr;
+        padding: 10px;
+        gap: 0;
+        margin-top: 2px;
+    }
+
+    .vibe-info-item {
+        padding: 6px;
+        border: none;
+    }
+
+    .vibe-info-item:not(:last-child) {
+        border-bottom: 1px solid var(--vibe-gray-200);
+    }
+
+    .vibe-info-label {
+        font-size: 0.55rem;
+    }
+
+    .vibe-info-value {
+        font-size: 0.8rem;
+    }
+
+    .vibe-btn {
+        width: 100%;
+        padding: 10px 16px;
+        font-size: 0.8rem;
+    }
+
+    .vibe-btn i {
+        font-size: 0.9rem;
+    }
+
+    .vibe-workflow {
+        gap: 6px;
+        padding: 10px;
+    }
+
+    .vibe-workflow__stage {
+        flex: 0 0 calc(50% - 3px);
+    }
+
+    .vibe-workflow__icon {
+        width: 32px;
+        height: 32px;
+        font-size: 0.85rem;
+    }
+
+    .vibe-workflow__label {
+        font-size: 0.6rem;
+    }
+
+    .vibe-code-editor {
+        flex: 0 0 calc(50% - 3px);
+    }
+
+    .vibe-product-preview {
+        flex: 0 0 calc(50% - 3px);
+    }
+
+    .vibe-editor__dots span {
+        width: 5px;
+        height: 5px;
+    }
+
+    .vibe-editor__body {
+        font-size: 0.5rem;
+        line-height: 1.2;
+        padding: 3px 6px;
+    }
+
+    .vibe-preview__line {
+        height: 3px;
+    }
+
+    .vibe-ai-badge {
+        padding: 8px;
+        gap: 6px;
+    }
+
+    .vibe-ai-badge__icon {
+        width: 28px;
+        height: 28px;
+        font-size: 0.75rem;
+    }
+
+    .vibe-ai-badge__label {
+        font-size: 0.65rem;
+    }
+
+    .vibe-ai-badge__text {
+        font-size: 0.6rem;
+    }
+}
+
+/* ============================================================
+   SECTION 02: WHAT YOU'LL LEARN & BUILD
+   ============================================================ */
+.vibe-section-02 {
+    position: relative;
+    background: var(--vibe-white);
+    padding: 80px 0;
+    overflow: hidden;
+}
+
+.vibe-section-02::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--vibe-gray-200) 20%, var(--vibe-gray-200) 80%, transparent);
+    pointer-events: none;
+}
+
+.vibe-section-02__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 32px;
+    position: relative;
+    z-index: 2;
+}
+
+.vibe-section-02__header {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 60px;
+    max-width: 700px;
+}
+
+.vibe-section-02__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    color: var(--vibe-dark);
+    width: fit-content;
+}
+
+.vibe-section-02__heading {
+    font-size: 2.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+    color: var(--vibe-dark);
+    margin: 0;
+    letter-spacing: -0.015em;
+}
+
+.vibe-section-02__description {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--vibe-gray-700);
+    margin: 0;
+    max-width: 600px;
+}
+
+/* ============================================================
+   OUTCOMES GRID
+   ============================================================ */
+.vibe-outcomes-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.vibe-outcome {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 20px;
+    background: var(--vibe-white);
+    border: 1px solid var(--vibe-gray-200);
+    border-radius: 16px;
+    transition: var(--vibe-transition);
+}
+
+.vibe-outcome:hover {
+    border-color: var(--vibe-green);
+    box-shadow: 0 8px 24px rgba(129, 199, 82, 0.1);
+    transform: translateY(-2px);
+}
+
+.vibe-outcome__visual {
+    position: relative;
+    width: 100%;
+    height: 160px;
+    background: var(--vibe-gray-100);
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.vibe-outcome__preview {
+    width: 100%;
+    height: 100%;
+    padding: 12px;
+}
+
+/* Website Preview */
+.vibe-preview-website {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.vibe-preview-website__header {
+    width: 100%;
+    height: 20px;
+    background: var(--vibe-gray-200);
+    border-radius: 4px;
+}
+
+.vibe-preview-website__content {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1;
+}
+
+.vibe-preview-website__hero {
+    width: 100%;
+    height: 40px;
+    background: linear-gradient(135deg, rgba(129, 199, 82, 0.2), rgba(124, 80, 204, 0.2));
+    border-radius: 4px;
+}
+
+.vibe-preview-website__section {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.vibe-preview-website__line {
+    height: 8px;
+    background: var(--vibe-gray-300);
+    border-radius: 2px;
+}
+
+.vibe-preview-website__line--long {
+    width: 100%;
+}
+
+.vibe-preview-website__line--short {
+    width: 70%;
+}
+
+/* Web App Preview */
+.vibe-preview-app {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.vibe-preview-app__header {
+    width: 100%;
+    height: 18px;
+    background: linear-gradient(90deg, var(--vibe-green), var(--vibe-purple));
+    border-radius: 4px;
+}
+
+.vibe-preview-app__sidebar {
+    display: flex;
+    gap: 4px;
+    margin-top: 4px;
+}
+
+.vibe-preview-app__sidebar::before {
+    content: '';
+    width: 24px;
+    height: 32px;
+    background: var(--vibe-gray-200);
+    border-radius: 3px;
+}
+
+.vibe-preview-app__content {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+}
+
+.vibe-preview-app__widget {
+    height: 16px;
+    background: var(--vibe-gray-200);
+    border-radius: 3px;
+}
+
+/* Desktop Preview */
+.vibe-preview-desktop {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    border: 1px solid var(--vibe-gray-300);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.vibe-preview-desktop__titlebar {
+    width: 100%;
+    height: 20px;
+    background: var(--vibe-gray-200);
+    border-bottom: 1px solid var(--vibe-gray-300);
+}
+
+.vibe-preview-desktop__menu {
+    width: 100%;
+    height: 10px;
+    background: var(--vibe-gray-100);
+    border-bottom: 1px solid var(--vibe-gray-300);
+}
+
+.vibe-preview-desktop__content {
+    display: flex;
+    gap: 4px;
+    padding: 4px;
+    flex: 1;
+}
+
+.vibe-preview-desktop__panel {
+    flex: 1;
+    background: var(--vibe-gray-100);
+    border-radius: 2px;
+}
+
+/* Business Software Preview */
+.vibe-preview-business {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.vibe-preview-business__header {
+    width: 100%;
+    height: 16px;
+    background: linear-gradient(90deg, var(--vibe-green), var(--vibe-purple));
+    border-radius: 4px;
+}
+
+.vibe-preview-business__table {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+}
+
+.vibe-preview-business__row {
+    width: 100%;
+    height: 10px;
+    background: var(--vibe-gray-200);
+    border-radius: 2px;
+}
+
+.vibe-preview-business__row:nth-child(2) {
+    width: 90%;
+}
+
+.vibe-preview-business__row:nth-child(3) {
+    width: 85%;
+}
+
+/* eCommerce Preview */
+.vibe-preview-ecommerce {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.vibe-preview-ecommerce__header {
+    width: 100%;
+    height: 16px;
+    background: var(--vibe-gray-200);
+    border-radius: 4px;
+}
+
+.vibe-preview-ecommerce__products {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 6px;
+    flex: 1;
+}
+
+.vibe-preview-ecommerce__product {
+    background: linear-gradient(135deg, rgba(129, 199, 82, 0.15), rgba(124, 80, 204, 0.15));
+    border-radius: 4px;
+    border: 1px solid var(--vibe-gray-300);
+}
+
+/* AI Preview */
+.vibe-preview-ai {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+    justify-content: center;
+}
+
+.vibe-preview-ai__header {
+    width: 100%;
+    height: 16px;
+    background: var(--vibe-gray-200);
+    border-radius: 4px;
+}
+
+.vibe-preview-ai__content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    flex: 1;
+    width: 100%;
+}
+
+.vibe-preview-ai__icon {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--vibe-green), var(--vibe-purple));
+    border-radius: 6px;
+    color: var(--vibe-white);
+    font-size: 1rem;
+}
+
+.vibe-preview-ai__lines {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.vibe-preview-ai__line {
+    width: 40px;
+    height: 6px;
+    background: var(--vibe-gray-200);
+    border-radius: 2px;
+}
+
+/* Outcome Title & Description */
+.vibe-outcome__title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--vibe-dark);
+    margin: 0;
+}
+
+.vibe-outcome__description {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: var(--vibe-gray-700);
+    margin: 0;
+}
+
+/* ============================================================
+   SECTION 02: YOUR LEARNING JOURNEY (STAGES)
+   ============================================================ */
+
+/* Stage Cards - Reuse outcome styling */
+.vibe-outcome--stage {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 20px;
+    background: var(--vibe-white);
+    border: 1px solid var(--vibe-gray-200);
+    border-radius: 16px;
+    transition: var(--vibe-transition);
+}
+
+.vibe-outcome--stage:hover {
+    border-color: var(--vibe-green);
+    box-shadow: 0 8px 24px rgba(129, 199, 82, 0.1);
+    transform: translateY(-2px);
+}
+
+.vibe-preview-stage {
+    position: relative;
+    width: 100%;
+    height: 120px;
+    background: linear-gradient(135deg, rgba(129, 199, 82, 0.1), rgba(124, 80, 204, 0.1));
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.vibe-preview-stage__number {
+    font-size: 2.5rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, var(--vibe-green), var(--vibe-purple));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    line-height: 1;
+}
+
+.vibe-preview-stage__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    background: linear-gradient(135deg, var(--vibe-green), var(--vibe-purple));
+    border-radius: 10px;
+    color: var(--vibe-white);
+    font-size: 1.3rem;
+}
+
+/* Stage Topics List */
+.vibe-stage-topics {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.vibe-stage-topics li {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    color: var(--vibe-gray-700);
+}
+
+.vibe-stage-topics li::before {
+    content: '✓';
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 16px;
+    height: 16px;
+    background: var(--vibe-green);
+    color: var(--vibe-white);
+    border-radius: 50%;
+    font-size: 0.65rem;
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+/* Learning Approach Section */
+.vibe-learning-approach {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 48px;
+    padding: 32px;
+    background: linear-gradient(135deg, rgba(129, 199, 82, 0.08), rgba(124, 80, 204, 0.08));
+    border: 1.5px solid var(--vibe-green);
+    border-radius: 16px;
+}
+
+.vibe-approach-title {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--vibe-dark);
+    margin: 0;
+}
+
+.vibe-approach-items {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.vibe-approach-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.vibe-approach-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, var(--vibe-green), var(--vibe-purple));
+    border-radius: 10px;
+    color: var(--vibe-white);
+    font-size: 1.1rem;
+    flex-shrink: 0;
+}
+
+.vibe-approach-text {
+    display: block;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: var(--vibe-gray-700);
+}
+
+/* ============================================================
+   RESPONSIVE: TABLET (1024px and below)
+   ============================================================ */
+@media (max-width: 1024px) {
+    .vibe-approach-items {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .vibe-learning-approach {
+        padding: 24px;
+        gap: 16px;
+    }
+
+    .vibe-approach-title {
+        font-size: 1.1rem;
+    }
+
+    .vibe-preview-stage {
+        height: 100px;
+    }
+
+    .vibe-preview-stage__number {
+        font-size: 2rem;
+    }
+
+    .vibe-stage-topics li {
+        font-size: 0.8rem;
+    }
+}
+
+/* ============================================================
+   RESPONSIVE: MOBILE (768px and below)
+   ============================================================ */
+@media (max-width: 768px) {
+    .vibe-learning-approach {
+        padding: 20px;
+        gap: 16px;
+    }
+
+    .vibe-approach-items {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .vibe-approach-title {
+        font-size: 1rem;
+    }
+
+    .vibe-approach-item {
+        gap: 10px;
+    }
+
+    .vibe-approach-icon {
+        width: 36px;
+        height: 36px;
+        font-size: 1rem;
+    }
+
+    .vibe-approach-text {
+        font-size: 0.9rem;
+    }
+
+    .vibe-preview-stage {
+        height: 90px;
+    }
+
+    .vibe-preview-stage__number {
+        font-size: 1.75rem;
+    }
+
+    .vibe-preview-stage__icon {
+        width: 40px;
+        height: 40px;
+        font-size: 1.2rem;
+    }
+
+    .vibe-stage-topics li {
+        font-size: 0.75rem;
+    }
+
+    .vibe-stage-topics li::before {
+        width: 14px;
+        height: 14px;
+        font-size: 0.6rem;
+    }
+
+    .vibe-outcome--stage {
+        padding: 16px;
+    }
+}
+
+/* ============================================================
+   RESPONSIVE: SMALL MOBILE (480px and below)
+   ============================================================ */
+@media (max-width: 480px) {
+    .vibe-learning-approach {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .vibe-approach-items {
+        gap: 10px;
+    }
+
+    .vibe-approach-title {
+        font-size: 0.95rem;
+    }
+
+    .vibe-approach-icon {
+        width: 32px;
+        height: 32px;
+        font-size: 0.9rem;
+    }
+
+    .vibe-approach-text {
+        font-size: 0.85rem;
+    }
+
+    .vibe-preview-stage {
+        height: 80px;
+    }
+
+    .vibe-preview-stage__number {
+        font-size: 1.5rem;
+    }
+
+    .vibe-preview-stage__icon {
+        width: 36px;
+        height: 36px;
+        font-size: 1rem;
+    }
+
+    .vibe-stage-topics li {
+        font-size: 0.7rem;
+    }
+
+    .vibe-outcome--stage {
+        padding: 12px;
+        gap: 12px;
+    }
+
+    .vibe-outcome__title {
+        font-size: 1rem;
+    }
+
+    .vibe-outcome__description {
+        font-size: 0.85rem;
+    }
+}
+
+/* ============================================================
+   SECTION 03: AI-POWERED DEVELOPMENT EXPERIENCE
+   ============================================================ */
+.vibe-section-03 {
+    position: relative;
+    background: linear-gradient(135deg, #FAFBFC 0%, var(--vibe-white) 100%);
+    padding: 80px 0;
+    overflow: hidden;
+}
+
+.vibe-section-03::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--vibe-gray-200) 20%, var(--vibe-gray-200) 80%, transparent);
+    pointer-events: none;
+}
+
+.vibe-section-03__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 32px;
+    position: relative;
+    z-index: 2;
+}
+
+.vibe-section-03__header {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 60px;
+    max-width: 700px;
+}
+
+.vibe-section-03__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    color: var(--vibe-dark);
+    width: fit-content;
+}
+
+.vibe-section-03__heading {
+    font-size: 2.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+    color: var(--vibe-dark);
+    margin: 0;
+    letter-spacing: -0.015em;
+}
+
+.vibe-section-03__description {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--vibe-gray-700);
+    margin: 0;
+    max-width: 600px;
+}
+
+/* ============================================================
+   AI TOOLS GRID
+   ============================================================ */
+.vibe-ai-tools-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+    position: relative;
+}
+
+.vibe-ai-subsection {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 28px;
+    background: var(--vibe-white);
+    border: 1.5px solid var(--vibe-gray-200);
+    border-radius: 16px;
+    transition: var(--vibe-transition);
+}
+
+.vibe-ai-subsection:hover {
+    border-color: var(--vibe-green);
+    box-shadow: 0 12px 32px rgba(129, 199, 82, 0.12);
+}
+
+.vibe-ai-subsection__title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--vibe-dark);
+    margin: 0;
+}
+
+.vibe-ai-subsection__title i {
+    font-size: 1.5rem;
+    color: var(--vibe-green);
+}
+
+/* AI Tools List */
+.vibe-ai-tools-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.vibe-ai-tool {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 12px;
+    background: rgba(129, 199, 82, 0.03);
+    border-left: 3px solid var(--vibe-green);
+    border-radius: 4px;
+}
+
+.vibe-ai-tool__name {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--vibe-dark);
+}
+
+.vibe-ai-tool__desc {
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: var(--vibe-gray-700);
+}
+
+/* Prompt Engineering */
+.vibe-prompt-engineering {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.vibe-prompt-intro {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--vibe-dark);
+    margin: 0;
+}
+
+.vibe-prompt-tips {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 0;
+    padding-left: 20px;
+    list-style: none;
+}
+
+.vibe-prompt-tips li {
+    position: relative;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: var(--vibe-gray-700);
+    padding-left: 12px;
+}
+
+.vibe-prompt-tips li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--vibe-green);
+    font-weight: 700;
+}
+
+/* Tools Comparison */
+.vibe-tools-comparison {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.vibe-comparison-box {
+    padding: 16px;
+    border-radius: 8px;
+    border: 1px solid var(--vibe-gray-200);
+}
+
+.vibe-comparison-box--free {
+    background: rgba(129, 199, 82, 0.05);
+    border-color: var(--vibe-green);
+}
+
+.vibe-comparison-box--paid {
+    background: rgba(124, 80, 204, 0.05);
+    border-color: var(--vibe-purple);
+}
+
+.vibe-comparison-box strong {
+    display: block;
+    font-size: 0.95rem;
+    color: var(--vibe-dark);
+    margin-bottom: 8px;
+}
+
+.vibe-comparison-box p {
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: var(--vibe-gray-700);
+    margin: 0;
+}
+
+/* Practice Methodology */
+.vibe-practice-methodology {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.vibe-practice-step {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+}
+
+.vibe-practice-step__number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 40px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--vibe-green), var(--vibe-purple));
+    color: var(--vibe-white);
+    font-weight: 700;
+    font-size: 1rem;
+    flex-shrink: 0;
+}
+
+.vibe-practice-step__content strong {
+    display: block;
+    font-size: 0.95rem;
+    color: var(--vibe-dark);
+    margin-bottom: 4px;
+}
+
+.vibe-practice-step__content p {
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: var(--vibe-gray-700);
+    margin: 0;
+}
+
+/* ============================================================
+   RESPONSIVE: TABLET (1024px and below)
+   ============================================================ */
+@media (max-width: 1024px) {
+    .vibe-section-03 {
+        padding: 60px 0;
+    }
+
+    .vibe-section-03__container {
+        padding: 0 24px;
+    }
+
+    .vibe-section-03__header {
+        margin-bottom: 48px;
+    }
+
+    .vibe-section-03__heading {
+        font-size: 2rem;
+    }
+
+    .vibe-ai-tools-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .vibe-ai-subsection {
+        padding: 24px;
+    }
+
+    .vibe-ai-subsection__title {
+        font-size: 1.1rem;
+    }
+}
+
+/* ============================================================
+   RESPONSIVE: MOBILE (768px and below)
+   ============================================================ */
+@media (max-width: 768px) {
+    .vibe-section-03 {
+        padding: 48px 0;
+    }
+
+    .vibe-section-03__container {
+        padding: 0 16px;
+    }
+
+    .vibe-section-03__header {
+        margin-bottom: 40px;
+        gap: 12px;
+    }
+
+    .vibe-section-03__heading {
+        font-size: 1.75rem;
+        line-height: 1.25;
+    }
+
+    .vibe-section-03__description {
+        font-size: 0.9rem;
+    }
+
+    .vibe-ai-tools-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .vibe-ai-subsection {
+        padding: 20px;
+        gap: 16px;
+    }
+
+    .vibe-ai-subsection__title {
+        font-size: 1rem;
+    }
+
+    .vibe-ai-tool {
+        padding: 10px;
+    }
+
+    .vibe-ai-tool__name {
+        font-size: 0.9rem;
+    }
+
+    .vibe-ai-tool__desc {
+        font-size: 0.8rem;
+    }
+
+    .vibe-prompt-intro {
+        font-size: 0.85rem;
+    }
+
+    .vibe-prompt-tips li {
+        font-size: 0.85rem;
+    }
+
+    .vibe-practice-step {
+        gap: 12px;
+    }
+
+    .vibe-practice-step__number {
+        min-width: 36px;
+        width: 36px;
+        height: 36px;
+        font-size: 0.9rem;
+    }
+
+    .vibe-practice-step__content strong {
+        font-size: 0.9rem;
+    }
+
+    .vibe-practice-step__content p {
+        font-size: 0.8rem;
+    }
+}
+
+/* ============================================================
+   RESPONSIVE: SMALL MOBILE (480px and below)
+   ============================================================ */
+@media (max-width: 480px) {
+    .vibe-section-03 {
+        padding: 40px 0;
+    }
+
+    .vibe-section-03__container {
+        padding: 0 12px;
+    }
+
+    .vibe-section-03__header {
+        margin-bottom: 32px;
+    }
+
+    .vibe-section-03__heading {
+        font-size: 1.5rem;
+    }
+
+    .vibe-section-03__description {
+        font-size: 0.85rem;
+    }
+
+    .vibe-ai-tools-grid {
+        gap: 16px;
+    }
+
+    .vibe-ai-subsection {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .vibe-ai-subsection__title {
+        font-size: 0.95rem;
+    }
+
+    .vibe-ai-subsection__title i {
+        font-size: 1.25rem;
+    }
+
+    .vibe-ai-tools-list {
+        gap: 10px;
+    }
+
+    .vibe-ai-tool {
+        padding: 8px;
+    }
+
+    .vibe-ai-tool__name {
+        font-size: 0.85rem;
+    }
+
+    .vibe-ai-tool__desc {
+        font-size: 0.75rem;
+    }
+
+    .vibe-prompt-tips {
+        gap: 8px;
+        padding-left: 16px;
+    }
+
+    .vibe-prompt-tips li {
+        font-size: 0.8rem;
+        padding-left: 10px;
+    }
+
+    .vibe-tools-comparison {
+        gap: 12px;
+    }
+
+    .vibe-comparison-box {
+        padding: 12px;
+    }
+
+    .vibe-comparison-box strong {
+        font-size: 0.9rem;
+        margin-bottom: 6px;
+    }
+
+    .vibe-comparison-box p {
+        font-size: 0.8rem;
+    }
+
+    .vibe-practice-methodology {
+        gap: 12px;
+    }
+
+    .vibe-practice-step {
+        gap: 10px;
+    }
+
+    .vibe-practice-step__number {
+        min-width: 32px;
+        width: 32px;
+        height: 32px;
+        font-size: 0.85rem;
+    }
+
+    .vibe-practice-step__content strong {
+        font-size: 0.85rem;
+    }
+
+    .vibe-practice-step__content p {
+        font-size: 0.75rem;
+    }
+}
+
+/* ============================================================
+   SECTION 04: BEYOND WEB DEVELOPMENT
+   ============================================================ */
+.vibe-section-04 {
+    position: relative;
+    background: var(--vibe-white);
+    padding: 80px 0;
+    overflow: hidden;
+}
+
+.vibe-section-04::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--vibe-gray-200) 20%, var(--vibe-gray-200) 80%, transparent);
+    pointer-events: none;
+}
+
+.vibe-section-04__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 32px;
+    position: relative;
+    z-index: 2;
+}
+
+.vibe-section-04__header {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 60px;
+    max-width: 700px;
+}
+
+.vibe-section-04__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    color: var(--vibe-dark);
+    width: fit-content;
+}
+
+.vibe-section-04__heading {
+    font-size: 2.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+    color: var(--vibe-dark);
+    margin: 0;
+    letter-spacing: -0.015em;
+}
+
+.vibe-section-04__description {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--vibe-gray-700);
+    margin: 0;
+    max-width: 600px;
+}
+
+/* ============================================================
+   LEARNING AREAS GRID - 2x2 on desktop, 1x4 on mobile
+   ============================================================ */
+.vibe-learning-areas-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    margin-bottom: 40px;
+}
+
+.vibe-learning-area {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 24px;
+    background: var(--vibe-white);
+    border: 1.5px solid var(--vibe-gray-200);
+    border-radius: 16px;
+    transition: var(--vibe-transition);
+}
+
+.vibe-learning-area:hover {
+    border-color: var(--vibe-green);
+    box-shadow: 0 12px 32px rgba(129, 199, 82, 0.12);
+}
+
+.vibe-learning-area__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, var(--vibe-green), var(--vibe-purple));
+    border-radius: 12px;
+    color: var(--vibe-white);
+    font-size: 1.5rem;
+}
+
+.vibe-learning-area__title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--vibe-dark);
+    margin: 0;
+}
+
+.vibe-learning-area__intro {
+    font-size: 0.9rem;
+    color: var(--vibe-gray-600);
+    margin: 0;
+    line-height: 1.4;
+}
+
+.vibe-learning-area__list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.vibe-learning-area__list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    color: var(--vibe-gray-700);
+    padding-left: 0;
+}
+
+.vibe-learning-area__list li::before {
+    content: '→';
+    color: var(--vibe-green);
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+/* Supplementary Focus Note */
+.vibe-supplementary-note {
+    padding: 20px;
+    background: rgba(129, 199, 82, 0.05);
+    border-left: 4px solid var(--vibe-green);
+    border-radius: 8px;
+}
+
+.vibe-supplementary-note p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: var(--vibe-gray-700);
+    margin: 0;
+}
+
+.vibe-supplementary-note strong {
+    color: var(--vibe-dark);
+    font-weight: 700;
+}
+
+/* ============================================================
+   RESPONSIVE: TABLET (1024px and below)
+   ============================================================ */
+@media (max-width: 1024px) {
+    .vibe-section-04 {
+        padding: 60px 0;
+    }
+
+    .vibe-section-04__container {
+        padding: 0 24px;
+    }
+
+    .vibe-section-04__header {
+        margin-bottom: 48px;
+    }
+
+    .vibe-section-04__heading {
+        font-size: 2rem;
+    }
+
+    .vibe-learning-areas-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin-bottom: 32px;
+    }
+
+    .vibe-learning-area {
+        padding: 20px;
+    }
+
+    .vibe-learning-area__icon {
+        width: 44px;
+        height: 44px;
+        font-size: 1.3rem;
+    }
+
+    .vibe-learning-area__title {
+        font-size: 1rem;
+    }
+
+    .vibe-learning-area__intro {
+        font-size: 0.85rem;
+    }
+
+    .vibe-learning-area__list li {
+        font-size: 0.8rem;
+    }
+
+    .vibe-supplementary-note {
+        padding: 16px;
+    }
+
+    .vibe-supplementary-note p {
+        font-size: 0.85rem;
+    }
+}
+
+/* ============================================================
+   RESPONSIVE: MOBILE (768px and below)
+   ============================================================ */
+@media (max-width: 768px) {
+    .vibe-section-04 {
+        padding: 48px 0;
+    }
+
+    .vibe-section-04__container {
+        padding: 0 16px;
+    }
+
+    .vibe-section-04__header {
+        margin-bottom: 40px;
+        gap: 12px;
+    }
+
+    .vibe-section-04__heading {
+        font-size: 1.75rem;
+        line-height: 1.25;
+    }
+
+    .vibe-section-04__description {
+        font-size: 0.9rem;
+    }
+
+    .vibe-learning-areas-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        margin-bottom: 28px;
+    }
+
+    .vibe-learning-area {
+        padding: 18px;
+        gap: 12px;
+    }
+
+    .vibe-learning-area__icon {
+        width: 40px;
+        height: 40px;
+        font-size: 1.2rem;
+    }
+
+    .vibe-learning-area__title {
+        font-size: 0.95rem;
+    }
+
+    .vibe-learning-area__intro {
+        font-size: 0.8rem;
+    }
+
+    .vibe-learning-area__list {
+        gap: 6px;
+    }
+
+    .vibe-learning-area__list li {
+        font-size: 0.75rem;
+    }
+
+    .vibe-supplementary-note {
+        padding: 14px;
+        border-left-width: 3px;
+    }
+
+    .vibe-supplementary-note p {
+        font-size: 0.8rem;
+        line-height: 1.5;
+    }
+}
+
+/* ============================================================
+   RESPONSIVE: SMALL MOBILE (480px and below)
+   ============================================================ */
+@media (max-width: 480px) {
+    .vibe-section-04 {
+        padding: 40px 0;
+    }
+
+    .vibe-section-04__container {
+        padding: 0 12px;
+    }
+
+    .vibe-section-04__header {
+        margin-bottom: 32px;
+    }
+
+    .vibe-section-04__heading {
+        font-size: 1.5rem;
+    }
+
+    .vibe-section-04__description {
+        font-size: 0.85rem;
+    }
+
+    .vibe-learning-areas-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        margin-bottom: 24px;
+    }
+
+    .vibe-learning-area {
+        padding: 16px;
+        gap: 10px;
+    }
+
+    .vibe-learning-area__icon {
+        width: 36px;
+        height: 36px;
+        font-size: 1rem;
+    }
+
+    .vibe-learning-area__title {
+        font-size: 0.9rem;
+    }
+
+    .vibe-learning-area__intro {
+        font-size: 0.75rem;
+    }
+
+    .vibe-learning-area__list {
+        gap: 5px;
+    }
+
+    .vibe-learning-area__list li {
+        font-size: 0.7rem;
+        line-height: 1.3;
+    }
+
+    .vibe-learning-area__list li::before {
+        margin-top: 0px;
+    }
+
+    .vibe-supplementary-note {
+        padding: 12px;
+    }
+
+    .vibe-supplementary-note p {
+        font-size: 0.75rem;
+        line-height: 1.4;
+    }
+}
+
+/* ============================================================
+/* ============================================================
+   SECTION 05: WHAT COMES AFTER LEARNING
+   ============================================================ */
+.vibe-section-05 {
+    position: relative;
+    background: var(--vibe-white);
+    padding: 80px 0;
+    overflow: hidden;
+}
+
+.vibe-section-05::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--vibe-gray-200) 20%, var(--vibe-gray-200) 80%, transparent);
+    pointer-events: none;
+}
+
+.vibe-section-05__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 32px;
+    position: relative;
+    z-index: 2;
+}
+
+.vibe-section-05__header {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 60px;
+    max-width: 700px;
+}
+
+.vibe-section-05__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    color: var(--vibe-dark);
+    width: fit-content;
+}
+
+.vibe-section-05__heading {
+    font-size: 2.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+    color: var(--vibe-dark);
+    margin: 0;
+    letter-spacing: -0.015em;
+}
+
+.vibe-section-05__description {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--vibe-gray-700);
+    margin: 0;
+    max-width: 600px;
+}
+
+/* ============================================================
+   OUTCOMES GRID - Three Cards
+   ============================================================ */
+.vibe-outcomes-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.vibe-outcome-card {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 28px;
+    background: var(--vibe-white);
+    border: 1.5px solid var(--vibe-gray-200);
+    border-radius: 16px;
+    transition: var(--vibe-transition);
+}
+
+.vibe-outcome-card:hover {
+    border-color: var(--vibe-green);
+    box-shadow: 0 12px 32px rgba(129, 199, 82, 0.12);
+}
+
+.vibe-outcome-card--highlight {
+    border-color: var(--vibe-purple);
+    background: linear-gradient(135deg, rgba(124, 80, 204, 0.03), rgba(129, 199, 82, 0.02));
+}
+
+.vibe-outcome-card--highlight:hover {
+    border-color: var(--vibe-purple);
+    box-shadow: 0 12px 32px rgba(124, 80, 204, 0.12);
+}
+
+.vibe-outcome-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, var(--vibe-green), var(--vibe-purple));
+    border-radius: 12px;
+    color: var(--vibe-white);
+    font-size: 1.5rem;
+}
+
+.vibe-outcome-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--vibe-dark);
+    margin: 0;
+}
+
+.vibe-outcome-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.vibe-outcome-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: var(--vibe-gray-700);
+}
+
+.vibe-outcome-list li::before {
+    content: '•';
+    color: var(--vibe-green);
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.vibe-outcome-intro {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: var(--vibe-gray-700);
+    margin: 0;
+}
+
+.vibe-outcome-desc {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: var(--vibe-gray-700);
+    margin: 0;
+}
+
+.vibe-certificate-note {
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: var(--vibe-gray-600);
+    background: rgba(129, 199, 82, 0.05);
+    padding: 12px;
+    border-left: 3px solid var(--vibe-green);
+    border-radius: 4px;
+    margin: 0;
+}
+
+.vibe-certificate-note strong {
+    color: var(--vibe-dark);
+}
+
+/* Selection Criteria */
+.vibe-selection-criteria {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.vibe-criteria-label {
+    font-size: 0.95rem;
+    color: var(--vibe-dark);
+    margin: 0;
+    font-weight: 600;
+}
+
+.vibe-criteria-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0;
+    padding-left: 20px;
+    list-style: none;
+}
+
+.vibe-criteria-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 0.9rem;
+    color: var(--vibe-gray-700);
+    line-height: 1.4;
+    padding-left: 0;
+    position: relative;
+}
+
+.vibe-criteria-list li::before {
+    content: '→';
+    color: var(--vibe-purple);
+    font-weight: 700;
+    position: absolute;
+    left: -20px;
+}
+
+.vibe-opportunity-note {
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: var(--vibe-gray-600);
+    background: rgba(124, 80, 204, 0.05);
+    padding: 12px;
+    border-left: 3px solid var(--vibe-purple);
+    border-radius: 4px;
+    margin: 0;
+}
+
+.vibe-opportunity-note strong {
+    color: var(--vibe-dark);
+}
+
+/* ============================================================
+   RESPONSIVE: TABLET (1024px and below)
+   ============================================================ */
+@media (max-width: 1024px) {
+    .vibe-section-05 {
+        padding: 60px 0;
+    }
+
+    .vibe-section-05__container {
+        padding: 0 24px;
+    }
+
+    .vibe-section-05__header {
+        margin-bottom: 48px;
+    }
+
+    .vibe-section-05__heading {
+        font-size: 2rem;
+    }
+
+    .vibe-outcomes-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .vibe-outcome-card {
+        padding: 24px;
+    }
+
+    .vibe-outcome-title {
+        font-size: 1rem;
+    }
+
+    .vibe-outcome-list li {
+        font-size: 0.85rem;
+    }
+}
+
+/* ============================================================
+   RESPONSIVE: MOBILE (768px and below)
+   ============================================================ */
+@media (max-width: 768px) {
+    .vibe-section-05 {
+        padding: 48px 0;
+    }
+
+    .vibe-section-05__container {
+        padding: 0 16px;
+    }
+
+    .vibe-section-05__header {
+        margin-bottom: 40px;
+        gap: 12px;
+    }
+
+    .vibe-section-05__heading {
+        font-size: 1.75rem;
+        line-height: 1.25;
+    }
+
+    .vibe-section-05__description {
+        font-size: 0.9rem;
+    }
+
+    .vibe-outcomes-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .vibe-outcome-card {
+        padding: 20px;
+        gap: 14px;
+    }
+
+    .vibe-outcome-icon {
+        width: 44px;
+        height: 44px;
+        font-size: 1.3rem;
+    }
+
+    .vibe-outcome-title {
+        font-size: 0.95rem;
+    }
+
+    .vibe-outcome-list li {
+        font-size: 0.8rem;
+        line-height: 1.4;
+    }
+
+    .vibe-outcome-intro {
+        font-size: 0.9rem;
+    }
+
+    .vibe-outcome-desc {
+        font-size: 0.85rem;
+    }
+
+    .vibe-certificate-note {
+        font-size: 0.8rem;
+        padding: 10px;
+    }
+
+    .vibe-criteria-label {
+        font-size: 0.9rem;
+    }
+
+    .vibe-criteria-list li {
+        font-size: 0.8rem;
+    }
+
+    .vibe-opportunity-note {
+        font-size: 0.8rem;
+        padding: 10px;
+    }
+}
+
+/* ============================================================
+   RESPONSIVE: SMALL MOBILE (480px and below)
+   ============================================================ */
+@media (max-width: 480px) {
+    .vibe-section-05 {
+        padding: 40px 0;
+    }
+
+    .vibe-section-05__container {
+        padding: 0 12px;
+    }
+
+    .vibe-section-05__header {
+        margin-bottom: 32px;
+    }
+
+    .vibe-section-05__heading {
+        font-size: 1.5rem;
+    }
+
+    .vibe-section-05__description {
+        font-size: 0.85rem;
+    }
+
+    .vibe-outcomes-grid {
+        gap: 12px;
+    }
+
+    .vibe-outcome-card {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .vibe-outcome-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 1.1rem;
+    }
+
+    .vibe-outcome-title {
+        font-size: 0.9rem;
+    }
+
+    .vibe-outcome-list li {
+        font-size: 0.75rem;
+        line-height: 1.3;
+    }
+
+    .vibe-outcome-list li::before {
+        margin-top: 1px;
+    }
+
+    .vibe-outcome-intro {
+        font-size: 0.85rem;
+    }
+
+    .vibe-outcome-desc {
+        font-size: 0.8rem;
+    }
+
+    .vibe-certificate-note {
+        font-size: 0.75rem;
+        padding: 8px;
+    }
+
+    .vibe-criteria-label {
+        font-size: 0.85rem;
+    }
+
+    .vibe-criteria-list {
+        padding-left: 18px;
+    }
+
+    .vibe-criteria-list li {
+        font-size: 0.75rem;
+        line-height: 1.3;
+    }
+
+    .vibe-criteria-list li::before {
+        left: -18px;
+    }
+
+    .vibe-opportunity-note {
+        font-size: 0.75rem;
+        padding: 8px;
+    }
+}
+
+/* ============================================================
+   INSTRUCTOR PROFILE (LEFT COLUMN)
+   ============================================================ */
+.vibe-instructor-profile {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.vibe-instructor-visual {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1;
+    overflow: hidden;
+    border-radius: 16px;
+    background: var(--vibe-gray-100);
+    border: 1px solid var(--vibe-gray-200);
+    box-shadow: 0 8px 32px rgba(11, 16, 32, 0.08);
+}
+
+.vibe-instructor-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.vibe-instructor-info {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.vibe-instructor-name {
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: var(--vibe-dark);
+    margin: 0;
+    line-height: 1.1;
+}
+
+.vibe-instructor-role {
+    font-size: 1.1rem;
+    font-weight: 600;
+    background: linear-gradient(135deg, var(--vibe-green), var(--vibe-purple));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin: 0;
+}
+
+.vibe-instructor-experience {
+    font-size: 0.95rem;
+    color: var(--vibe-gray-600);
+    margin: 0;
+    font-weight: 500;
+}
+
+.vibe-instructor-background {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 20px;
+    background: linear-gradient(135deg, rgba(129, 199, 82, 0.05), rgba(124, 80, 204, 0.05));
+    border: 1px solid var(--vibe-gray-200);
+    border-radius: 12px;
+}
+
+.vibe-background-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--vibe-dark);
+    margin: 0;
+}
+
+.vibe-background-intro {
+    font-size: 0.9rem;
+    color: var(--vibe-gray-700);
+    margin: 0;
+}
+
+.vibe-background-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 8px 0 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.vibe-background-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 0.9rem;
+    color: var(--vibe-gray-700);
+    line-height: 1.4;
+}
+
+.vibe-background-list li::before {
+    content: '→';
+    color: var(--vibe-green);
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-top: 1px;
+}
+
+/* ============================================================
+   PHILOSOPHY SECTION (RIGHT COLUMN)
+   ============================================================ */
+.vibe-philosophy-section {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.vibe-philosophy-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.vibe-philosophy-item {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 24px;
+    background: var(--vibe-white);
+    border: 1px solid var(--vibe-gray-200);
+    border-radius: 12px;
+    transition: var(--vibe-transition);
+}
+
+.vibe-philosophy-item:hover {
+    border-color: var(--vibe-green);
+    box-shadow: 0 8px 24px rgba(129, 199, 82, 0.1);
+    transform: translateY(-2px);
+}
+
+.vibe-philosophy-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    background: linear-gradient(135deg, var(--vibe-green), var(--vibe-purple));
+    border-radius: 10px;
+    color: var(--vibe-white);
+    font-size: 1.3rem;
+}
+
+.vibe-philosophy-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--vibe-dark);
+    margin: 0;
+    line-height: 1.2;
+}
+
+.vibe-philosophy-text {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: var(--vibe-gray-700);
+    margin: 0;
+}
+
+.vibe-philosophy-content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 32px;
+    background: linear-gradient(135deg, rgba(129, 199, 82, 0.08), rgba(124, 80, 204, 0.08));
+    border: 1.5px solid var(--vibe-green);
+    border-radius: 16px;
+}
+
+.vibe-philosophy-content-title {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--vibe-dark);
+    margin: 0;
+}
+
+.vibe-philosophy-content-text {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--vibe-gray-700);
+    margin: 0;
+}
+
+.vibe-philosophy-content-text:last-child {
+    margin: 0;
+}
+
+/* ============================================================
+   RESPONSIVE: TABLET (1024px and below)
+   ============================================================ */
+@media (max-width: 1024px) {
+    .vibe-section-05 {
+        padding: 60px 0;
+    }
+
+    .vibe-section-05__container {
+        padding: 0 24px;
+    }
+
+    .vibe-section-05__header {
+        margin-bottom: 48px;
+    }
+
+    .vibe-section-05__heading {
+        font-size: 2rem;
+    }
+
+    .vibe-about-layout {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .vibe-instructor-profile {
+        gap: 24px;
+    }
+
+    .vibe-instructor-visual {
+        max-width: 350px;
+    }
+
+    .vibe-instructor-name {
+        font-size: 1.5rem;
+    }
+
+    .vibe-philosophy-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+
+    .vibe-philosophy-item {
+        padding: 20px;
+    }
+
+    .vibe-philosophy-content {
+        padding: 24px;
+    }
+}
+
+/* ============================================================
+   RESPONSIVE: MOBILE (768px and below)
+   ============================================================ */
+@media (max-width: 768px) {
+    .vibe-section-05 {
+        padding: 48px 0;
+    }
+
+    .vibe-section-05__container {
+        padding: 0 16px;
+    }
+
+    .vibe-section-05__header {
+        margin-bottom: 40px;
+        gap: 12px;
+    }
+
+    .vibe-section-05__heading {
+        font-size: 1.75rem;
+        line-height: 1.25;
+    }
+
+    .vibe-section-05__description {
+        font-size: 0.9rem;
+    }
+
+    .vibe-about-layout {
+        gap: 32px;
+    }
+
+    .vibe-instructor-profile {
+        gap: 20px;
+    }
+
+    .vibe-instructor-visual {
+        max-width: 100%;
+        aspect-ratio: 3 / 4;
+    }
+
+    .vibe-instructor-name {
+        font-size: 1.3rem;
+    }
+
+    .vibe-instructor-role {
+        font-size: 1rem;
+    }
+
+    .vibe-instructor-background {
+        padding: 16px;
+        gap: 10px;
+    }
+
+    .vibe-background-title {
+        font-size: 0.95rem;
+    }
+
+    .vibe-background-intro {
+        font-size: 0.85rem;
+    }
+
+    .vibe-background-list li {
+        font-size: 0.85rem;
+    }
+
+    .vibe-philosophy-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .vibe-philosophy-item {
+        padding: 16px;
+        gap: 10px;
+    }
+
+    .vibe-philosophy-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 1.1rem;
+    }
+
+    .vibe-philosophy-title {
+        font-size: 0.95rem;
+    }
+
+    .vibe-philosophy-text {
+        font-size: 0.85rem;
+    }
+
+    .vibe-philosophy-content {
+        padding: 20px;
+        gap: 12px;
+    }
+
+    .vibe-philosophy-content-title {
+        font-size: 1.1rem;
+    }
+
+    .vibe-philosophy-content-text {
+        font-size: 0.9rem;
+    }
+}
+
+/* ============================================================
+   RESPONSIVE: SMALL MOBILE (480px and below)
+   ============================================================ */
+@media (max-width: 480px) {
+    .vibe-section-05 {
+        padding: 40px 0;
+    }
+
+    .vibe-section-05__container {
+        padding: 0 12px;
+    }
+
+    .vibe-section-05__header {
+        margin-bottom: 32px;
+    }
+
+    .vibe-section-05__heading {
+        font-size: 1.5rem;
+    }
+
+    .vibe-section-05__description {
+        font-size: 0.85rem;
+    }
+
+    .vibe-about-layout {
+        gap: 24px;
+    }
+
+    .vibe-instructor-profile {
+        gap: 16px;
+    }
+
+    .vibe-instructor-visual {
+        aspect-ratio: 3 / 4;
+    }
+
+    .vibe-instructor-name {
+        font-size: 1.1rem;
+    }
+
+    .vibe-instructor-role {
+        font-size: 0.9rem;
+    }
+
+    .vibe-instructor-experience {
+        font-size: 0.8rem;
+    }
+
+    .vibe-instructor-background {
+        padding: 12px;
+        gap: 8px;
+    }
+
+    .vibe-background-title {
+        font-size: 0.9rem;
+    }
+
+    .vibe-background-intro {
+        font-size: 0.8rem;
+    }
+
+    .vibe-background-list li {
+        font-size: 0.8rem;
+        gap: 8px;
+    }
+
+    .vibe-philosophy-grid {
+        gap: 10px;
+    }
+
+    .vibe-philosophy-item {
+        padding: 12px;
+        gap: 8px;
+    }
+
+    .vibe-philosophy-icon {
+        width: 36px;
+        height: 36px;
+        font-size: 1rem;
+    }
+
+    .vibe-philosophy-title {
+        font-size: 0.9rem;
+    }
+
+    .vibe-philosophy-text {
+        font-size: 0.8rem;
+        line-height: 1.4;
+    }
+
+    .vibe-philosophy-content {
+        padding: 16px;
+        gap: 10px;
+    }
+
+    .vibe-philosophy-content-title {
+        font-size: 1rem;
+    }
+
+    .vibe-philosophy-content-text {
+        font-size: 0.85rem;
+    }
+}
+
+/* ============================================================
+   SECTION 06: FOUNDING COHORT PRICING & FAQS
+   ============================================================ */
+.vibe-section-06 {
+    position: relative;
+    background: var(--vibe-white);
+    padding: 80px 0;
+    overflow: hidden;
+}
+
+.vibe-section-06::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--vibe-gray-200) 20%, var(--vibe-gray-200) 80%, transparent);
+    pointer-events: none;
+}
+
+.vibe-section-06__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 32px;
+    position: relative;
+    z-index: 2;
+}
+
+.vibe-section-06__header {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 60px;
+    max-width: 700px;
+}
+
+.vibe-section-06__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    color: var(--vibe-dark);
+    width: fit-content;
+}
+
+.vibe-section-06__heading {
+    font-size: 2.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+    color: var(--vibe-dark);
+    margin: 0;
+    letter-spacing: -0.015em;
+}
+
+.vibe-section-06__description {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--vibe-gray-700);
+    margin: 0;
+    max-width: 600px;
+}
+
+/* ============================================================
+   COHORT LAYOUT: Pricing + FAQ
+   ============================================================ */
+.vibe-cohort-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: start;
+}
+
+/* ============================================================
+   PRICING SECTION
+   ============================================================ */
+.vibe-pricing-section {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.vibe-price-card {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 40px;
+    background: var(--vibe-white);
+    border: 1.5px solid var(--vibe-green);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(129, 199, 82, 0.1);
+}
+
+.vibe-price-card-title {
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: var(--vibe-dark);
+    margin: 0;
+}
+
+/* Fee Breakdown */
+.vibe-fee-breakdown {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    padding: 24px;
+    background: linear-gradient(135deg, rgba(129, 199, 82, 0.03), rgba(124, 80, 204, 0.03));
+    border: 1px solid var(--vibe-gray-200);
+    border-radius: 12px;
+}
+
+.vibe-fee-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(129, 199, 82, 0.1);
+}
+
+.vibe-fee-item:last-of-type {
+    border-bottom: none;
+}
+
+.vibe-fee-item--total {
+    padding: 16px 0;
+    padding-top: 20px;
+    border-top: 2px solid var(--vibe-green);
+    border-bottom: none;
+}
+
+.vibe-fee-label {
+    font-size: 0.9rem;
+    color: var(--vibe-gray-700);
+    font-weight: 500;
+}
+
+.vibe-fee-amount {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--vibe-dark);
+}
+
+.vibe-fee-amount--total {
+    font-size: 1.3rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, var(--vibe-green), var(--vibe-purple));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.vibe-fee-divider {
+    height: 1px;
+    background: rgba(129, 199, 82, 0.15);
+    margin: 8px 0;
+}
+
+/* Payment Options */
+.vibe-payment-options {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 20px;
+    background: linear-gradient(135deg, rgba(129, 199, 82, 0.05), rgba(124, 80, 204, 0.05));
+    border: 1px solid var(--vibe-gray-200);
+    border-radius: 12px;
+}
+
+.vibe-payment-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--vibe-dark);
+    margin: 0 0 8px 0;
+}
+
+.vibe-payment-option {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 12px;
+    background: var(--vibe-white);
+    border: 1px solid var(--vibe-gray-200);
+    border-radius: 8px;
+    transition: var(--vibe-transition);
+}
+
+.vibe-payment-option:hover {
+    border-color: var(--vibe-green);
+    box-shadow: 0 4px 12px rgba(129, 199, 82, 0.1);
+}
+
+.vibe-payment-option-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--vibe-dark);
+}
+
+.vibe-payment-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    background: linear-gradient(135deg, var(--vibe-green), var(--vibe-purple));
+    border-radius: 6px;
+    color: var(--vibe-white);
+    font-size: 0.95rem;
+    flex-shrink: 0;
+}
+
+.vibe-payment-desc {
+    font-size: 0.85rem;
+    color: var(--vibe-gray-700);
+    line-height: 1.4;
+    margin: 0;
+}
+
+/* Program Details Grid */
+.vibe-program-details {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    padding: 24px;
+    background: var(--vibe-gray-100);
+    border-radius: 12px;
+}
+
+.vibe-details-title {
+    grid-column: 1 / -1;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--vibe-dark);
+    margin: 0 0 8px 0;
+}
+
+.vibe-detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.vibe-detail-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    background: linear-gradient(135deg, var(--vibe-green), var(--vibe-purple));
+    border-radius: 8px;
+    color: var(--vibe-white);
+    font-size: 1rem;
+}
+
+.vibe-detail-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--vibe-gray-600);
+    letter-spacing: 0.3px;
+}
+
+.vibe-detail-value {
+    display: block;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--vibe-dark);
+}
+
+/* Refund Policy Callout */
+.vibe-refund-policy {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    background: linear-gradient(135deg, rgba(255, 193, 7, 0.08), rgba(244, 67, 54, 0.08));
+    border: 1.5px solid #FFB74D;
+    border-radius: 12px;
+}
+
+.vibe-policy-title {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #E65100;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.vibe-policy-title i {
+    font-size: 1.1rem;
+}
+
+.vibe-policy-text {
+    font-size: 0.85rem;
+    color: #BF360C;
+    line-height: 1.5;
+    margin: 0;
+    font-weight: 500;
+}
+
+/* CTA Button */
+.vibe-cta-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 16px 24px;
+    background: linear-gradient(135deg, var(--vibe-green), var(--vibe-purple));
+    color: var(--vibe-white);
+    border: none;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    transition: var(--vibe-transition);
+    box-shadow: 0 6px 20px rgba(129, 199, 82, 0.2);
+}
+
+.vibe-cta-button:hover {
+    box-shadow: 0 8px 28px rgba(129, 199, 82, 0.3);
+    transform: translateY(-2px);
+}
+
+.vibe-cta-button--primary {
+    width: 100%;
+}
+
+.vibe-cta-button i {
+    font-size: 1.1rem;
+}
+
+/* ============================================================
+   FAQ SECTION
+   ============================================================ */
+.vibe-faq-section {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.vibe-faq-title {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--vibe-dark);
+    margin: 0;
+    padding-bottom: 16px;
+    border-bottom: 2px solid var(--vibe-green);
+}
+
+.vibe-faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+}
+
+.vibe-faq-item {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--vibe-gray-200);
+    border-bottom: none;
+}
+
+.vibe-faq-item:last-child {
+    border-bottom: 1px solid var(--vibe-gray-200);
+}
+
+.vibe-faq-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 20px;
+    background: var(--vibe-white);
+    border: none;
+    cursor: pointer;
+    transition: var(--vibe-transition);
+    text-align: left;
+}
+
+.vibe-faq-toggle:hover {
+    background: rgba(129, 199, 82, 0.03);
+}
+
+.vibe-faq-toggle[aria-expanded="true"] {
+    background: rgba(129, 199, 82, 0.05);
+}
+
+.vibe-faq-question {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--vibe-dark);
+    flex: 1;
+    line-height: 1.4;
+}
+
+.vibe-faq-toggle i {
+    font-size: 1rem;
+    color: var(--vibe-green);
+    transition: transform 0.3s ease;
+    flex-shrink: 0;
+}
+
+.vibe-faq-toggle[aria-expanded="true"] i {
+    transform: rotate(180deg);
+}
+
+.vibe-faq-content {
+    overflow: hidden;
+    animation: slideDown 0.3s ease forwards;
+}
+
+.vibe-faq-content[hidden] {
+    display: none;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        max-height: 0;
+    }
+    to {
+        opacity: 1;
+        max-height: 500px;
+    }
+}
+
+.vibe-faq-answer {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: var(--vibe-gray-700);
+    margin: 0;
+    padding: 20px;
+    padding-top: 0;
+}
+
+/* ============================================================
+   RESPONSIVE: TABLET (1024px and below)
+   ============================================================ */
+@media (max-width: 1024px) {
+    .vibe-section-06 {
+        padding: 60px 0;
+    }
+
+    .vibe-section-06__container {
+        padding: 0 24px;
+    }
+
+    .vibe-section-06__header {
+        margin-bottom: 48px;
+    }
+
+    .vibe-section-06__heading {
+        font-size: 2rem;
+    }
+
+    .vibe-cohort-layout {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .vibe-price-card {
+        padding: 32px;
+        gap: 20px;
+    }
+
+    .vibe-price-card-title {
+        font-size: 1.2rem;
+    }
+
+    .vibe-fee-breakdown {
+        padding: 20px;
+    }
+
+    .vibe-fee-label {
+        font-size: 0.85rem;
+    }
+
+    .vibe-fee-amount {
+        font-size: 0.9rem;
+    }
+
+    .vibe-fee-amount--total {
+        font-size: 1.2rem;
+    }
+
+    .vibe-payment-title {
+        font-size: 0.95rem;
+    }
+
+    .vibe-program-details {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        padding: 20px;
+    }
+
+    .vibe-details-title {
+        font-size: 0.95rem;
+    }
+
+    .vibe-detail-label {
+        font-size: 0.65rem;
+    }
+
+    .vibe-detail-value {
+        font-size: 0.9rem;
+    }
+
+    .vibe-refund-policy {
+        padding: 16px;
+        gap: 8px;
+    }
+
+    .vibe-policy-title {
+        font-size: 0.9rem;
+    }
+
+    .vibe-policy-text {
+        font-size: 0.8rem;
+    }
+
+    .vibe-faq-title {
+        font-size: 1.3rem;
+    }
+
+    .vibe-faq-toggle {
+        padding: 16px;
+    }
+
+    .vibe-faq-question {
+        font-size: 0.9rem;
+    }
+
+    .vibe-faq-answer {
+        padding: 16px;
+        padding-top: 0;
+        font-size: 0.85rem;
+    }
+}
+
+/* ============================================================
+   RESPONSIVE: MOBILE (768px and below)
+   ============================================================ */
+@media (max-width: 768px) {
+    .vibe-section-06 {
+        padding: 48px 0;
+    }
+
+    .vibe-section-06__container {
+        padding: 0 16px;
+    }
+
+    .vibe-section-06__header {
+        margin-bottom: 40px;
+        gap: 12px;
+    }
+
+    .vibe-section-06__heading {
+        font-size: 1.75rem;
+        line-height: 1.25;
+    }
+
+    .vibe-section-06__description {
+        font-size: 0.9rem;
+    }
+
+    .vibe-cohort-layout {
+        gap: 32px;
+    }
+
+    .vibe-price-card {
+        padding: 24px;
+        gap: 18px;
+    }
+
+    .vibe-price-card-title {
+        font-size: 1.1rem;
+    }
+
+    .vibe-fee-breakdown {
+        padding: 16px;
+    }
+
+    .vibe-fee-label {
+        font-size: 0.85rem;
+    }
+
+    .vibe-fee-amount {
+        font-size: 0.9rem;
+    }
+
+    .vibe-fee-amount--total {
+        font-size: 1.1rem;
+    }
+
+    .vibe-payment-options {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .vibe-payment-title {
+        font-size: 0.9rem;
+    }
+
+    .vibe-payment-option-title {
+        font-size: 0.9rem;
+    }
+
+    .vibe-payment-desc {
+        font-size: 0.8rem;
+    }
+
+    .vibe-program-details {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        padding: 16px;
+    }
+
+    .vibe-details-title {
+        font-size: 0.9rem;
+    }
+
+    .vibe-detail-label {
+        font-size: 0.65rem;
+    }
+
+    .vibe-detail-value {
+        font-size: 0.85rem;
+    }
+
+    .vibe-refund-policy {
+        padding: 14px;
+        gap: 8px;
+    }
+
+    .vibe-policy-title {
+        font-size: 0.85rem;
+    }
+
+    .vibe-policy-text {
+        font-size: 0.75rem;
+    }
+
+    .vibe-cta-button {
+        padding: 14px 20px;
+        font-size: 0.95rem;
+        gap: 8px;
+    }
+
+    .vibe-faq-section {
+        gap: 16px;
+    }
+
+    .vibe-faq-title {
+        font-size: 1.2rem;
+        padding-bottom: 12px;
+    }
+
+    .vibe-faq-toggle {
+        padding: 14px;
+        gap: 12px;
+    }
+
+    .vibe-faq-question {
+        font-size: 0.85rem;
+    }
+
+    .vibe-faq-answer {
+        padding: 14px;
+        padding-top: 0;
+        font-size: 0.8rem;
+    }
+}
+
+/* ============================================================
+   RESPONSIVE: SMALL MOBILE (480px and below)
+   ============================================================ */
+@media (max-width: 480px) {
+    .vibe-section-06 {
+        padding: 40px 0;
+    }
+
+    .vibe-section-06__container {
+        padding: 0 12px;
+    }
+
+    .vibe-section-06__header {
+        margin-bottom: 32px;
+    }
+
+    .vibe-section-06__heading {
+        font-size: 1.5rem;
+    }
+
+    .vibe-section-06__description {
+        font-size: 0.85rem;
+    }
+
+    .vibe-cohort-layout {
+        gap: 24px;
+    }
+
+    .vibe-price-card {
+        padding: 20px;
+        gap: 16px;
+    }
+
+    .vibe-price-card-title {
+        font-size: 1rem;
+    }
+
+    .vibe-fee-breakdown {
+        padding: 12px;
+    }
+
+    .vibe-fee-label {
+        font-size: 0.8rem;
+    }
+
+    .vibe-fee-amount {
+        font-size: 0.85rem;
+    }
+
+    .vibe-fee-amount--total {
+        font-size: 1rem;
+    }
+
+    .vibe-payment-options {
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .vibe-payment-title {
+        font-size: 0.85rem;
+    }
+
+    .vibe-payment-option {
+        padding: 10px;
+    }
+
+    .vibe-payment-option-title {
+        font-size: 0.85rem;
+    }
+
+    .vibe-payment-icon {
+        width: 24px;
+        height: 24px;
+        font-size: 0.9rem;
+    }
+
+    .vibe-payment-desc {
+        font-size: 0.75rem;
+    }
+
+    .vibe-program-details {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .vibe-details-title {
+        font-size: 0.85rem;
+        margin-bottom: 4px;
+    }
+
+    .vibe-detail-icon {
+        width: 28px;
+        height: 28px;
+        font-size: 0.9rem;
+    }
+
+    .vibe-detail-label {
+        font-size: 0.6rem;
+    }
+
+    .vibe-detail-value {
+        font-size: 0.8rem;
+    }
+
+    .vibe-refund-policy {
+        padding: 12px;
+        gap: 6px;
+    }
+
+    .vibe-policy-title {
+        font-size: 0.8rem;
+    }
+
+    .vibe-policy-text {
+        font-size: 0.7rem;
+    }
+
+    .vibe-cta-button {
+        padding: 12px 16px;
+        font-size: 0.9rem;
+        gap: 6px;
+    }
+
+    .vibe-cta-button i {
+        font-size: 1rem;
+    }
+
+    .vibe-faq-section {
+        gap: 12px;
+    }
+
+    .vibe-faq-title {
+        font-size: 1.1rem;
+        padding-bottom: 10px;
+    }
+
+    .vibe-faq-list {
+        gap: 0;
+    }
+
+    .vibe-faq-toggle {
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .vibe-faq-question {
+        font-size: 0.8rem;
+    }
+
+    .vibe-faq-toggle i {
+        font-size: 0.9rem;
+    }
+
+    .vibe-faq-answer {
+        padding: 12px;
+        padding-top: 0;
+        font-size: 0.75rem;
+        line-height: 1.5;
+    }
+}
+
+/* ============================================================
+   SECTION 07: FINAL CTA - START YOUR JOURNEY
+   ============================================================ */
+.vibe-section-07 {
+    position: relative;
+    padding: 80px 0;
+    overflow: hidden;
+    background: linear-gradient(135deg, var(--vibe-white) 0%, #F9FBFF 100%);
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.vibe-section-07::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--vibe-gray-200) 20%, var(--vibe-gray-200) 80%, transparent);
+    pointer-events: none;
+}
+
+.vibe-section-07::after {
+    content: '';
+    position: absolute;
+    top: -300px;
+    right: -200px;
+    width: 800px;
+    height: 800px;
+    background: radial-gradient(circle, rgba(129, 199, 82, 0.08) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.vibe-section-07__bg {
+    position: absolute;
+    bottom: -150px;
+    left: -100px;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(124, 80, 204, 0.06) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.vibe-section-07__container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 32px;
+    position: relative;
+    z-index: 2;
+}
+
+.vibe-cta-content {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    text-align: center;
+    align-items: center;
+}
+
+.vibe-cta-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 16px;
+    background: var(--vibe-white);
+    border: 1px solid var(--vibe-gray-200);
+    border-radius: 100px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    color: var(--vibe-dark);
+    box-shadow: 0 2px 8px rgba(11, 16, 32, 0.04);
+}
+
+.vibe-cta-headline {
+    font-size: 3.25rem;
+    font-weight: 800;
+    line-height: 1.15;
+    color: var(--vibe-dark);
+    margin: 0;
+    letter-spacing: -0.015em;
+    max-width: 800px;
+}
+
+.vibe-cta-headline::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--vibe-green), var(--vibe-purple));
+    margin: 20px auto 0;
+    border-radius: 2px;
+}
+
+.vibe-cta-description {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: var(--vibe-gray-700);
+    margin: 0;
+    max-width: 700px;
+}
+
+/* Program Details Grid */
+.vibe-cta-details {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    width: 100%;
+    max-width: 700px;
+    padding: 32px;
+    background: var(--vibe-white);
+    border: 1px solid var(--vibe-gray-200);
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(11, 16, 32, 0.04);
+}
+
+.vibe-cta-detail {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+    justify-content: center;
+}
+
+.vibe-cta-detail-label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--vibe-dark);
+    line-height: 1.4;
+}
+
+/* CTA Actions Buttons */
+.vibe-cta-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 700px;
+}
+
+.vibe-cta-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 16px 32px;
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 12px;
+    transition: var(--vibe-transition);
+    border: none;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.vibe-cta-btn--primary {
+    background: linear-gradient(135deg, var(--vibe-green), var(--vibe-purple));
+    color: var(--vibe-white);
+    box-shadow: 0 8px 24px rgba(129, 199, 82, 0.2);
+}
+
+.vibe-cta-btn--primary:hover {
+    box-shadow: 0 12px 36px rgba(129, 199, 82, 0.3);
+    transform: translateY(-2px);
+}
+
+.vibe-cta-btn--secondary {
+    background: var(--vibe-white);
+    color: var(--vibe-dark);
+    border: 1.5px solid var(--vibe-gray-300);
+}
+
+.vibe-cta-btn--secondary:hover {
+    border-color: var(--vibe-purple);
+    color: var(--vibe-purple);
+    box-shadow: 0 4px 12px rgba(124, 80, 204, 0.1);
+}
+
+.vibe-cta-btn i {
+    font-size: 1.1rem;
+}
+
+/* ============================================================
+   RESPONSIVE: TABLET (1024px and below)
+   ============================================================ */
+@media (max-width: 1024px) {
+    .vibe-section-07 {
+        padding: 60px 0;
+        min-height: auto;
+    }
+
+    .vibe-section-07__container {
+        padding: 0 24px;
+    }
+
+    .vibe-cta-headline {
+        font-size: 2.5rem;
+        line-height: 1.2;
+    }
+
+    .vibe-cta-description {
+        font-size: 1rem;
+    }
+
+    .vibe-cta-details {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+        padding: 24px;
+    }
+
+    .vibe-cta-detail-label {
+        font-size: 0.85rem;
+    }
+
+    .vibe-cta-actions {
+        gap: 12px;
+    }
+
+    .vibe-cta-btn {
+        padding: 14px 28px;
+        font-size: 0.95rem;
+    }
+}
+
+/* ============================================================
+   RESPONSIVE: MOBILE (768px and below)
+   ============================================================ */
+@media (max-width: 768px) {
+    .vibe-section-07 {
+        padding: 48px 0;
+    }
+
+    .vibe-section-07__container {
+        padding: 0 16px;
+    }
+
+    .vibe-cta-headline {
+        font-size: 2rem;
+        line-height: 1.25;
+    }
+
+    .vibe-cta-headline::after {
+        width: 60px;
+        height: 3px;
+        margin: 16px auto 0;
+    }
+
+    .vibe-cta-description {
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+
+    .vibe-cta-details {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+        padding: 20px;
+    }
+
+    .vibe-cta-detail-label {
+        font-size: 0.8rem;
+    }
+
+    .vibe-cta-actions {
+        gap: 12px;
+        width: 100%;
+    }
+
+    .vibe-cta-btn {
+        padding: 12px 24px;
+        font-size: 0.9rem;
+        flex: 1;
+        min-width: 140px;
+    }
+
+    .vibe-cta-btn i {
+        font-size: 1rem;
+    }
+}
+
+/* ============================================================
+   RESPONSIVE: SMALL MOBILE (480px and below)
+   ============================================================ */
+@media (max-width: 480px) {
+    .vibe-section-07 {
+        padding: 40px 0;
+    }
+
+    .vibe-section-07__container {
+        padding: 0 12px;
+    }
+
+    .vibe-cta-content {
+        gap: 24px;
+    }
+
+    .vibe-cta-eyebrow {
+        font-size: 0.65rem;
+        padding: 6px 12px;
+    }
+
+    .vibe-cta-headline {
+        font-size: 1.75rem;
+        line-height: 1.25;
+    }
+
+    .vibe-cta-headline::after {
+        width: 50px;
+        height: 2px;
+        margin: 12px auto 0;
+    }
+
+    .vibe-cta-description {
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
+
+    .vibe-cta-details {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding: 16px;
+    }
+
+    .vibe-cta-detail-label {
+        font-size: 0.75rem;
+    }
+
+    .vibe-cta-actions {
+        gap: 10px;
+        flex-direction: column;
+    }
+
+    .vibe-cta-btn {
+        padding: 12px 20px;
+        font-size: 0.9rem;
+        width: 100%;
+    }
+
+    .vibe-cta-btn i {
+        font-size: 1rem;
+    }
+}
+
+/* ============================================================
+   PRINT STYLES
+   ============================================================ */
+@media print {
+    .vibe-section-03::before {
+        display: none;
+    }
+
+    .vibe-roadmap::before {
+        display: none;
+    }
+
+    .vibe-month__content {
+        display: block !important;
+    }
+
+    .vibe-month__toggle {
+        display: none;
+    }
+
+    .vibe-section-04::before {
+        display: none;
+    }
+
+    .vibe-section-05::before {
+        display: none;
+    }
+
+    .vibe-section-06::before {
+        display: none;
+    }
+
+    .vibe-faq-content {
+        display: block !important;
+    }
+
+    .vibe-faq-toggle {
+        display: none;
+    }
+
+    .vibe-section-07::before {
+        display: none;
+    }
+
+    .vibe-section-07::after {
+        display: none;
+    }
+
+    .vibe-section-07__bg {
+        display: none;
+    }
+}
+
+/* ============================================================
+   BACK TO TOP BUTTON - SHARED STYLES
+   ============================================================ */
+.back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 999;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--vibe-green), var(--vibe-purple));
+    color: var(--vibe-white);
+    border: none;
+    cursor: pointer;
+    font-size: 1.1rem;
+    box-shadow: 0 4px 20px rgba(129, 199, 82, 0.35);
+    transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px) scale(0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.back-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0) scale(1);
+}
+
+.back-to-top:hover {
+    box-shadow: 0 6px 28px rgba(129, 199, 82, 0.45);
+    transform: translateY(-3px) scale(1.05);
+}
+
+.back-to-top:focus {
+    outline: 2px solid var(--vibe-green);
+    outline-offset: 2px;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+    .back-to-top {
+        width: 44px;
+        height: 44px;
+        bottom: 20px;
+        right: 20px;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .back-to-top {
+        width: 40px;
+        height: 40px;
+        bottom: 15px;
+        right: 15px;
+        font-size: 0.9rem;
+    }
+}

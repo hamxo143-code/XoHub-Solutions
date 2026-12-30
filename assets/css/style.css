@@ -376,6 +376,134 @@ img {
 }
 
 /* ============================================================
+   TOP BAR — ACADEMY ANNOUNCEMENT BUTTON
+   ============================================================ */
+.XoHubSolutions-AcademyAnnouncement {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px 11px;
+    background: linear-gradient(135deg, #81c752 0%, #7c50cc 100%);
+    color: var(--color-white);
+    font-size: 0.65rem;
+    font-weight: var(--font-weight-semibold);
+    border-radius: 18px;
+    transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    position: relative;
+    overflow: visible;
+    box-shadow: 0 4px 12px rgba(129, 199, 82, 0.25);
+    letter-spacing: 0.01em;
+    white-space: nowrap;
+    animation: academyFloat 3s ease-in-out infinite;
+}
+
+.XoHubSolutions-AcademyAnnouncement::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    animation: lightSweep 2.5s ease-in-out infinite;
+    z-index: 0;
+}
+
+.XoHubSolutions-AcademyAnnouncement::after {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(45deg, transparent 30%, rgba(255, 255, 255, 0.1) 50%, transparent 70%);
+    border-radius: 20px;
+    animation: gradientShift 4s ease-in-out infinite;
+    z-index: -1;
+    opacity: 0.6;
+}
+
+@keyframes academyFloat {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-2px);
+    }
+}
+
+@keyframes lightSweep {
+    0% {
+        left: -100%;
+    }
+    40% {
+        left: 100%;
+    }
+    100% {
+        left: 100%;
+    }
+}
+
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.XoHubSolutions-AcademyAnnouncement:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(124, 80, 204, 0.35);
+    background: linear-gradient(135deg, #6ba845 0%, #6640a8 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .XoHubSolutions-AcademyAnnouncement {
+        animation: none;
+    }
+
+    .XoHubSolutions-AcademyAnnouncement::before {
+        animation: none;
+    }
+
+    .XoHubSolutions-AcademyAnnouncement::after {
+        animation: none;
+    }
+}
+
+.XoHubSolutions-AcademyAnnouncement i {
+    font-size: 0.7rem;
+    position: relative;
+    z-index: 1;
+}
+
+.XoHubSolutions-AcademyAnnouncement span {
+    position: relative;
+    z-index: 1;
+}
+
+.XoHubSolutions-AcademyBadge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 16px;
+    height: 15px;
+    padding: 0 3px;
+    background: rgba(255, 255, 255, 0.3);
+    color: var(--color-white);
+    font-size: 0.58rem;
+    font-weight: var(--font-weight-bold);
+    border-radius: 8px;
+    position: relative;
+    z-index: 1;
+}
+
+/* ============================================================
    TOP BAR — ANIMATED TEXT ROTATOR (FIXED)
    ============================================================ */
 
@@ -1094,17 +1222,93 @@ img {
     transition: var(--transition-smooth);
     letter-spacing: 0.01em;
     box-shadow: 0 4px 16px rgba(124, 80, 204, 0.25);
+    position: relative;
+    overflow: hidden;
+    animation: buttonGlow 4s ease-in-out infinite;
+}
+
+.XoHubSolutions-BtnPrimary::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(135deg, transparent 0%, rgba(255, 255, 255, 0.15) 50%, transparent 100%);
+    animation: lightSwipe 3s ease-in-out infinite;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.XoHubSolutions-BtnPrimary::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(90deg, transparent, rgba(129, 199, 82, 0.2), transparent);
+    opacity: 0;
+    animation: gradientFlash 5s ease-in-out infinite;
+    pointer-events: none;
+    z-index: 0;
+}
+
+@keyframes buttonGlow {
+    0%, 100% {
+        box-shadow: 0 4px 16px rgba(124, 80, 204, 0.25);
+    }
+    50% {
+        box-shadow: 0 6px 24px rgba(124, 80, 204, 0.4), 0 0 20px rgba(129, 199, 82, 0.15);
+    }
+}
+
+@keyframes lightSwipe {
+    0% {
+        transform: translateX(-100%) translateY(-100%) rotate(45deg);
+    }
+    50% {
+        transform: translateX(100%) translateY(100%) rotate(45deg);
+    }
+    100% {
+        transform: translateX(-100%) translateY(-100%) rotate(45deg);
+    }
+}
+
+@keyframes gradientFlash {
+    0%, 100% {
+        opacity: 0;
+    }
+    40%, 60% {
+        opacity: 0.4;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .XoHubSolutions-BtnPrimary {
+        animation: none;
+    }
+
+    .XoHubSolutions-BtnPrimary::before {
+        animation: none;
+    }
+
+    .XoHubSolutions-BtnPrimary::after {
+        animation: none;
+    }
 }
 
 .XoHubSolutions-BtnPrimary:hover {
     background: var(--color-purple-dark);
-    transform: translateY(-2px);
-    box-shadow: 0 8px 28px rgba(124, 80, 204, 0.35);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 32px rgba(124, 80, 204, 0.5), 0 0 20px rgba(129, 199, 82, 0.25);
 }
 
 .XoHubSolutions-BtnPrimary i {
     font-size: 0.75rem;
     transition: var(--transition-smooth);
+    position: relative;
+    z-index: 2;
 }
 
 .XoHubSolutions-BtnPrimary:hover i {
