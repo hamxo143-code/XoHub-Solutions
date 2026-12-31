@@ -1,0 +1,243 @@
+/**
+ * XoHub Solutions — Portfolio Slider
+ * Horizontal card slider for Our Portfolio section
+ * Mirrors services-slider.css architecture
+ */
+
+/* ============================================================
+   SLIDER CONTAINER
+   ============================================================ */
+.xo-portfolio-slider-container {
+    position: relative;
+    margin-top: 56px;
+    margin-bottom: 80px;
+}
+
+/* ============================================================
+   HEADER ROW — badge counter + controls
+   ============================================================ */
+.xo-portfolio-slider-header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-bottom: 32px;
+    gap: 16px;
+}
+
+.xo-portfolio-slider-header__controls {
+    display: flex;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.xo-portfolio-slider-control {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    border: 2px solid var(--color-purple);
+    background: var(--color-white);
+    color: var(--color-purple);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.xo-portfolio-slider-control:hover {
+    background: var(--color-purple);
+    color: var(--color-white);
+    transform: scale(1.08);
+    box-shadow: 0 6px 20px rgba(124, 58, 237, 0.22);
+}
+
+.xo-portfolio-slider-control:active {
+    transform: scale(0.95);
+}
+
+.xo-portfolio-slider-control:focus-visible {
+    outline: 3px solid var(--color-lime);
+    outline-offset: 4px;
+}
+
+/* ============================================================
+   WRAPPER + TRACK
+   ============================================================ */
+.xo-portfolio-slider-wrapper {
+    position: relative;
+    overflow: hidden;
+}
+
+.xo-portfolio-slider-track {
+    display: flex;
+    gap: 24px;
+    transition: transform 0.55s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    will-change: transform;
+}
+
+.xo-portfolio-slider-track.xo-no-transition {
+    transition: none !important;
+}
+
+/* ============================================================
+   PORTFOLIO CARDS IN SLIDER
+   ============================================================ */
+.xo-portfolio-slider-track .portfolio-card {
+    /* 3-up desktop */
+    flex: 0 0 auto;
+    width: calc((100% - 48px) / 3);
+    min-height: 440px;
+    display: flex;
+    flex-direction: column;
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+
+    /* inherit base card style from style.css; just ensure flex layout */
+    background: var(--color-white);
+    border: 1px solid var(--color-gray-light);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: box-shadow 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    cursor: default;
+}
+
+.xo-portfolio-slider-track .portfolio-card:hover {
+    border-color: rgba(124, 58, 237, 0.2);
+    box-shadow: 0 12px 48px rgba(124, 58, 237, 0.15);
+    transform: translateY(-2px);
+}
+
+/* Push content to bottom */
+.xo-portfolio-slider-track .portfolio-card__content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ============================================================
+   PAGINATION DOTS
+   ============================================================ */
+.xo-portfolio-slider-pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 32px;
+}
+
+.xo-portfolio-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: 2px solid var(--color-purple);
+    background: transparent;
+    cursor: pointer;
+    padding: 0;
+    transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.xo-portfolio-dot:hover {
+    background: rgba(124, 58, 237, 0.3);
+    transform: scale(1.3);
+}
+
+.xo-portfolio-dot.xo-portfolio-dot--active {
+    background: var(--color-purple);
+    width: 28px;
+    border-radius: 5px;
+    box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.12);
+}
+
+.xo-portfolio-dot:focus-visible {
+    outline: 3px solid var(--color-lime);
+    outline-offset: 3px;
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+
+/* Tablet landscape — 2 cards */
+@media (max-width: 1024px) {
+    .xo-portfolio-slider-track .portfolio-card {
+        width: calc((100% - 24px) / 2);
+        min-height: 400px;
+    }
+}
+
+/* Tablet portrait — 1.5 cards (partial view) */
+@media (max-width: 768px) {
+    .xo-portfolio-slider-track {
+        gap: 16px;
+    }
+
+    .xo-portfolio-slider-track .portfolio-card {
+        width: calc((100% - 16px) / 1.5);
+        min-height: 360px;
+    }
+
+    .xo-portfolio-slider-header {
+        margin-bottom: 24px;
+    }
+}
+
+/* Mobile — 1 card full width */
+@media (max-width: 480px) {
+    .xo-portfolio-slider-track {
+        gap: 12px;
+    }
+
+    .xo-portfolio-slider-track .portfolio-card {
+        width: 100%;
+        min-height: 320px;
+    }
+
+    .xo-portfolio-slider-control {
+        width: 40px;
+        height: 40px;
+        font-size: 0.9rem;
+    }
+
+    .xo-portfolio-slider-pagination {
+        gap: 8px;
+        margin-top: 24px;
+    }
+
+    .xo-portfolio-dot {
+        width: 8px;
+        height: 8px;
+    }
+
+    .xo-portfolio-dot.xo-portfolio-dot--active {
+        width: 22px;
+    }
+}
+
+/* ============================================================
+   ACCESSIBILITY
+   ============================================================ */
+@media (prefers-reduced-motion: reduce) {
+    .xo-portfolio-slider-track {
+        transition: none !important;
+    }
+    .xo-portfolio-slider-control,
+    .xo-portfolio-dot {
+        transition: none !important;
+    }
+}
+
+.xo-portfolio-slider-wrapper * {
+    -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none;
+    user-select: none;
+}
+
+/* Re-allow text selection inside card content */
+.xo-portfolio-slider-track .portfolio-card__description,
+.xo-portfolio-slider-track .portfolio-card__title,
+.xo-portfolio-slider-track .portfolio-card__category {
+    user-select: text;
+}
