@@ -1890,50 +1890,15 @@ body.mobile-menu-open {
    ============================================================ */
 
 /* ----- Hero Container ----- */
-.hero {
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-    padding: calc(var(--top-bar-height) + var(--nav-height) + 40px) 0 60px;
-    background: var(--color-white);
-    position: relative;
-    overflow: hidden;
-}
 
-.hero__inner {
-    display: flex;
-    align-items: center;
-    gap: 60px;
-    width: 100%;
-    position: relative;
-    z-index: 2;
-}
+
+
 
 /* ----- Left Column ----- */
-.hero__content {
-    flex: 1 1 50%;
-    display: flex;
-    flex-direction: column;
-    gap: 28px;
-    animation: fadeUp 0.8s ease forwards;
-}
+
 
 /* Premium Badge — Always active with lime border + shadow */
-.hero__badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    padding: 6px 20px 6px 16px;
-    background: var(--color-off-white);
-    border: 1px solid var(--color-lime);
-    border-radius: 50px;
-    font-size: 0.78rem;
-    font-weight: var(--font-weight-medium);
-    color: var(--color-charcoal);
-    box-shadow: 0 4px 16px rgba(129, 199, 82, 0.2);
-    width: fit-content;
-    transition: var(--transition-smooth);
-}
+
 
 /* Optional: subtle hover if you want any interaction */
 .hero__badge:hover {
@@ -1942,14 +1907,7 @@ body.mobile-menu-open {
 }
 
 /* Headline */
-.hero__title {
-    font-size: 3.8rem;
-    font-weight: var(--font-weight-bold);
-    line-height: 1.1;
-    letter-spacing: -0.03em;
-    color: var(--color-charcoal);
-    max-width: 15ch;
-}
+
 
 .hero__title .XoHubSolutions-HighlightGreen,
 .hero__title .highlight-lime {
@@ -1971,22 +1929,10 @@ body.mobile-menu-open {
 }
 
 /* Description */
-.hero__description {
-    font-size: 1.1rem;
-    font-weight: var(--font-weight-regular);
-    color: var(--color-gray-mid);
-    line-height: 1.7;
-    max-width: 46ch;
-}
+
 
 /* CTA Group */
-.hero__cta-group {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    flex-wrap: wrap;
-    margin-top: 4px;
-}
+
 
 .btn-large {
     padding: 14px 36px;
@@ -2027,12 +1973,7 @@ body.mobile-menu-open {
 }
 
 /* Trust Section */
-.hero__trust {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    padding-top: 8px;
-}
+
 
 .trust-avatars {
     display: flex;
@@ -2081,58 +2022,19 @@ body.mobile-menu-open {
 /* ============================================================
    Right Column — Premium Visual
    ============================================================ */
-.hero__visual {
-    flex: 1 1 50%;
-    position: relative;
-    min-height: 480px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
+
 
 /* Glow Orbs */
-.visual-glow {
-    position: absolute;
-    border-radius: 50%;
-    filter: blur(80px);
-    opacity: 0.3;
-    pointer-events: none;
-}
 
-.visual-glow--purple {
-    width: 400px;
-    height: 400px;
-    background: var(--color-purple);
-    top: -60px;
-    right: -80px;
-    animation: pulseGlow 6s ease-in-out infinite alternate;
-}
 
-.visual-glow--lime {
-    width: 300px;
-    height: 300px;
-    background: var(--color-lime);
-    bottom: -40px;
-    left: -60px;
-    animation: pulseGlow 8s ease-in-out infinite alternate-reverse;
-}
+
+
+
 
 /* ----- Orbit Network ----- */
-.orbit-container {
-    position: relative;
-    width: 340px;
-    height: 340px;
-    transition: transform 0.1s ease-out;
-}
 
-.orbit-circle {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    border: 1px solid rgba(124, 58, 237, 0.15);
-    border-radius: 50%;
-}
+
+
 
 .orbit-circle--1 {
     width: 280px;
@@ -2147,15 +2049,7 @@ body.mobile-menu-open {
 }
 
 /* Orbit Nodes */
-.orbit-node {
-    position: absolute;
-    width: 14px;
-    height: 14px;
-    background: var(--color-purple);
-    border-radius: 50%;
-    box-shadow: 0 0 20px rgba(124, 58, 237, 0.3);
-    animation: nodePulse 2.5s ease-in-out infinite;
-}
+
 
 .orbit-node--1 {
     top: 10%;
@@ -2182,37 +2076,10 @@ body.mobile-menu-open {
     animation-delay: 1.8s;
 }
 
-.orbit-center-glow {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    width: 40px;
-    height: 40px;
-    background: radial-gradient(circle, var(--color-lime) 0%, transparent 70%);
-    border-radius: 50%;
-    opacity: 0.4;
-    animation: pulseGlow 3s ease-in-out infinite;
-}
+
 
 /* ----- Floating Glassmorphism Cards — FIXED: refined positioning ----- */
-.floating-card {
-    position: absolute;
-    background: rgba(255, 255, 255, 0.75);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border: 1px solid rgba(255, 255, 255, 0.3);
-    border-radius: 16px;
-    padding: 16px 20px;
-    box-shadow: var(--shadow-card);
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    transition: var(--transition-smooth);
-    min-width: 140px;
-    animation: floatCard 4s ease-in-out infinite;
-    z-index: 5;
-}
+
 
 .floating-card:hover {
     transform: translateY(-6px) scale(1.02) !important;
@@ -2247,46 +2114,16 @@ body.mobile-menu-open {
 }
 
 /* Individual card positions — FIXED: better alignment */
-.floating-card--1 {
-    top: 5%;
-    right: 2%;
-    animation-delay: 0s;
-}
 
-.floating-card--2 {
-    bottom: 15%;
-    left: -4%;
-    animation-delay: 1.2s;
-}
 
-.floating-card--3 {
-    bottom: 2%;
-    right: 15%;
-    animation-delay: 2.4s;
-}
 
-.floating-card--4 {
-    top: 22%;
-    left: -2%;
-    animation-delay: 0.6s;
-}
+
+
+
+
 
 /* ----- Circuit Lines (decorative) ----- */
-.circuit-lines {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    pointer-events: none;
-    background-image:
-        linear-gradient(45deg, transparent 65%, rgba(192, 227, 74, 0.04) 70%, transparent 75%),
-        linear-gradient(-45deg, transparent 65%, rgba(124, 58, 237, 0.04) 70%, transparent 75%),
-        linear-gradient(90deg, transparent 80%, rgba(192, 227, 74, 0.03) 85%, transparent 90%),
-        linear-gradient(180deg, transparent 80%, rgba(124, 58, 237, 0.03) 85%, transparent 90%);
-    background-size: 60px 60px;
-    opacity: 0.5;
-}
+
 
 /* ============================================================
    ============================================================
@@ -3265,12 +3102,7 @@ body.mobile-menu-open {
 }
 
 /* Float Cards */
-@keyframes floatCard {
 
-    0%,
-    100% {
-        transform: translateY(0px);
-    }
 
     50% {
         transform: translateY(-10px);
@@ -3278,10 +3110,7 @@ body.mobile-menu-open {
 }
 
 /* Orbit Spin */
-@keyframes orbitSpin {
-    from {
-        transform: translate(-50%, -50%) rotate(0deg);
-    }
+
 
     to {
         transform: translate(-50%, -50%) rotate(360deg);
@@ -3826,22 +3655,7 @@ input:focus-visible {
 }
 
 /* ----- Floating Cards in Illustration ----- */
-.why-choose-us__visual .floating-card {
-    position: absolute;
-    background: rgba(255, 255, 255, 0.8);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border: 1px solid rgba(255, 255, 255, 0.3);
-    border-radius: 14px;
-    padding: 12px 18px;
-    box-shadow: var(--shadow-card);
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    animation: floatCard 4s ease-in-out infinite;
-    z-index: 4;
-    min-width: 120px;
-}
+.why-choose-us__visual 
 
 .why-choose-us__visual .floating-card .card-icon {
     width: 36px;
@@ -3869,23 +3683,11 @@ input:focus-visible {
     margin: 0;
 }
 
-.floating-card--ai {
-    top: 2%;
-    right: 10%;
-    animation-delay: 0s;
-}
 
-.floating-card--secure {
-    bottom: 8%;
-    left: 5%;
-    animation-delay: 1.5s;
-}
 
-.floating-card--cloud {
-    bottom: 25%;
-    right: 2%;
-    animation-delay: 0.8s;
-}
+
+
+
 
 /* ============================================================
    FEATURED PRODUCTS SECTION — Phase 6
@@ -6064,12 +5866,7 @@ input:focus-visible {
 /* ============================================================
    KEYFRAMES — CTA Animations
    ============================================================ */
-@keyframes floatOrb {
 
-    0%,
-    100% {
-        transform: translateY(0px) scale(1);
-    }
 
     50% {
         transform: translateY(-20px) scale(1.05);
@@ -12175,12 +11972,7 @@ input:focus-visible {
 /* ============================================================
    KEYFRAMES — Additional Animations
    ============================================================ */
-@keyframes floatNode {
 
-    0%,
-    100% {
-        transform: translateY(0px) scale(1);
-    }
 
     50% {
         transform: translateY(-8px) scale(1.05);
@@ -12925,13 +12717,7 @@ input:focus-visible {
 /* ============================================================
    KEYFRAMES — Additional Animations
    ============================================================ */
-@keyframes floatParticle {
 
-    0%,
-    100% {
-        transform: translateY(0px) translateX(0px);
-        opacity: 0.3;
-    }
 
     50% {
         transform: translateY(-20px) translateX(10px);
@@ -16764,10 +16550,7 @@ input:focus-visible {
   animation: circuitDrift 25s linear infinite;
 }
 
-@keyframes circuitDrift {
-  0% {
-    background-position: 10% 20%, 75% 50%, 40% 70%;
-  }
+
   100% {
     background-position: 12% 22%, 77% 52%, 42% 72%;
   }
@@ -17088,10 +16871,7 @@ input:focus-visible {
   animation-delay: 4.5s;
 }
 
-@keyframes floatCard {
-  0%, 100% {
-    transform: translateY(0) rotate(0deg);
-  }
+
   25% {
     transform: translateY(-12px) rotate(0.5deg);
   }
@@ -37189,19 +36969,13 @@ START: Contact Hero Banner
 }
 
 /* ----- Animations ----- */
-@keyframes floatBubble {
-    0%, 100% {
-        transform: translateY(0);
-    }
+
     50% {
         transform: translateY(-12px);
     }
 }
 
-@keyframes floatCard {
-    0%, 100% {
-        transform: translate(-50%, -50%) translateY(0);
-    }
+
     50% {
         transform: translate(-50%, -50%) translateY(-8px);
     }
@@ -43476,10 +43250,7 @@ START: Contact FAQ, Consultation Process & Final CTA
     transform: translate(-50%, -50%);
 }
 
-@keyframes floatIcon {
-    0%, 100% {
-        transform: translateY(0);
-    }
+
     50% {
         transform: translateY(-10px);
     }
@@ -44217,10 +43988,7 @@ START: Services Hero Banner
 }
 
 /* ----- Animations ----- */
-@keyframes floatCard {
-    0%, 100% {
-        transform: translateY(0);
-    }
+
     50% {
         transform: translateY(-10px);
     }
@@ -44859,10 +44627,7 @@ START: Services Categories Overview
     transform: translate(-50%, -50%);
 }
 
-@keyframes floatIcon {
-    0%, 100% {
-        transform: translateY(0);
-    }
+
     50% {
         transform: translateY(-10px);
     }
@@ -52682,29 +52447,19 @@ START: Web Development Hero Banner
 }
 
 /* ----- Animations ----- */
-@keyframes floatCard {
-    0%, 100% {
-        transform: translateY(0);
-    }
+
     50% {
         transform: translateY(-10px);
     }
 }
 
-@keyframes floatOrb {
-    0%, 100% {
-        transform: translateY(0) scale(1);
-    }
+
     50% {
         transform: translateY(-12px) scale(1.05);
     }
 }
 
-@keyframes floatParticle {
-    0%, 100% {
-        transform: translateY(0) translateX(0);
-        opacity: 0.3;
-    }
+
     50% {
         transform: translateY(-20px) translateX(10px);
         opacity: 0.8;
@@ -52722,10 +52477,7 @@ START: Web Development Hero Banner
     }
 }
 
-@keyframes floatIcon {
-    0%, 100% {
-        transform: translateY(0) rotate(0deg);
-    }
+
     50% {
         transform: translateY(-12px) rotate(3deg);
     }
@@ -61183,10 +60935,7 @@ START: Privacy Policy Hero Banner
     animation: pulseRing 4s ease-in-out infinite;
 }
 
-@keyframes floatShield {
-    0%, 100% {
-        transform: translate(-50%, -50%) translateY(0);
-    }
+
     50% {
         transform: translate(-50%, -50%) translateY(-12px);
     }
@@ -61251,11 +61000,7 @@ START: Privacy Policy Hero Banner
     animation-delay: 0.6s;
 }
 
-@keyframes floatNode {
-    0%, 100% {
-        transform: translateY(0) scale(1);
-        opacity: 0.2;
-    }
+
     50% {
         transform: translateY(-15px) scale(1.2);
         opacity: 0.5;
@@ -67405,10 +67150,7 @@ START: Terms & Conditions Hero Banner
     animation: pulseRing 4s ease-in-out infinite;
 }
 
-@keyframes floatDocument {
-    0%, 100% {
-        transform: translate(-50%, -50%) translateY(0);
-    }
+
     50% {
         transform: translate(-50%, -50%) translateY(-12px);
     }
@@ -67461,10 +67203,7 @@ START: Terms & Conditions Hero Banner
     background: rgba(255, 255, 255, 0.9);
 }
 
-@keyframes floatIcon {
-    0%, 100% {
-        transform: translateY(0);
-    }
+
     50% {
         transform: translateY(-12px);
     }
@@ -72765,10 +72504,7 @@ START: Cookie Policy Hero Banner
     animation: pulseRing 4s ease-in-out infinite;
 }
 
-@keyframes floatCookie {
-    0%, 100% {
-        transform: translate(-50%, -50%) translateY(0);
-    }
+
     50% {
         transform: translate(-50%, -50%) translateY(-12px);
     }
@@ -72841,10 +72577,7 @@ START: Cookie Policy Hero Banner
     color: var(--color-charcoal);
 }
 
-@keyframes floatBrowser {
-    0%, 100% {
-        transform: translateY(0);
-    }
+
     50% {
         transform: translateY(-10px);
     }
@@ -72923,10 +72656,7 @@ START: Cookie Policy Hero Banner
     left: 2px;
 }
 
-@keyframes floatToggles {
-    0%, 100% {
-        transform: translateY(0);
-    }
+
     50% {
         transform: translateY(-8px);
     }
@@ -78476,10 +78206,7 @@ START: Sitemap Hero Banner
     animation: floatTree 6s ease-in-out infinite;
 }
 
-@keyframes floatTree {
-    0%, 100% {
-        transform: translate(-50%, -50%) translateY(0);
-    }
+
     50% {
         transform: translate(-50%, -50%) translateY(-8px);
     }
@@ -83480,8 +83207,7 @@ START: 404 Hero Section
     animation: floatBrowser 5s ease-in-out infinite;
 }
 
-@keyframes floatBrowser {
-    0%, 100% { transform: translateY(0) rotate(0deg); }
+
     25% { transform: translateY(-4px) rotate(0.5deg); }
     75% { transform: translateY(4px) rotate(-0.5deg); }
 }
@@ -83574,8 +83300,7 @@ START: 404 Hero Section
     animation: floatCompass 6s ease-in-out infinite;
 }
 
-@keyframes floatCompass {
-    0%, 100% { transform: translate(0, 0) rotate(0deg); }
+
     25% { transform: translate(-6px, -4px) rotate(15deg); }
     75% { transform: translate(6px, 4px) rotate(-10deg); }
 }
@@ -83607,8 +83332,7 @@ START: 404 Hero Section
     animation: floatSearch 5s ease-in-out infinite;
 }
 
-@keyframes floatSearch {
-    0%, 100% { transform: translate(0, 0) scale(1); }
+
     50% { transform: translate(4px, -4px) scale(1.1); }
 }
 
@@ -89471,8 +89195,7 @@ START: Hero & Brand Story
     animation: floatLogo 6s ease-in-out infinite;
 }
 
-@keyframes floatLogo {
-    0%, 100% { transform: translateY(0); }
+
     50% { transform: translateY(-8px); }
 }
 
@@ -89554,8 +89277,7 @@ START: Hero & Brand Story
     animation: circuitPulse 3s ease-in-out infinite 2s;
 }
 
-@keyframes circuitPulse {
-    0%, 100% { opacity: 0.15; }
+
     50% { opacity: 0.4; }
 }
 
@@ -95206,3 +94928,4 @@ END: Under Construction Modal
         padding: 3px 10px;
     }
 }
+
