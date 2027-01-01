@@ -14,6 +14,18 @@
     overflow: hidden;
 }
 
+@media (max-width: 768px) {
+    .zs-hero {
+        padding-top: 130px;
+    }
+}
+
+@media (max-width: 430px) {
+    .zs-hero {
+        padding-top: 120px;
+    }
+}
+
 .zs-hero::before {
     content: '';
     position: absolute;
@@ -1370,7 +1382,7 @@
 /* Mobile Devices (768px) */
 @media (max-width: 768px) {
     .zs-hero {
-        padding: 80px 0 60px 0;
+        padding: 130px 0 60px 0;
     }
 
     .zs-hero-title {
@@ -1531,6 +1543,10 @@
 
 /* Small Mobile Devices (480px) */
 @media (max-width: 480px) {
+    .zs-hero {
+        padding: 120px 0 60px 0;
+    }
+
     .zs-hero-title {
         font-size: 28px;
     }

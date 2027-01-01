@@ -1,0 +1,85 @@
+/* ============================================================
+   BREADCRUMB COMPLETE HIDING
+   Hide all breadcrumbs across ALL screen sizes
+   Desktop, Tablet, Mobile - No Breadcrumbs Anywhere
+   ============================================================ */
+
+/* Hide all breadcrumb elements globally - all screen sizes */
+.breadcrumb,
+.breadcrumbs,
+.breadcrumb-nav,
+.breadcrumb-trail,
+.page-breadcrumb,
+.breadcrumb-container,
+.breadcrumb-wrapper,
+.breadcrumb__container,
+.breadcrumb__wrapper,
+.hero__breadcrumb,
+.hero-breadcrumb,
+[class*="breadcrumb"],
+nav[aria-label*="breadcrumb"],
+nav[aria-label*="Breadcrumb"],
+nav[role="navigation"][aria-label*="breadcrumb"],
+ol[class*="breadcrumb"],
+ul[class*="breadcrumb"],
+.hero .breadcrumb,
+.hero [class*="breadcrumb"],
+section[class*="hero"] .breadcrumb,
+section[class*="hero"] [class*="breadcrumb"] {
+    display: none !important;
+}
+
+/* Ensure hidden on all mobile breakpoints */
+@media (max-width: 1440px) {
+    [class*="breadcrumb"],
+    nav[aria-label*="breadcrumb"],
+    ol[class*="breadcrumb"],
+    ul[class*="breadcrumb"] {
+        display: none !important;
+    }
+}
+
+@media (max-width: 1024px) {
+    [class*="breadcrumb"],
+    nav[aria-label*="breadcrumb"],
+    ol[class*="breadcrumb"],
+    ul[class*="breadcrumb"] {
+        display: none !important;
+    }
+}
+
+@media (max-width: 768px) {
+    [class*="breadcrumb"],
+    nav[aria-label*="breadcrumb"],
+    ol[class*="breadcrumb"],
+    ul[class*="breadcrumb"] {
+        display: none !important;
+    }
+}
+
+@media (max-width: 430px) {
+    [class*="breadcrumb"],
+    nav[aria-label*="breadcrumb"],
+    ol[class*="breadcrumb"],
+    ul[class*="breadcrumb"] {
+        display: none !important;
+    }
+}
+
+@media (max-width: 390px) {
+    [class*="breadcrumb"],
+    nav[aria-label*="breadcrumb"],
+    ol[class*="breadcrumb"],
+    ul[class*="breadcrumb"] {
+        display: none !important;
+    }
+}
+
+@media (max-width: 375px) {
+    [class*="breadcrumb"],
+    nav[aria-label*="breadcrumb"],
+    ol[class*="breadcrumb"],
+    ul[class*="breadcrumb"] {
+        display: none !important;
+    }
+}
